@@ -1,0 +1,1285 @@
+{
+  "backend": "python-port",
+  "data_sha256": "bc5e5c04434d31f350eb7803afc3810333393e049d50dde559797a5b068c60ca",
+  "date": "1990-12-25",
+  "engine": "eaac10d63776131f6307ecb2411002a59edd1fbc",
+  "fixture": [
+    9,
+    1,
+    8,
+    20
+  ],
+  "mode": "debug",
+  "pairs": [
+    {
+      "controllers": [
+        "script",
+        "native"
+      ],
+      "hold": {
+        "accepted_managed_captains": [
+          384
+        ],
+        "first_pitch_sha256": "794b26f44853112766cded47c940f8d2a48ed027e6c6567f59527ec1bce9f71a",
+        "native_changes": [],
+        "prefix_sha256": "169770d0b0d2448b3ab0bb3cce9177b7d2bb757c856a5c17c9655cb3416ded4a",
+        "setups": [
+          {
+            "effective_defence": "half_pitch",
+            "effective_marking": [],
+            "effective_own": [],
+            "effective_position": [],
+            "held_other_side_sha256": "4188e6419bdd38adfe5032b063e1ccfb2b221d28fa5ca189cf519ea8b1dd17ea",
+            "intended": {},
+            "slot": 0,
+            "status": "held",
+            "team": 8
+          }
+        ],
+        "teams": [
+          {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "posts_sha256": "0f211a63d7641b3fe504fd92ac7e1cea9edc9342375a4c378904ebc24b805da3",
+            "team": 8
+          },
+          {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "posts_sha256": "fcd14d0e7f5164b6a6b9249b8858f6ae8e0617957059b95de0fe986f769458ff",
+            "team": 20
+          }
+        ]
+      },
+      "managed": 20,
+      "treatment": {
+        "accepted_managed_captains": [
+          384
+        ],
+        "first_pitch_sha256": "bf42200e2c4d814b5ec9cadeb6f48374db5e203486e19a94ebb783257d771716",
+        "native_changes": [],
+        "prefix_sha256": "169770d0b0d2448b3ab0bb3cce9177b7d2bb757c856a5c17c9655cb3416ded4a",
+        "setups": [
+          {
+            "effective_defence": "full_pitch",
+            "effective_marking": [
+              [
+                143,
+                383
+              ]
+            ],
+            "effective_own": [
+              [
+                143,
+                [
+                  true,
+                  null,
+                  null,
+                  null
+                ]
+              ]
+            ],
+            "effective_position": [
+              [
+                143,
+                3
+              ]
+            ],
+            "held_other_side_sha256": "4188e6419bdd38adfe5032b063e1ccfb2b221d28fa5ca189cf519ea8b1dd17ea",
+            "intended": {
+              "defence_system": "full_pitch",
+              "eleven": [
+                152,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                153
+              ],
+              "marking": [
+                [
+                  143,
+                  383
+                ]
+              ],
+              "own_tactics": [
+                [
+                  143,
+                  [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                ]
+              ],
+              "positions": [
+                [
+                  143,
+                  3
+                ]
+              ]
+            },
+            "slot": 0,
+            "status": "applied",
+            "team": 8
+          }
+        ],
+        "teams": [
+          {
+            "defence_system": "full_pitch",
+            "eleven": [
+              152,
+              142,
+              153,
+              144,
+              143,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158
+            ],
+            "posts_sha256": "4db5a0e4e992fd82ba4f945a053de471dd4e65d9b64dbb0a324795d6cc187b8a",
+            "team": 8
+          },
+          {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "posts_sha256": "fcd14d0e7f5164b6a6b9249b8858f6ae8e0617957059b95de0fe986f769458ff",
+            "team": 20
+          }
+        ]
+      }
+    },
+    {
+      "controllers": [
+        "native",
+        "script"
+      ],
+      "hold": {
+        "accepted_managed_captains": [
+          384
+        ],
+        "first_pitch_sha256": "794b26f44853112766cded47c940f8d2a48ed027e6c6567f59527ec1bce9f71a",
+        "native_changes": [],
+        "prefix_sha256": "169770d0b0d2448b3ab0bb3cce9177b7d2bb757c856a5c17c9655cb3416ded4a",
+        "setups": [
+          {
+            "effective_defence": "full_pitch",
+            "effective_marking": [],
+            "effective_own": [],
+            "effective_position": [],
+            "held_other_side_sha256": "a6f17c5925d3148e9be798aa534ca05d82517a0ead3bf8b1d5943bde5475ab97",
+            "intended": {},
+            "slot": 1,
+            "status": "held",
+            "team": 20
+          }
+        ],
+        "teams": [
+          {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "posts_sha256": "0f211a63d7641b3fe504fd92ac7e1cea9edc9342375a4c378904ebc24b805da3",
+            "team": 8
+          },
+          {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "posts_sha256": "fcd14d0e7f5164b6a6b9249b8858f6ae8e0617957059b95de0fe986f769458ff",
+            "team": 20
+          }
+        ]
+      },
+      "managed": 20,
+      "treatment": {
+        "accepted_managed_captains": [
+          384
+        ],
+        "first_pitch_sha256": "3dc97ba2990f4f76f789f6deef3b4f447d210d517fbfb01ce2256f7698339ac3",
+        "native_changes": [],
+        "prefix_sha256": "169770d0b0d2448b3ab0bb3cce9177b7d2bb757c856a5c17c9655cb3416ded4a",
+        "setups": [
+          {
+            "effective_defence": "half_pitch",
+            "effective_marking": [
+              [
+                383,
+                143
+              ]
+            ],
+            "effective_own": [
+              [
+                383,
+                [
+                  true,
+                  null,
+                  null,
+                  null
+                ]
+              ]
+            ],
+            "effective_position": [
+              [
+                383,
+                3
+              ]
+            ],
+            "held_other_side_sha256": "a6f17c5925d3148e9be798aa534ca05d82517a0ead3bf8b1d5943bde5475ab97",
+            "intended": {
+              "captain": 384,
+              "defence_system": "half_pitch",
+              "eleven": [
+                381,
+                382,
+                383,
+                384,
+                385,
+                386,
+                387,
+                388,
+                389,
+                390,
+                394
+              ],
+              "marking": [
+                [
+                  383,
+                  143
+                ]
+              ],
+              "own_tactics": [
+                [
+                  383,
+                  [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                ]
+              ],
+              "positions": [
+                [
+                  383,
+                  3
+                ]
+              ]
+            },
+            "slot": 1,
+            "status": "applied",
+            "team": 20
+          }
+        ],
+        "teams": [
+          {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "posts_sha256": "0f211a63d7641b3fe504fd92ac7e1cea9edc9342375a4c378904ebc24b805da3",
+            "team": 8
+          },
+          {
+            "defence_system": "half_pitch",
+            "eleven": [
+              381,
+              382,
+              384,
+              394,
+              383,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390
+            ],
+            "posts_sha256": "e42a2aa5b707325c5fcd2dae039eecca3490cd18754ec741eeee78342a1c425b",
+            "team": 20
+          }
+        ]
+      }
+    },
+    {
+      "controllers": [
+        "script",
+        "script"
+      ],
+      "hold": {
+        "accepted_managed_captains": [
+          384
+        ],
+        "first_pitch_sha256": "794b26f44853112766cded47c940f8d2a48ed027e6c6567f59527ec1bce9f71a",
+        "native_changes": [],
+        "prefix_sha256": "169770d0b0d2448b3ab0bb3cce9177b7d2bb757c856a5c17c9655cb3416ded4a",
+        "setups": [
+          {
+            "effective_defence": "half_pitch",
+            "effective_marking": [],
+            "effective_own": [],
+            "effective_position": [],
+            "held_other_side_sha256": "5d3072afdc8930f63ad4c6499e5f44f8bf480717dba1d546907db365d8e0a230",
+            "intended": {},
+            "slot": 0,
+            "status": "held",
+            "team": 8
+          },
+          {
+            "effective_defence": "full_pitch",
+            "effective_marking": [],
+            "effective_own": [],
+            "effective_position": [],
+            "held_other_side_sha256": "4eb4d63441eea23045e5abcd430e62cdff79d57880af4a7d7338c6d5298534cd",
+            "intended": {},
+            "slot": 1,
+            "status": "held",
+            "team": 20
+          }
+        ],
+        "teams": [
+          {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "posts_sha256": "0f211a63d7641b3fe504fd92ac7e1cea9edc9342375a4c378904ebc24b805da3",
+            "team": 8
+          },
+          {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "posts_sha256": "fcd14d0e7f5164b6a6b9249b8858f6ae8e0617957059b95de0fe986f769458ff",
+            "team": 20
+          }
+        ]
+      },
+      "managed": 20,
+      "treatment": {
+        "accepted_managed_captains": [
+          384
+        ],
+        "first_pitch_sha256": "437eb002040ca6e5182e4da715b0adda5d8a75c715fdb49162de0cf5bab6d37d",
+        "native_changes": [],
+        "prefix_sha256": "169770d0b0d2448b3ab0bb3cce9177b7d2bb757c856a5c17c9655cb3416ded4a",
+        "setups": [
+          {
+            "effective_defence": "full_pitch",
+            "effective_marking": [
+              [
+                143,
+                383
+              ]
+            ],
+            "effective_own": [
+              [
+                143,
+                [
+                  true,
+                  null,
+                  null,
+                  null
+                ]
+              ]
+            ],
+            "effective_position": [
+              [
+                143,
+                3
+              ]
+            ],
+            "held_other_side_sha256": "5d3072afdc8930f63ad4c6499e5f44f8bf480717dba1d546907db365d8e0a230",
+            "intended": {
+              "defence_system": "full_pitch",
+              "eleven": [
+                152,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                153
+              ],
+              "marking": [
+                [
+                  143,
+                  383
+                ]
+              ],
+              "own_tactics": [
+                [
+                  143,
+                  [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                ]
+              ],
+              "positions": [
+                [
+                  143,
+                  3
+                ]
+              ]
+            },
+            "slot": 0,
+            "status": "applied",
+            "team": 8
+          },
+          {
+            "effective_defence": "half_pitch",
+            "effective_marking": [
+              [
+                383,
+                143
+              ]
+            ],
+            "effective_own": [
+              [
+                383,
+                [
+                  true,
+                  null,
+                  null,
+                  null
+                ]
+              ]
+            ],
+            "effective_position": [
+              [
+                383,
+                3
+              ]
+            ],
+            "held_other_side_sha256": "739bbf88e05294258e730c4369a6501c9dfa837d084ddfe1bd55f47d8c62011f",
+            "intended": {
+              "captain": 384,
+              "defence_system": "half_pitch",
+              "eleven": [
+                381,
+                382,
+                383,
+                384,
+                385,
+                386,
+                387,
+                388,
+                389,
+                390,
+                394
+              ],
+              "marking": [
+                [
+                  383,
+                  143
+                ]
+              ],
+              "own_tactics": [
+                [
+                  383,
+                  [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                ]
+              ],
+              "positions": [
+                [
+                  383,
+                  3
+                ]
+              ]
+            },
+            "slot": 1,
+            "status": "applied",
+            "team": 20
+          }
+        ],
+        "teams": [
+          {
+            "defence_system": "full_pitch",
+            "eleven": [
+              152,
+              142,
+              153,
+              144,
+              143,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158
+            ],
+            "posts_sha256": "4db5a0e4e992fd82ba4f945a053de471dd4e65d9b64dbb0a324795d6cc187b8a",
+            "team": 8
+          },
+          {
+            "defence_system": "half_pitch",
+            "eleven": [
+              381,
+              382,
+              384,
+              394,
+              383,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390
+            ],
+            "posts_sha256": "e42a2aa5b707325c5fcd2dae039eecca3490cd18754ec741eeee78342a1c425b",
+            "team": 20
+          }
+        ]
+      }
+    },
+    {
+      "controllers": [
+        "script",
+        "native"
+      ],
+      "hold": {
+        "accepted_managed_captains": [
+          144
+        ],
+        "first_pitch_sha256": "f950370b90373269ed8396f230b0958ffc4c96d5a3538104d2bb05a1817e0ebb",
+        "native_changes": [],
+        "prefix_sha256": "7b193802ba2bed70511c98df78b9b799387fa60f584e59ed9c4178b9dc4be62f",
+        "setups": [
+          {
+            "effective_defence": "half_pitch",
+            "effective_marking": [],
+            "effective_own": [],
+            "effective_position": [],
+            "held_other_side_sha256": "bfe3e3150af23f035d8b8f7a7fb0471078394828627f97eb778b8c917908e86b",
+            "intended": {},
+            "slot": 0,
+            "status": "held",
+            "team": 8
+          }
+        ],
+        "teams": [
+          {
+            "defence_system": "half_pitch",
+            "eleven": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151
+            ],
+            "posts_sha256": "3232f471f22d88880eb5ab078795cde3d02e566f16a581aa34420f85494fba33",
+            "team": 8
+          },
+          {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              384,
+              394,
+              396,
+              386,
+              387,
+              398,
+              389,
+              390,
+              399
+            ],
+            "posts_sha256": "3907f492c59ab54f50868425c1858690c7d6d78a558e792497c7afb81a935c37",
+            "team": 20
+          }
+        ]
+      },
+      "managed": 8,
+      "treatment": {
+        "accepted_managed_captains": [
+          144
+        ],
+        "first_pitch_sha256": "0eae21c3708f3d4e37a64fb2cb0f32401b64253e0ebd56e1e2fdebf0aa6b2c26",
+        "native_changes": [],
+        "prefix_sha256": "7b193802ba2bed70511c98df78b9b799387fa60f584e59ed9c4178b9dc4be62f",
+        "setups": [
+          {
+            "effective_defence": "full_pitch",
+            "effective_marking": [
+              [
+                142,
+                384
+              ]
+            ],
+            "effective_own": [
+              [
+                142,
+                [
+                  true,
+                  null,
+                  null,
+                  null
+                ]
+              ]
+            ],
+            "effective_position": [
+              [
+                142,
+                3
+              ]
+            ],
+            "held_other_side_sha256": "bfe3e3150af23f035d8b8f7a7fb0471078394828627f97eb778b8c917908e86b",
+            "intended": {
+              "captain": 144,
+              "defence_system": "full_pitch",
+              "eleven": [
+                141,
+                142,
+                143,
+                144,
+                145,
+                146,
+                147,
+                148,
+                149,
+                150,
+                153
+              ],
+              "marking": [
+                [
+                  142,
+                  384
+                ]
+              ],
+              "own_tactics": [
+                [
+                  142,
+                  [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                ]
+              ],
+              "positions": [
+                [
+                  142,
+                  3
+                ]
+              ]
+            },
+            "slot": 0,
+            "status": "applied",
+            "team": 8
+          }
+        ],
+        "teams": [
+          {
+            "defence_system": "full_pitch",
+            "eleven": [
+              141,
+              143,
+              153,
+              144,
+              142,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150
+            ],
+            "posts_sha256": "2d08a573c14b60ae4eb3884d6710de750bf26fabf18dcf441c929972082b4334",
+            "team": 8
+          },
+          {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              384,
+              394,
+              396,
+              386,
+              387,
+              398,
+              389,
+              390,
+              399
+            ],
+            "posts_sha256": "3907f492c59ab54f50868425c1858690c7d6d78a558e792497c7afb81a935c37",
+            "team": 20
+          }
+        ]
+      }
+    },
+    {
+      "controllers": [
+        "native",
+        "script"
+      ],
+      "hold": {
+        "accepted_managed_captains": [
+          144
+        ],
+        "first_pitch_sha256": "f950370b90373269ed8396f230b0958ffc4c96d5a3538104d2bb05a1817e0ebb",
+        "native_changes": [],
+        "prefix_sha256": "7b193802ba2bed70511c98df78b9b799387fa60f584e59ed9c4178b9dc4be62f",
+        "setups": [
+          {
+            "effective_defence": "full_pitch",
+            "effective_marking": [],
+            "effective_own": [],
+            "effective_position": [],
+            "held_other_side_sha256": "f93ea396517550262979d7e823a75f75249d7623256ab4473558008cec7495ba",
+            "intended": {},
+            "slot": 1,
+            "status": "held",
+            "team": 20
+          }
+        ],
+        "teams": [
+          {
+            "defence_system": "half_pitch",
+            "eleven": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151
+            ],
+            "posts_sha256": "3232f471f22d88880eb5ab078795cde3d02e566f16a581aa34420f85494fba33",
+            "team": 8
+          },
+          {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              384,
+              394,
+              396,
+              386,
+              387,
+              398,
+              389,
+              390,
+              399
+            ],
+            "posts_sha256": "3907f492c59ab54f50868425c1858690c7d6d78a558e792497c7afb81a935c37",
+            "team": 20
+          }
+        ]
+      },
+      "managed": 8,
+      "treatment": {
+        "accepted_managed_captains": [
+          144
+        ],
+        "first_pitch_sha256": "9b073ed7a5bf0efc3ff95fe3b415b818d75fdc40da96fd7f6cf1d14a8818733f",
+        "native_changes": [],
+        "prefix_sha256": "7b193802ba2bed70511c98df78b9b799387fa60f584e59ed9c4178b9dc4be62f",
+        "setups": [
+          {
+            "effective_defence": "half_pitch",
+            "effective_marking": [
+              [
+                384,
+                142
+              ]
+            ],
+            "effective_own": [
+              [
+                384,
+                [
+                  true,
+                  null,
+                  null,
+                  null
+                ]
+              ]
+            ],
+            "effective_position": [
+              [
+                384,
+                3
+              ]
+            ],
+            "held_other_side_sha256": "f93ea396517550262979d7e823a75f75249d7623256ab4473558008cec7495ba",
+            "intended": {
+              "defence_system": "half_pitch",
+              "eleven": [
+                381,
+                382,
+                384,
+                394,
+                396,
+                386,
+                387,
+                398,
+                389,
+                390,
+                383
+              ],
+              "marking": [
+                [
+                  384,
+                  142
+                ]
+              ],
+              "own_tactics": [
+                [
+                  384,
+                  [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                ]
+              ],
+              "positions": [
+                [
+                  384,
+                  3
+                ]
+              ]
+            },
+            "slot": 1,
+            "status": "applied",
+            "team": 20
+          }
+        ],
+        "teams": [
+          {
+            "defence_system": "half_pitch",
+            "eleven": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151
+            ],
+            "posts_sha256": "3232f471f22d88880eb5ab078795cde3d02e566f16a581aa34420f85494fba33",
+            "team": 8
+          },
+          {
+            "defence_system": "half_pitch",
+            "eleven": [
+              381,
+              382,
+              394,
+              383,
+              384,
+              396,
+              386,
+              387,
+              398,
+              389,
+              390
+            ],
+            "posts_sha256": "5b81e53e00f8bda0e3c399f1f786333f23cd8a5fc5ac70f477f778367dacc0f3",
+            "team": 20
+          }
+        ]
+      }
+    },
+    {
+      "controllers": [
+        "script",
+        "script"
+      ],
+      "hold": {
+        "accepted_managed_captains": [
+          144
+        ],
+        "first_pitch_sha256": "f950370b90373269ed8396f230b0958ffc4c96d5a3538104d2bb05a1817e0ebb",
+        "native_changes": [],
+        "prefix_sha256": "7b193802ba2bed70511c98df78b9b799387fa60f584e59ed9c4178b9dc4be62f",
+        "setups": [
+          {
+            "effective_defence": "half_pitch",
+            "effective_marking": [],
+            "effective_own": [],
+            "effective_position": [],
+            "held_other_side_sha256": "df6c56c93d03ae0b6d4c9d086d27923b5a57f86228b12312947c441b89d7045e",
+            "intended": {},
+            "slot": 0,
+            "status": "held",
+            "team": 8
+          },
+          {
+            "effective_defence": "full_pitch",
+            "effective_marking": [],
+            "effective_own": [],
+            "effective_position": [],
+            "held_other_side_sha256": "f33b389646788fd2712b1fa3e58e54923838a854da653eeead3ea36833afbc6d",
+            "intended": {},
+            "slot": 1,
+            "status": "held",
+            "team": 20
+          }
+        ],
+        "teams": [
+          {
+            "defence_system": "half_pitch",
+            "eleven": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151
+            ],
+            "posts_sha256": "3232f471f22d88880eb5ab078795cde3d02e566f16a581aa34420f85494fba33",
+            "team": 8
+          },
+          {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              384,
+              394,
+              396,
+              386,
+              387,
+              398,
+              389,
+              390,
+              399
+            ],
+            "posts_sha256": "3907f492c59ab54f50868425c1858690c7d6d78a558e792497c7afb81a935c37",
+            "team": 20
+          }
+        ]
+      },
+      "managed": 8,
+      "treatment": {
+        "accepted_managed_captains": [
+          144
+        ],
+        "first_pitch_sha256": "06e13586a1529d304bfaae0c33e13c3f4945dcdebfaf7010a1779b5204da28a3",
+        "native_changes": [],
+        "prefix_sha256": "7b193802ba2bed70511c98df78b9b799387fa60f584e59ed9c4178b9dc4be62f",
+        "setups": [
+          {
+            "effective_defence": "full_pitch",
+            "effective_marking": [
+              [
+                142,
+                384
+              ]
+            ],
+            "effective_own": [
+              [
+                142,
+                [
+                  true,
+                  null,
+                  null,
+                  null
+                ]
+              ]
+            ],
+            "effective_position": [
+              [
+                142,
+                3
+              ]
+            ],
+            "held_other_side_sha256": "df6c56c93d03ae0b6d4c9d086d27923b5a57f86228b12312947c441b89d7045e",
+            "intended": {
+              "captain": 144,
+              "defence_system": "full_pitch",
+              "eleven": [
+                141,
+                142,
+                143,
+                144,
+                145,
+                146,
+                147,
+                148,
+                149,
+                150,
+                153
+              ],
+              "marking": [
+                [
+                  142,
+                  384
+                ]
+              ],
+              "own_tactics": [
+                [
+                  142,
+                  [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                ]
+              ],
+              "positions": [
+                [
+                  142,
+                  3
+                ]
+              ]
+            },
+            "slot": 0,
+            "status": "applied",
+            "team": 8
+          },
+          {
+            "effective_defence": "half_pitch",
+            "effective_marking": [
+              [
+                384,
+                142
+              ]
+            ],
+            "effective_own": [
+              [
+                384,
+                [
+                  true,
+                  null,
+                  null,
+                  null
+                ]
+              ]
+            ],
+            "effective_position": [
+              [
+                384,
+                3
+              ]
+            ],
+            "held_other_side_sha256": "6144be37c1bef9e2c2e60c0a74d294a2d6dfad5bca9aafd09e631ff4668a19bb",
+            "intended": {
+              "defence_system": "half_pitch",
+              "eleven": [
+                381,
+                382,
+                384,
+                394,
+                396,
+                386,
+                387,
+                398,
+                389,
+                390,
+                383
+              ],
+              "marking": [
+                [
+                  384,
+                  142
+                ]
+              ],
+              "own_tactics": [
+                [
+                  384,
+                  [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                ]
+              ],
+              "positions": [
+                [
+                  384,
+                  3
+                ]
+              ]
+            },
+            "slot": 1,
+            "status": "applied",
+            "team": 20
+          }
+        ],
+        "teams": [
+          {
+            "defence_system": "full_pitch",
+            "eleven": [
+              141,
+              143,
+              153,
+              144,
+              142,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150
+            ],
+            "posts_sha256": "2d08a573c14b60ae4eb3884d6710de750bf26fabf18dcf441c929972082b4334",
+            "team": 8
+          },
+          {
+            "defence_system": "half_pitch",
+            "eleven": [
+              381,
+              382,
+              394,
+              383,
+              384,
+              396,
+              386,
+              387,
+              398,
+              389,
+              390
+            ],
+            "posts_sha256": "5b81e53e00f8bda0e3c399f1f786333f23cd8a5fc5ac70f477f778367dacc0f3",
+            "team": 20
+          }
+        ]
+      }
+    }
+  ],
+  "rules": "original-friendly",
+  "stock_hold_parity_through_kickoff": true,
+  "time": [
+    8,
+    0,
+    0,
+    0
+  ]
+}
