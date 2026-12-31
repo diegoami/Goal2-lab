@@ -1,0 +1,223 @@
+{
+  "adapter": "1fa37766840e34e1f51c42ebf2a73b66e76168ea",
+  "backend": "python-port",
+  "data_sha256": "bc5e5c04434d31f350eb7803afc3810333393e049d50dde559797a5b068c60ca",
+  "rules": "original friendly",
+  "runs": [
+    {
+      "applications": 0,
+      "arm": "hold",
+      "before": 71,
+      "captain": 381,
+      "draws": "43c3c669ce72e430cc019ce712d6ee7c2605b6d418ca7092b6b945bf49fb2550",
+      "events": "d2807c47642f6b56d5ec24b82fe8e9a26eeaaddb42cdad5e27467fbe19fec9c7",
+      "first_frame": "1e414e2324b457bbb1b2121d3d0ba2aa57fdce9ba102c6c62e1c4455ad4e460c",
+      "fixture": [
+        9,
+        1,
+        8,
+        20
+      ],
+      "input": "229769ca8f6d3507da7d08fc5ff4bd5ac7194f3607a56faa1172beb026c028c4",
+      "live": 71,
+      "managed": 20,
+      "mode": "debug",
+      "native_changes": [],
+      "output": "452df43522524cf24c7bf78294a4619ce773eaca76b2f60d6bf754686c3912f8",
+      "prefix": "e2415a66583f368b5f99eebcd270a167fe4d395ea5b66502d7936a319f56988b",
+      "result": [
+        0,
+        1
+      ]
+    },
+    {
+      "applications": 1,
+      "arm": "set",
+      "before": 71,
+      "captain": 381,
+      "draws": "34bdd7ef7df89782299d9ea612804808742edc8b1db9b51e4dcb4f96936a8b83",
+      "events": "3db092e9041724a5956277b5e6f5126bc89097bd376214bc567a2c297ed7895c",
+      "first_frame": "1e414e2324b457bbb1b2121d3d0ba2aa57fdce9ba102c6c62e1c4455ad4e460c",
+      "fixture": [
+        9,
+        1,
+        8,
+        20
+      ],
+      "input": "229769ca8f6d3507da7d08fc5ff4bd5ac7194f3607a56faa1172beb026c028c4",
+      "live": 87,
+      "managed": 20,
+      "mode": "debug",
+      "native_changes": [
+        {
+          "after": "half_pitch",
+          "before": "full_pitch",
+          "country": 8,
+          "minute": 39,
+          "phase": "play",
+          "subtick": 36,
+          "writer": 79151
+        },
+        {
+          "after": "full_pitch",
+          "before": "half_pitch",
+          "country": 8,
+          "minute": 84,
+          "phase": "play",
+          "subtick": 4,
+          "writer": 139592
+        },
+        {
+          "after": "half_pitch",
+          "before": "full_pitch",
+          "country": 8,
+          "minute": 92,
+          "phase": "post_match",
+          "subtick": 36,
+          "writer": 79151
+        }
+      ],
+      "output": "446134446e9bc1eeaf293f35f057b80f117eb821f770c1816b029470b3ddb658",
+      "prefix": "e2415a66583f368b5f99eebcd270a167fe4d395ea5b66502d7936a319f56988b",
+      "result": [
+        0,
+        3
+      ]
+    },
+    {
+      "applications": 0,
+      "arm": "hold",
+      "before": 241,
+      "captain": 141,
+      "draws": "f8698ac883b4ae0df74bce9d36ffdb482ff2fc5cb244ccde6f0907956a6a77e4",
+      "events": "b07039bec40ee77505bd9d0f72d73f2dff84a77cacdbc16ee936f2bf77fac6ad",
+      "first_frame": "30fc10dfdf2dda8433574353f8d57c88ed52018152b92d41a8430cb10de9f505",
+      "fixture": [
+        9,
+        1,
+        8,
+        20
+      ],
+      "input": "d955254fbb30459b5c4747e37080f7ace88d61a4f9da7d1ac37174226f67765b",
+      "live": 241,
+      "managed": 8,
+      "mode": "debug",
+      "native_changes": [
+        {
+          "after": "half_pitch",
+          "before": "full_pitch",
+          "country": 20,
+          "minute": 81,
+          "phase": "play",
+          "subtick": 21,
+          "writer": 139634
+        },
+        {
+          "after": "full_pitch",
+          "before": "half_pitch",
+          "country": 20,
+          "minute": 92,
+          "phase": "post_match",
+          "subtick": 36,
+          "writer": 79151
+        }
+      ],
+      "output": "af92a43113fbf5eab31faa9e4b8f4584d30cae33890253a05de588602a43a66e",
+      "prefix": "5496f831039c37c94135922ba1e4bccc047c7644abeb79eeeee5eb8776b91b52",
+      "result": [
+        0,
+        2
+      ]
+    },
+    {
+      "applications": 1,
+      "arm": "set",
+      "before": 241,
+      "captain": 141,
+      "draws": "02dcb8a2c22ad799a88fdd57203eea810f881eeebff6040ee76e94e93b039b70",
+      "events": "7da5c4a5d938dcb4719edd235df83deeb07e4f1504be0e31d4af5a67497ead58",
+      "first_frame": "30fc10dfdf2dda8433574353f8d57c88ed52018152b92d41a8430cb10de9f505",
+      "fixture": [
+        9,
+        1,
+        8,
+        20
+      ],
+      "input": "d955254fbb30459b5c4747e37080f7ace88d61a4f9da7d1ac37174226f67765b",
+      "live": 225,
+      "managed": 8,
+      "mode": "debug",
+      "native_changes": [
+        {
+          "after": "full_pitch",
+          "before": "half_pitch",
+          "country": 20,
+          "minute": 36,
+          "phase": "play",
+          "subtick": 17,
+          "writer": 79151
+        }
+      ],
+      "output": "186893db698812ca68e66a2d6fb4e6ebcae01f95ba6d8feb3d1ada41f39990e5",
+      "prefix": "5496f831039c37c94135922ba1e4bccc047c7644abeb79eeeee5eb8776b91b52",
+      "result": [
+        2,
+        0
+      ]
+    },
+    {
+      "applications": 1,
+      "arm": "set",
+      "before": 71,
+      "captain": 381,
+      "draws": "34bdd7ef7df89782299d9ea612804808742edc8b1db9b51e4dcb4f96936a8b83",
+      "events": "3db092e9041724a5956277b5e6f5126bc89097bd376214bc567a2c297ed7895c",
+      "first_frame": "1e414e2324b457bbb1b2121d3d0ba2aa57fdce9ba102c6c62e1c4455ad4e460c",
+      "fixture": [
+        9,
+        1,
+        8,
+        20
+      ],
+      "input": "229769ca8f6d3507da7d08fc5ff4bd5ac7194f3607a56faa1172beb026c028c4",
+      "live": 87,
+      "managed": 20,
+      "mode": "debug",
+      "native_changes": [
+        {
+          "after": "half_pitch",
+          "before": "full_pitch",
+          "country": 8,
+          "minute": 39,
+          "phase": "play",
+          "subtick": 36,
+          "writer": 79151
+        },
+        {
+          "after": "full_pitch",
+          "before": "half_pitch",
+          "country": 8,
+          "minute": 84,
+          "phase": "play",
+          "subtick": 4,
+          "writer": 139592
+        },
+        {
+          "after": "half_pitch",
+          "before": "full_pitch",
+          "country": 8,
+          "minute": 92,
+          "phase": "post_match",
+          "subtick": 36,
+          "writer": 79151
+        }
+      ],
+      "output": "446134446e9bc1eeaf293f35f057b80f117eb821f770c1816b029470b3ddb658",
+      "prefix": "e2415a66583f368b5f99eebcd270a167fe4d395ea5b66502d7936a319f56988b",
+      "result": [
+        0,
+        3
+      ]
+    }
+  ]
+}
