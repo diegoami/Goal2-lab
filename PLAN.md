@@ -1,6 +1,6 @@
 # A fair opponent for the Goal2 web demo
 
-[Tracking issue](https://github.com/diegoami/Goal2-lab/issues/1) · [Task order](README.md) · [First implementation task](https://github.com/diegoami/Goal2-lab/issues/2)
+[Tracking issue](https://github.com/diegoami/Goal2-lab/issues/1) · [Task order](README.md) · [Browser proof](https://github.com/diegoami/Goal2-lab/issues/2) · [Headless debug specification](HEADLESS-DEBUG.md)
 
 A visitor should be able to set up a national side, manage a complete watched match against a competent but beatable opponent, and reach Goal2's official result. Ship one **Normal** difficulty first. The bot uses the same visible information and rules as the visitor, and gets realistic opportunities to notice and respond. The engine determines every outcome. This repository starts with planning only.
 
@@ -28,9 +28,9 @@ A visitor should be able to set up a national side, manage a complete watched ma
 
 `[verified in planning]` The hosted root and `match.js` were checked over HTTPS. Hosted Chromium navigation was blocked by certificate trust in this environment. A local Chromium build from the same web source started with the Rust backend, refused a two-manager selection with “2 to 6 managers come later: choose 1,” and reached the country picker with no page errors. The full match behavior above comes from the source and pinned upstream receipts. This session stopped browser testing at setup and published planning only.
 
-## First implementation session
+## Browser proof and headless engine milestone
 
-Take [#2](https://github.com/diegoami/Goal2-lab/issues/2) only. Pin the current deployment/build and the real watched path. Use one authorized or synthetic fixture from the same initial conditions with the human controls unchanged. At the earliest legal bot-owned stop, compare hold with setting a single opponent team instruction to a named value. Prove the pre-action trace is identical and the intended side changes once in the live engine. Compare the effective setting read back from the engine with the next browser render and a later legal observation after play resumes. Show the human still owns their XI and prompts, and try a stale or wrong-side command. The score need not differ. If the single-manager contract blocks an opponent edit, publish the failing receipt and the smallest owned upstream dependency. The desktop app can help diagnose the seam, while the browser remains the acceptance surface.
+The existing #2 receipt established that the current live path binds tactics to the human side. The first engine session is the headless debug proof in goal2-archaeology #765. Once that operation exists, #2 still requires a genuine opponent-owned browser action, an identical pre-action prefix, a fresh engine acknowledgement visible in the browser, and a later readback after resume. Verify that the visitor retains their XI and prompts and that stale or wrong-side commands leave play intact. The four-session debug track also covers full two-sided setup, live management and experiments. These later debug milestones have their own acceptance. [Browser evidence](evidence/issue-2/README.md) · [Engine proof](https://github.com/diegoami/goal2-archaeology/issues/765) · [Debug session prompts](HEADLESS-DEBUG-SESSIONS.md)
 
 ## One match contract and one evidence path
 

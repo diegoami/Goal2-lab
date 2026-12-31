@@ -2,7 +2,7 @@
 
 Planning and evaluation for a competent, enjoyable, beatable Goal2 opponent. The target is a real watched match in the Goal2 browser app, from human setup to the official result. The opponent gets legal control of its own side, uses information available in the same mode and plays at realistic decision opportunities.
 
-[Development plan and release gates](PLAN.md) · [Headless debug specification](HEADLESS-DEBUG.md) · [Tracking issue](https://github.com/diegoami/Goal2-lab/issues/1) · [Goal2 web app](https://goal2.diego-amicabile.workers.dev/)
+[Development plan and release gates](PLAN.md) · [Headless debug specification](HEADLESS-DEBUG.md) · [Copy-ready debug session prompts](HEADLESS-DEBUG-SESSIONS.md) · [Tracking issue](https://github.com/diegoami/Goal2-lab/issues/1) · [Goal2 web app](https://goal2.diego-amicabile.workers.dev/)
 
 ## Implementation order
 
@@ -20,6 +20,6 @@ Planning and evaluation for a competent, enjoyable, beatable Goal2 opponent. The
 | 10 | [#11 Verify the browser release and publish its evidence](https://github.com/diegoami/Goal2-lab/issues/11) | [#10](https://github.com/diegoami/Goal2-lab/issues/10) |
 | Later | [#12 Scope optional national-team campaign research after the demo](https://github.com/diegoami/Goal2-lab/issues/12) | After [#11](https://github.com/diegoami/Goal2-lab/issues/11), outside the demo release gates |
 
-The next session takes #2 only. The first playable milestone is #7. The plan describes the source pins, browser and desktop boundaries, existing experiments, substitution profiles, difficulty targets and evidence required for release.
+The browser proof in #2 is blocked on the first headless engine milestone. The first playable browser milestone remains #7. The separate debug track adds two-sided setup, live management, replay and batch experiments. [Headless debug tracker](https://github.com/diegoami/Goal2-lab/issues/13)
 
 Keep original Goal2 files, private saves and raw private traces out of Git and its releases. Publish redistributable fixtures or verified fixture references, safe receipts, commands and reproducible summaries.
