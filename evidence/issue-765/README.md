@@ -20,4 +20,16 @@ export GOAL2_DEBUG_DAT=/absolute/path/to/GOAL.DAT
 python -m unittest -v goal2.tests.test_headless_debug_765 goal2.tests.test_season_worker_t170o.Worker goal2.tests.test_rust_match_t430.Files goal2.tests.test_rust_match_t430.Adapter
 ```
 
-This checkpoint exercises one pre-kickoff team tactic on the managed Python route. The general upstream CI job and approved Goal2 adoption are pending. The worker test covers the Holland-managed direction through Goal2. The reverse direction and stock/debug-hold parity are verified in the upstream engine experiment. Rust and Wasm debug coverage, two-sided setup, live intervention and batch coverage require their own evidence. [Upstream general CI](https://github.com/diegoami/goal2-archaeology/actions/runs/53008314489/job/164131505112) · [Goal2 debug tracker](https://github.com/diegoami/Goal2-lab/issues/13)
+## Paired worker replay
+
+The worker replay completed four arms and a repeat of the Holland-managed treatment. Each hold and treatment reached the same held prefix within its assignment, and the worker read back the same changes and official scores as the engine experiment. The repeated arm had identical first-frame, event, random-draw and output-state digests. The driver generated disposable inputs from the registered data and verified the source digest after the runs. The receipt contains digests, tactic values and official scores. [Driver](verify_worker.py) · [Normalized receipt](worker-pairs.json)
+
+From the Goal2 checkout at the adapter revision above, with the same environment variables as the test command, run:
+
+```sh
+export GOAL2_LAB=/absolute/path/to/Goal2-lab
+PYTHONPATH="$PWD" python "$GOAL2_LAB/evidence/issue-765/verify_worker.py" > /tmp/goal2-765-worker-pairs.json
+cmp /tmp/goal2-765-worker-pairs.json "$GOAL2_LAB/evidence/issue-765/worker-pairs.json"
+```
+
+This checkpoint exercises one pre-kickoff team tactic on the managed Python route. Upstream CI at the current candidate and approved Goal2 adoption are pending. Stock/debug-hold parity is verified in the upstream engine experiment. Rust and Wasm debug coverage, two-sided setup, live intervention and factorial batch coverage require their own evidence. [Current upstream CI](https://github.com/diegoami/goal2-archaeology/actions/runs/53026268516) · [Goal2 debug tracker](https://github.com/diegoami/Goal2-lab/issues/13)
