@@ -1,0 +1,25 @@
+# Goal2 Lab
+
+Planning and evaluation for a competent, enjoyable, beatable Goal2 opponent. The target is a real watched match in the Goal2 browser app, from human setup to the official result. The opponent gets legal control of its own side, uses information available in the same mode and plays at realistic decision opportunities.
+
+[Development plan and release gates](PLAN.md) · [Tracking issue](https://github.com/diegoami/Goal2-lab/issues/1) · [Goal2 web app](https://goal2.diego-amicabile.workers.dev/)
+
+## Implementation order
+
+| Step | Issue | Depends on |
+| --- | --- | --- |
+| 1 | [#2 Prove one legal bot decision changes a live browser match](https://github.com/diegoami/Goal2-lab/issues/2) | Start here |
+| 2 | [#3 Define the side-specific match view and legal action contract](https://github.com/diegoami/Goal2-lab/issues/3) | [#2](https://github.com/diegoami/Goal2-lab/issues/2) |
+| 3 | [#4 Verify Goal2 substitution profiles and recovery](https://github.com/diegoami/Goal2-lab/issues/4) | [#3](https://github.com/diegoami/Goal2-lab/issues/3) |
+| 4 | [#5 Build a deterministic headless runner and browser parity check](https://github.com/diegoami/Goal2-lab/issues/5) | [#3](https://github.com/diegoami/Goal2-lab/issues/3) |
+| 5 | [#6 Benchmark scripted managers and audit native AI comparability](https://github.com/diegoami/Goal2-lab/issues/6) | [#5](https://github.com/diegoami/Goal2-lab/issues/5), [#4](https://github.com/diegoami/Goal2-lab/issues/4) |
+| 6 | [#7 Put a scripted opponent in a complete browser match](https://github.com/diegoami/Goal2-lab/issues/7) | [#5](https://github.com/diegoami/Goal2-lab/issues/5), [#4](https://github.com/diegoami/Goal2-lab/issues/4) |
+| 7 | [#8 Run bounded Goal2 tactical and adaptation experiments](https://github.com/diegoami/Goal2-lab/issues/8) | [#6](https://github.com/diegoami/Goal2-lab/issues/6) |
+| 8 | [#9 Build the bounded Normal match policy](https://github.com/diegoami/Goal2-lab/issues/9) | [#7](https://github.com/diegoami/Goal2-lab/issues/7), [#8](https://github.com/diegoami/Goal2-lab/issues/8) |
+| 9 | [#10 Calibrate Normal on held-out fixtures and human play](https://github.com/diegoami/Goal2-lab/issues/10) | [#9](https://github.com/diegoami/Goal2-lab/issues/9) |
+| 10 | [#11 Verify the browser release and publish its evidence](https://github.com/diegoami/Goal2-lab/issues/11) | [#10](https://github.com/diegoami/Goal2-lab/issues/10) |
+| Later | [#12 Scope optional national-team campaign research after the demo](https://github.com/diegoami/Goal2-lab/issues/12) | After [#11](https://github.com/diegoami/Goal2-lab/issues/11), outside the demo release gates |
+
+The next session takes #2 only. The first playable milestone is #7. The plan describes the source pins, browser and desktop boundaries, existing experiments, substitution profiles, difficulty targets and evidence required for release.
+
+Keep original Goal2 files, private saves and raw private traces out of Git and its releases. Publish redistributable fixtures or verified fixture references, safe receipts, commands and reproducible summaries.
