@@ -2,7 +2,7 @@
 
 Planning and evaluation for a competent, enjoyable, beatable Goal2 opponent. The target is a real watched match in the Goal2 browser app, from human setup to the official result. The opponent gets legal control of its own side, uses information available in the same mode and plays at realistic decision opportunities.
 
-[Development plan and release gates](PLAN.md) · [Tracking issue](https://github.com/diegoami/Goal2-lab/issues/1) · [Goal2 web app](https://goal2.diego-amicabile.workers.dev/)
+[Development plan and release gates](PLAN.md) · [Headless debug specification](HEADLESS-DEBUG.md) · [Tracking issue](https://github.com/diegoami/Goal2-lab/issues/1) · [Goal2 web app](https://goal2.diego-amicabile.workers.dev/)
 
 ## Implementation order
 
