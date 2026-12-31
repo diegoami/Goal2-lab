@@ -1,0 +1,134 @@
+{
+  "result": "blocked",
+  "chromium": "156.0.8078.79",
+  "engine": "rust",
+  "hold": {
+    "arm": "hold",
+    "teams": [
+      "Holland",
+      "Eire"
+    ],
+    "before": {
+      "country": "Holland",
+      "word": "full pitch"
+    },
+    "beforeHash": "4da8811c032b2ab7247365294aee8657592e25f1a23f63407b23f3ab0288c80a",
+    "rejected": null,
+    "after": {
+      "country": "Holland",
+      "word": "full pitch"
+    },
+    "setupRefusal": "2 to 6 managers come later: choose 1.",
+    "renderedNote": "The last five are every player's defaults, unless his own say otherwise.",
+    "openingFrameHash": "2f4d2b338f391dd870910e5eb2a072c401e19d64d9e9f997778d19e7bc1ea219",
+    "openingFrames": 16,
+    "stopped": {
+      "decision": 2,
+      "context": "pause",
+      "country": "Holland",
+      "defence": "full pitch"
+    },
+    "stale": {
+      "error": "The match has gone on since.",
+      "refusal": true
+    },
+    "humanCaptainPrompt": true,
+    "resumedAfterRefusals": true,
+    "pageErrors": []
+  },
+  "attempt": {
+    "arm": "opponent-attempt",
+    "teams": [
+      "Holland",
+      "Eire"
+    ],
+    "before": {
+      "country": "Holland",
+      "word": "full pitch"
+    },
+    "beforeHash": "4da8811c032b2ab7247365294aee8657592e25f1a23f63407b23f3ab0288c80a",
+    "rejected": {
+      "error": "Traceback (most recent call last):\n  File \"/goal2/goal2/webapp/host.py\", line 78, in request\n    answer = getattr(self, name)(**json.loads(text))\nTypeError: Host.team_tactic() got an unexpected keyword argument 'country'\n",
+      "refusal": false
+    },
+    "after": {
+      "country": "Holland",
+      "word": "full pitch"
+    },
+    "setupRefusal": null,
+    "renderedNote": "The last five are every player's defaults, unless his own say otherwise.",
+    "openingFrameHash": "2f4d2b338f391dd870910e5eb2a072c401e19d64d9e9f997778d19e7bc1ea219",
+    "openingFrames": 16,
+    "stopped": {
+      "decision": 2,
+      "context": "pause",
+      "country": "Holland",
+      "defence": "full pitch"
+    },
+    "stale": {
+      "error": "The match has gone on since.",
+      "refusal": true
+    },
+    "humanCaptainPrompt": true,
+    "resumedAfterRefusals": true,
+    "pageErrors": []
+  },
+  "human": {
+    "arm": "human-control",
+    "teams": [
+      "Holland",
+      "Eire"
+    ],
+    "before": {
+      "country": "Holland",
+      "word": "full pitch"
+    },
+    "beforeHash": "4da8811c032b2ab7247365294aee8657592e25f1a23f63407b23f3ab0288c80a",
+    "rejected": null,
+    "after": {
+      "country": "Holland",
+      "word": "half pitch"
+    },
+    "setupRefusal": null,
+    "renderedNote": "Changed just now: defence system full pitch → half pitch.",
+    "openingFrameHash": "2f4d2b338f391dd870910e5eb2a072c401e19d64d9e9f997778d19e7bc1ea219",
+    "openingFrames": 16,
+    "stopped": {
+      "decision": 3,
+      "context": "pause",
+      "country": "Holland",
+      "defence": "half pitch"
+    },
+    "stale": {
+      "error": "The match has gone on since.",
+      "refusal": true
+    },
+    "humanCaptainPrompt": true,
+    "resumedAfterRefusals": true,
+    "pageErrors": []
+  },
+  "pausedAttempt": {
+    "arm": "paused-opponent-attempt",
+    "beforeHash": "4da8811c032b2ab7247365294aee8657592e25f1a23f63407b23f3ab0288c80a",
+    "openingFrameHash": "2f4d2b338f391dd870910e5eb2a072c401e19d64d9e9f997778d19e7bc1ea219",
+    "stopped": {
+      "decision": 2,
+      "context": "pause",
+      "country": "Holland",
+      "defence": "full pitch"
+    },
+    "stale": {
+      "error": "The match has gone on since.",
+      "refusal": true
+    },
+    "wrongSide": {
+      "error": "Traceback (most recent call last):\n  File \"/goal2/goal2/webapp/host.py\", line 78, in request\n    answer = getattr(self, name)(**json.loads(text))\n  File \"/goal2/goal2/webapp/host.py\", line 421, in answer\n    return self._round(lambda day: day.answer(**chosen))\n           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/goal2/goal2/webapp/host.py\", line 389, in _round\n    screens = work(self.day)\n  File \"/goal2/goal2/webapp/host.py\", line 421, in <lambda>\n    return self._round(lambda day: day.answer(**chosen))\n                                   ~~~~~~~~~~^^^^^^^^^^\nTypeError: MatchDay.answer() got an unexpected keyword argument 'country'\n",
+      "refusal": false
+    },
+    "afterFailure": {
+      "error": "No round is being played.",
+      "refusal": true
+    },
+    "publishedCareerAvailable": true
+  }
+}

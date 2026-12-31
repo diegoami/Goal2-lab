@@ -1,0 +1,36 @@
+{
+  "result": "blocked",
+  "qt": "6.12.0",
+  "fixture": {
+    "sides": [
+      8,
+      20
+    ],
+    "human": 20,
+    "opponent": 8,
+    "kind": 1,
+    "index": 9
+  },
+  "before": {
+    "decision": 1,
+    "state_sha256": "fcf990c8f17066932b79f1a989cb8d9d8076395bd049360df17c8ed58bf6acf8",
+    "human_mask": 241,
+    "opponent_mask": 71
+  },
+  "opponent_ui_word": "half pitch",
+  "opponent_screen": "CountryTacticsScreen",
+  "opponent_enter_unchanged": true,
+  "worker_refusal": "SeasonRequestError: invalid season answer",
+  "worker_lost": false,
+  "same_retained_preview": true,
+  "human_edit": {
+    "decision": 2,
+    "state_sha256": "b4157ab72ad37c1d52253c2b639433f59652d8e559be9fca76ba4b5c8a785053",
+    "human_mask": 225,
+    "opponent_mask": 71
+  },
+  "human_word_before": "full pitch",
+  "human_word_after": "half pitch",
+  "human_captain_prompt": true,
+  "live_frames_after_kickoff": 12
+}
