@@ -1,0 +1,4233 @@
+{
+  "browser": "156.0.8078.79",
+  "input": "1bafc2e0f493c8d445125b981aeeb49ce70c841df160872f35518cae141b9331",
+  "results": [
+    {
+      "browserEngine": "python",
+      "bot": {
+        "view": {
+          "actions": {
+            "set_team_tactic": {
+              "elements": [
+                5
+              ],
+              "values": [
+                true
+              ]
+            }
+          },
+          "identity": {
+            "decision": 1,
+            "fixture": [
+              9,
+              1,
+              8,
+              20
+            ],
+            "phase": "pre_match",
+            "revision": 1,
+            "session": "browser-session",
+            "slot": 0,
+            "team": 8
+          },
+          "observation": {
+            "events": [],
+            "minute": 0,
+            "opponent": {
+              "eleven": [
+                {
+                  "player": 381
+                },
+                {
+                  "player": 382
+                },
+                {
+                  "player": 383
+                },
+                {
+                  "player": 384
+                },
+                {
+                  "player": 385
+                },
+                {
+                  "player": 386
+                },
+                {
+                  "player": 387
+                },
+                {
+                  "player": 388
+                },
+                {
+                  "player": 389
+                },
+                {
+                  "player": 390
+                },
+                {
+                  "player": 391
+                }
+              ],
+              "team": 20
+            },
+            "own": {
+              "eleven": [
+                152,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "tactics": [
+                true,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false
+              ],
+              "team": 8
+            },
+            "score": [
+              0,
+              0
+            ]
+          },
+          "rules": {
+            "direct_player_input": false,
+            "fixture_kind": 1,
+            "mode": "watched_management",
+            "profile": "browser_proof",
+            "substitutions_left": null,
+            "substitutions_now": null
+          },
+          "schema": "goal2/match-view/1"
+        },
+        "receipt": {
+          "action_id": "bot-setting",
+          "effective": {
+            "defence_system": "full_pitch"
+          },
+          "reason": null,
+          "schema": "goal2/match-receipt/1",
+          "status": "applied"
+        }
+      },
+      "human": {
+        "actions": {
+          "exchange": {
+            "incoming": [
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ],
+            "outgoing": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ]
+          },
+          "hold": {
+            "default": "captain_default"
+          },
+          "kickoff": {
+            "available": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ]
+          },
+          "set_marking": {
+            "targets": {
+              "383": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "384": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "385": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "386": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "387": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "388": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "389": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "390": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "391": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "394": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "395": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "396": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "397": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "398": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "399": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "400": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ]
+            }
+          },
+          "set_player_tactic": {
+            "elements": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "players": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391,
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ]
+          },
+          "set_position": {
+            "players": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391,
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ],
+            "positions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "set_team_tactic": {
+            "elements": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        },
+        "identity": {
+          "decision": 1,
+          "fixture": [
+            9,
+            1,
+            8,
+            20
+          ],
+          "phase": "pre_match",
+          "revision": 1,
+          "session": "browser-session",
+          "slot": 1,
+          "team": 20
+        },
+        "observation": {
+          "events": [],
+          "minute": 0,
+          "opponent": {
+            "eleven": [
+              {
+                "player": 152,
+                "position": 0
+              },
+              {
+                "player": 143,
+                "position": 2
+              },
+              {
+                "player": 142,
+                "position": 2
+              },
+              {
+                "player": 144,
+                "position": 3
+              },
+              {
+                "player": 145,
+                "position": 4
+              },
+              {
+                "player": 155,
+                "position": 5
+              },
+              {
+                "player": 147,
+                "position": 6
+              },
+              {
+                "player": 148,
+                "position": 7
+              },
+              {
+                "player": 156,
+                "position": 8
+              },
+              {
+                "player": 158,
+                "position": 12
+              },
+              {
+                "player": 159,
+                "position": 13
+              }
+            ],
+            "team": 8
+          },
+          "own": {
+            "bench": [
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ],
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "players": [
+              {
+                "available": true,
+                "energy_bar": 7,
+                "marking": null,
+                "marking_current": null,
+                "player": 381,
+                "position": 0,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 382,
+                "position": 1,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 383,
+                "position": 2,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    false,
+                    true,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    false,
+                    true,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 384,
+                "position": 2,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    false,
+                    true,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    false,
+                    true,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 7,
+                "marking": null,
+                "marking_current": null,
+                "player": 385,
+                "position": 5,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 386,
+                "position": 7,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 387,
+                "position": 8,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 388,
+                "position": 9,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 389,
+                "position": 10,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 10,
+                "marking": null,
+                "marking_current": null,
+                "player": 390,
+                "position": 11,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    false
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 391,
+                "position": 13,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 392,
+                "position": 0,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    false
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 393,
+                "position": 1,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 11,
+                "marking": null,
+                "marking_current": null,
+                "player": 394,
+                "position": 2,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    false,
+                    true,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    false,
+                    true,
+                    null,
+                    false
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 395,
+                "position": 6,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 7,
+                "marking": null,
+                "marking_current": null,
+                "player": 396,
+                "position": 6,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 397,
+                "position": 8,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 398,
+                "position": 11,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 11,
+                "marking": null,
+                "marking_current": null,
+                "player": 399,
+                "position": 13,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 10,
+                "marking": null,
+                "marking_current": null,
+                "player": 400,
+                "position": 13,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              }
+            ],
+            "tactics": [
+              true,
+              false,
+              false,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "team": 20
+          },
+          "score": [
+            0,
+            0
+          ]
+        },
+        "rules": {
+          "direct_player_input": false,
+          "fixture_kind": 1,
+          "mode": "watched_management",
+          "profile": "browser_owner",
+          "substitutions_left": null,
+          "substitutions_now": null
+        },
+        "schema": "goal2/match-view/1"
+      },
+      "applied": {
+        "action_id": "human-setting",
+        "effective": {
+          "value": false
+        },
+        "reason": null,
+        "schema": "goal2/match-receipt/1",
+        "status": "applied"
+      },
+      "pause": {
+        "actions": {
+          "hold": {
+            "default": "resume"
+          },
+          "request_substitution": {
+            "pending": false,
+            "values": [
+              false,
+              true
+            ]
+          },
+          "resume": {},
+          "set_marking": {
+            "targets": {
+              "383": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "384": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "385": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "386": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "387": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "388": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "389": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "390": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "391": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "394": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "395": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "396": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "397": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "398": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "399": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "400": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ]
+            }
+          },
+          "set_player_tactic": {
+            "elements": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "players": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391,
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ]
+          },
+          "set_position": {
+            "players": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391,
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ],
+            "positions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "set_team_tactic": {
+            "elements": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        },
+        "identity": {
+          "decision": 3,
+          "fixture": [
+            9,
+            1,
+            8,
+            20
+          ],
+          "phase": "pause",
+          "revision": 4,
+          "session": "browser-session",
+          "slot": 1,
+          "team": 20
+        },
+        "observation": {
+          "events": [],
+          "minute": 0,
+          "opponent": {
+            "eleven": [
+              {
+                "player": 152,
+                "position": 0
+              },
+              {
+                "player": 143,
+                "position": 2
+              },
+              {
+                "player": 142,
+                "position": 2
+              },
+              {
+                "player": 144,
+                "position": 3
+              },
+              {
+                "player": 145,
+                "position": 4
+              },
+              {
+                "player": 155,
+                "position": 5
+              },
+              {
+                "player": 147,
+                "position": 6
+              },
+              {
+                "player": 148,
+                "position": 7
+              },
+              {
+                "player": 156,
+                "position": 8
+              },
+              {
+                "player": 158,
+                "position": 12
+              },
+              {
+                "player": 159,
+                "position": 13
+              }
+            ],
+            "team": 8
+          },
+          "own": {
+            "bench": [
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ],
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "players": [
+              {
+                "available": true,
+                "energy_bar": 7,
+                "marking": null,
+                "marking_current": null,
+                "player": 381,
+                "position": 0,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 382,
+                "position": 1,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 383,
+                "position": 2,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    false,
+                    true,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    false,
+                    true,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 384,
+                "position": 2,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    false,
+                    true,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    false,
+                    true,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 7,
+                "marking": null,
+                "marking_current": null,
+                "player": 385,
+                "position": 5,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 386,
+                "position": 7,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 387,
+                "position": 8,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 388,
+                "position": 9,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 389,
+                "position": 10,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 10,
+                "marking": null,
+                "marking_current": null,
+                "player": 390,
+                "position": 11,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    false
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 391,
+                "position": 13,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 392,
+                "position": 0,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    false
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 393,
+                "position": 1,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 11,
+                "marking": null,
+                "marking_current": null,
+                "player": 394,
+                "position": 2,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    false,
+                    true,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    false,
+                    true,
+                    null,
+                    false
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 395,
+                "position": 6,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 7,
+                "marking": null,
+                "marking_current": null,
+                "player": 396,
+                "position": 6,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 397,
+                "position": 8,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 398,
+                "position": 11,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 11,
+                "marking": null,
+                "marking_current": null,
+                "player": 399,
+                "position": 13,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 10,
+                "marking": null,
+                "marking_current": null,
+                "player": 400,
+                "position": 13,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              }
+            ],
+            "tactics": [
+              true,
+              false,
+              false,
+              false,
+              false,
+              true,
+              true,
+              true
+            ],
+            "team": 20
+          },
+          "score": [
+            0,
+            0
+          ]
+        },
+        "rules": {
+          "direct_player_input": false,
+          "fixture_kind": 1,
+          "mode": "watched_management",
+          "profile": "browser_owner",
+          "substitutions_left": 255,
+          "substitutions_now": false
+        },
+        "schema": "goal2/match-view/1"
+      },
+      "rejected": [
+        {
+          "schema": "goal2/match-receipt/1",
+          "action_id": "human-setting",
+          "status": "refused",
+          "reason": "wrong_side",
+          "effective": null
+        },
+        {
+          "schema": "goal2/match-receipt/1",
+          "action_id": "stale-target",
+          "status": "refused",
+          "reason": "illegal_value",
+          "effective": null
+        }
+      ],
+      "refresh": "expired"
+    },
+    {
+      "browserEngine": "rust",
+      "bot": null,
+      "human": {
+        "actions": {
+          "exchange": {
+            "incoming": [
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ],
+            "outgoing": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ]
+          },
+          "hold": {
+            "default": "captain_default"
+          },
+          "kickoff": {
+            "available": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ]
+          },
+          "set_marking": {
+            "targets": {
+              "383": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "384": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "385": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "386": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "387": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "388": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "389": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "390": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "391": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "394": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "395": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "396": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "397": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "398": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "399": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "400": [
+                null,
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ]
+            }
+          },
+          "set_player_tactic": {
+            "elements": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "players": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391,
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ]
+          },
+          "set_position": {
+            "players": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391,
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ],
+            "positions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "set_team_tactic": {
+            "elements": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        },
+        "identity": {
+          "decision": 1,
+          "fixture": [
+            9,
+            1,
+            8,
+            20
+          ],
+          "phase": "pre_match",
+          "revision": 1,
+          "session": "browser-session",
+          "slot": 1,
+          "team": 20
+        },
+        "observation": {
+          "events": [],
+          "minute": 0,
+          "opponent": {
+            "eleven": [
+              {
+                "player": 152,
+                "position": 0
+              },
+              {
+                "player": 143,
+                "position": 2
+              },
+              {
+                "player": 142,
+                "position": 2
+              },
+              {
+                "player": 144,
+                "position": 3
+              },
+              {
+                "player": 145,
+                "position": 4
+              },
+              {
+                "player": 155,
+                "position": 5
+              },
+              {
+                "player": 147,
+                "position": 6
+              },
+              {
+                "player": 148,
+                "position": 7
+              },
+              {
+                "player": 156,
+                "position": 8
+              },
+              {
+                "player": 158,
+                "position": 12
+              },
+              {
+                "player": 159,
+                "position": 13
+              }
+            ],
+            "team": 8
+          },
+          "own": {
+            "bench": [
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ],
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "players": [
+              {
+                "available": true,
+                "energy_bar": 7,
+                "marking": null,
+                "marking_current": null,
+                "player": 381,
+                "position": 0,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 382,
+                "position": 1,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 383,
+                "position": 2,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    false,
+                    true,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    false,
+                    true,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 384,
+                "position": 2,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    false,
+                    true,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    false,
+                    true,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 7,
+                "marking": null,
+                "marking_current": null,
+                "player": 385,
+                "position": 5,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 386,
+                "position": 7,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 387,
+                "position": 8,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 388,
+                "position": 9,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 389,
+                "position": 10,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 10,
+                "marking": null,
+                "marking_current": null,
+                "player": 390,
+                "position": 11,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    false
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 391,
+                "position": 13,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 392,
+                "position": 0,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    false
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 393,
+                "position": 1,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 11,
+                "marking": null,
+                "marking_current": null,
+                "player": 394,
+                "position": 2,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    false,
+                    true,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    false,
+                    true,
+                    null,
+                    false
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 395,
+                "position": 6,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 7,
+                "marking": null,
+                "marking_current": null,
+                "player": 396,
+                "position": 6,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 397,
+                "position": 8,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 398,
+                "position": 11,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 11,
+                "marking": null,
+                "marking_current": null,
+                "player": 399,
+                "position": 13,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 10,
+                "marking": null,
+                "marking_current": null,
+                "player": 400,
+                "position": 13,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              }
+            ],
+            "tactics": [
+              true,
+              false,
+              false,
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            "team": 20
+          },
+          "score": [
+            0,
+            0
+          ]
+        },
+        "rules": {
+          "direct_player_input": false,
+          "fixture_kind": 1,
+          "mode": "watched_management",
+          "profile": "browser_owner",
+          "substitutions_left": null,
+          "substitutions_now": null
+        },
+        "schema": "goal2/match-view/1"
+      },
+      "applied": {
+        "action_id": "human-setting",
+        "effective": {
+          "value": false
+        },
+        "reason": null,
+        "schema": "goal2/match-receipt/1",
+        "status": "applied"
+      },
+      "pause": {
+        "actions": {
+          "hold": {
+            "default": "resume"
+          },
+          "request_substitution": {
+            "pending": false,
+            "values": [
+              false,
+              true
+            ]
+          },
+          "resume": {},
+          "set_marking": {
+            "targets": {
+              "383": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "384": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "385": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "386": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "387": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "388": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "389": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "390": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "391": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "394": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "395": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "396": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "397": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "398": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "399": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ],
+              "400": [
+                0,
+                143,
+                142,
+                144,
+                145,
+                155,
+                147,
+                148,
+                156,
+                158,
+                159
+              ]
+            }
+          },
+          "set_player_tactic": {
+            "elements": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "players": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391,
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ]
+          },
+          "set_position": {
+            "players": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391,
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ],
+            "positions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "set_team_tactic": {
+            "elements": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        },
+        "identity": {
+          "decision": 3,
+          "fixture": [
+            9,
+            1,
+            8,
+            20
+          ],
+          "phase": "pause",
+          "revision": 4,
+          "session": "browser-session",
+          "slot": 1,
+          "team": 20
+        },
+        "observation": {
+          "events": [],
+          "minute": 0,
+          "opponent": {
+            "eleven": [
+              {
+                "player": 152,
+                "position": 0
+              },
+              {
+                "player": 143,
+                "position": 2
+              },
+              {
+                "player": 142,
+                "position": 2
+              },
+              {
+                "player": 144,
+                "position": 3
+              },
+              {
+                "player": 145,
+                "position": 4
+              },
+              {
+                "player": 155,
+                "position": 5
+              },
+              {
+                "player": 147,
+                "position": 6
+              },
+              {
+                "player": 148,
+                "position": 7
+              },
+              {
+                "player": 156,
+                "position": 8
+              },
+              {
+                "player": 158,
+                "position": 12
+              },
+              {
+                "player": 159,
+                "position": 13
+              }
+            ],
+            "team": 8
+          },
+          "own": {
+            "bench": [
+              392,
+              393,
+              394,
+              395,
+              396,
+              397,
+              398,
+              399,
+              400
+            ],
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "players": [
+              {
+                "available": true,
+                "energy_bar": 7,
+                "marking": null,
+                "marking_current": null,
+                "player": 381,
+                "position": 0,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 382,
+                "position": 1,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 383,
+                "position": 2,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    false,
+                    true,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    false,
+                    true,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 384,
+                "position": 2,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    false,
+                    true,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    false,
+                    true,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 7,
+                "marking": null,
+                "marking_current": null,
+                "player": 385,
+                "position": 5,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 386,
+                "position": 7,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 387,
+                "position": 8,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 388,
+                "position": 9,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 389,
+                "position": 10,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 10,
+                "marking": null,
+                "marking_current": null,
+                "player": 390,
+                "position": 11,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    false
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 391,
+                "position": 13,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 392,
+                "position": 0,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    false
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 393,
+                "position": 1,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    true,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 11,
+                "marking": null,
+                "marking_current": null,
+                "player": 394,
+                "position": 2,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    false,
+                    true,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    false,
+                    true,
+                    null,
+                    false
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 395,
+                "position": 6,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 7,
+                "marking": null,
+                "marking_current": null,
+                "player": 396,
+                "position": 6,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 397,
+                "position": 8,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 14,
+                "marking": null,
+                "marking_current": null,
+                "player": 398,
+                "position": 11,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 11,
+                "marking": null,
+                "marking_current": null,
+                "player": 399,
+                "position": 13,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              },
+              {
+                "available": true,
+                "energy_bar": 10,
+                "marking": null,
+                "marking_current": null,
+                "player": 400,
+                "position": 13,
+                "tactics": {
+                  "defaults": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "effective": [
+                    true,
+                    false,
+                    false,
+                    false
+                  ],
+                  "overrides": [
+                    null,
+                    null,
+                    null,
+                    null
+                  ]
+                }
+              }
+            ],
+            "tactics": [
+              true,
+              false,
+              false,
+              false,
+              false,
+              true,
+              true,
+              true
+            ],
+            "team": 20
+          },
+          "score": [
+            0,
+            0
+          ]
+        },
+        "rules": {
+          "direct_player_input": false,
+          "fixture_kind": 1,
+          "mode": "watched_management",
+          "profile": "browser_owner",
+          "substitutions_left": 255,
+          "substitutions_now": false
+        },
+        "schema": "goal2/match-view/1"
+      },
+      "rejected": [
+        {
+          "schema": "goal2/match-receipt/1",
+          "action_id": "human-setting",
+          "status": "refused",
+          "reason": "wrong_side",
+          "effective": null
+        },
+        {
+          "schema": "goal2/match-receipt/1",
+          "action_id": "stale-target",
+          "status": "refused",
+          "reason": "illegal_value",
+          "effective": null
+        }
+      ],
+      "refresh": "expired"
+    }
+  ]
+}
