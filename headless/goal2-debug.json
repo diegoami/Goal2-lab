@@ -1,0 +1,29 @@
+{
+  "schema": "goal2/headless-debug/1",
+  "pins": {
+    "goal2": "18b606fd87ddef48c843dbb143f678e687538e6d",
+    "engine": "e54b7d85fd6890f035b4d82c1ee7513e2072d5d8",
+    "dat": "bc5e5c04434d31f350eb7803afc3810333393e049d50dde559797a5b068c60ca",
+    "image": "e0afff6751747233f6ab8b9ba73dab0790b7509f15257ed7ae24f528b935657d"
+  },
+  "starts": {
+    "holland": {"kind": "career", "rules": "original", "fixture": [8, 20, 9, 1], "clock": "1990-12-25T08:00:00", "managed": 20, "manager": "K Ees"},
+    "eire": {"kind": "career", "rules": "original", "fixture": [8, 20, 9, 1], "clock": "1990-12-25T08:00:00", "managed": 8, "manager": "K Ees"},
+    "keeper": {"kind": "synthetic", "rules": "original", "fixture": [7, 19, 21, 1], "managed": 7, "seed": 45009, "delay": 0},
+    "dismissal": {"kind": "synthetic", "rules": "original", "fixture": [7, 19, 40, 200], "managed": 7, "seed": 1, "delay": 0}
+  },
+  "scenarios": {
+    "late-lead": {"start": "holland", "controllers": ["script", "script"], "setup": {"0": ["full_pitch"], "1": ["first_captain"]}, "pause": {"minute": 75, "leading_team": 20}},
+    "late-lead-change": {"start": "holland", "controllers": ["script", "script"], "setup": {"0": ["full_pitch"], "1": ["first_captain"]}, "pause": {"minute": 75, "leading_team": 20}, "live": "late-defence", "live_team": 20},
+    "keeper": {"start": "keeper", "controllers": ["script", "script"], "live": "keeper-cover"},
+    "dismissal": {"start": "dismissal", "controllers": ["script", "script"], "dismissal": 131}
+  },
+  "batches": {
+    "late-lead-fork": {"fork": ["late-lead", "late-lead-change"]},
+    "paired": {
+      "starts": ["holland", "eire"],
+      "controller_assignments": [["script", "native"], ["native", "script"]],
+      "arms": ["hold", "personnel", "tactic", "combined"]
+    }
+  }
+}
