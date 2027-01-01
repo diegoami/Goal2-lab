@@ -1,0 +1,227 @@
+{
+  "budgets": [
+    {
+      "excess": "No substitutions remain.",
+      "exchanges": [
+        {
+          "after": 4,
+          "before": 5,
+          "off": 122,
+          "on": 133
+        },
+        {
+          "after": 3,
+          "before": 4,
+          "off": 123,
+          "on": 134
+        },
+        {
+          "after": 2,
+          "before": 3,
+          "off": 124,
+          "on": 135
+        },
+        {
+          "after": 1,
+          "before": 2,
+          "off": 125,
+          "on": 136
+        },
+        {
+          "after": 0,
+          "before": 1,
+          "off": 126,
+          "on": 137
+        }
+      ],
+      "initial": 5,
+      "kind": 1,
+      "managed": 7,
+      "profile": "original",
+      "resumed": {
+        "kind": "commentary",
+        "minute": 46
+      }
+    },
+    {
+      "excess": "No substitutions remain.",
+      "exchanges": [
+        {
+          "after": 1,
+          "before": 2,
+          "off": 362,
+          "on": 373
+        },
+        {
+          "after": 0,
+          "before": 1,
+          "off": 363,
+          "on": 374
+        }
+      ],
+      "initial": 2,
+      "kind": 200,
+      "managed": 19,
+      "profile": "original",
+      "resumed": {
+        "kind": "commentary",
+        "minute": 46
+      }
+    },
+    {
+      "excess": null,
+      "exchanges": [
+        {
+          "after": 254,
+          "before": 255,
+          "off": 362,
+          "on": 373
+        },
+        {
+          "after": 253,
+          "before": 254,
+          "off": 363,
+          "on": 374
+        },
+        {
+          "after": 252,
+          "before": 253,
+          "off": 364,
+          "on": 375
+        },
+        {
+          "after": 251,
+          "before": 252,
+          "off": 365,
+          "on": 376
+        },
+        {
+          "after": 250,
+          "before": 251,
+          "off": 366,
+          "on": 377
+        },
+        {
+          "after": 249,
+          "before": 250,
+          "off": 367,
+          "on": 378
+        }
+      ],
+      "initial": 255,
+      "kind": 1,
+      "managed": 19,
+      "profile": "owner",
+      "resumed": {
+        "kind": "commentary",
+        "minute": 46
+      }
+    },
+    {
+      "excess": "No substitutions remain.",
+      "exchanges": [
+        {
+          "after": 4,
+          "before": 5,
+          "off": 122,
+          "on": 133
+        },
+        {
+          "after": 3,
+          "before": 4,
+          "off": 123,
+          "on": 134
+        },
+        {
+          "after": 2,
+          "before": 3,
+          "off": 124,
+          "on": 135
+        },
+        {
+          "after": 1,
+          "before": 2,
+          "off": 125,
+          "on": 136
+        },
+        {
+          "after": 0,
+          "before": 1,
+          "off": 126,
+          "on": 137
+        }
+      ],
+      "initial": 5,
+      "kind": 200,
+      "managed": 7,
+      "profile": "owner",
+      "resumed": {
+        "kind": "commentary",
+        "minute": 46
+      }
+    }
+  ],
+  "extra_time": {
+    "exchanges": [
+      {
+        "minute": 57,
+        "off": 362,
+        "on": 373
+      },
+      {
+        "minute": 57,
+        "off": 379,
+        "on": 368
+      },
+      {
+        "minute": 57,
+        "off": 370,
+        "on": 371
+      },
+      {
+        "minute": 81,
+        "off": 376,
+        "on": 366
+      },
+      {
+        "minute": 89,
+        "off": 122,
+        "on": 133
+      },
+      {
+        "minute": 105,
+        "off": 133,
+        "on": 134
+      }
+    ],
+    "score": [
+      0,
+      0
+    ],
+    "stops": [
+      {
+        "half": 1,
+        "left": 5,
+        "minute": 89,
+        "native_admission": true,
+        "pair": [
+          122,
+          133
+        ],
+        "refusal": "edit_only needs a legal stopped bench, a supported paused-menu edit or a configured pre-match edit, without play-on inputs"
+      },
+      {
+        "half": 2,
+        "left": 4,
+        "minute": 105,
+        "native_admission": true,
+        "pair": [
+          133,
+          134
+        ],
+        "refusal": "edit_only needs a legal stopped bench, a supported paused-menu edit or a configured pre-match edit, without play-on inputs"
+      }
+    ]
+  },
+  "source": "e0afff6751747233f6ab8b9ba73dab0790b7509f15257ed7ae24f528b935657d"
+}
