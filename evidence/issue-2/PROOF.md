@@ -1,7 +1,7 @@
 # Goal2 Lab #2 · Opposing tactic through the browser worker
 
 The loopback-only browser build runs Goal2
-`6d38c2d227a0b9ebe22638882be1066a54ff375f` in Chromium
+`4d16dc45e52089ea3d7171daf822e87dc6d3c156` in Chromium
 `156.0.8078.79`. Both proof arms use Pyodide `314.0.8` with the
 approved archaeology #765 overlay at
 `eac15c7110b0585d984a177c91abdb9e05305b97` over the release vendor.
@@ -72,10 +72,12 @@ cmp "$GOAL2_RECEIPT/opponent-proof.json" evidence/issue-2/opponent-proof.json
 | --- | --- |
 | Authorized `GOAL.DAT` | `bc5e5c04434d31f350eb7803afc3810333393e049d50dde559797a5b068c60ca` |
 | Generated career | `1bafc2e0f493c8d445125b981aeeb49ce70c841df160872f35518cae141b9331` |
-| Hold and treatment `goal2.zip` | `c8eaafaf059880a81d079990e764b131574eedaed0a4c79f70b6222fcdea38c6` |
+| Hold and treatment `goal2.zip` | `29d4f5f54b4ab8ee1e3f1a7f3850df71ba41e3dad44f8be6f4f6b78fbddbe5db` |
 | Hold `worker.js` | `ed43c7246a3a31e9e4cbf3a3abfd7207057905f8aff25aa34822906dea851260` |
 | Treatment `worker.js` | `951076b8c0b8194b6ca45871c3b974f8fcf0250c17f0331dc0634deddb450b45` |
-| Stock `goal2.zip` | `fef9b497efbace4ee1e6c3af1bc34d8e47f1b93c30659e35c218b0e1dd2a8459` |
+| Stock `goal2.zip` | `ece5941f8f073f19d13dbc326fcb500ce8fbc5fc35abe0d6d63cd526d79081fd` |
 
 Both input digests matched after the runs. Goal2 Lab contains the receipt,
 the browser harness, and a crop of each readback.
+The paired receipt and both crops reproduced byte for byte after the
+stock worker constructor fix.
