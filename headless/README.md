@@ -79,3 +79,7 @@ goal difference against the hold arm from the same start and assignment.
 Reversed assignments are averaged within each start first. The exact
 two-sided sign-flip calculation uses those independent start means.
 [Results and denominators](../evidence/issue-16/README.md)
+
+For the newer opt-in opposing captain, position, substitution, restart and
+shootout choices, use the local worker protocol and its dedicated proof.
+[Opposing-side choices](../evidence/issue-769/README.md)
