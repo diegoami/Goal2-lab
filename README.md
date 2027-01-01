@@ -23,3 +23,5 @@ Planning and evaluation for a competent, enjoyable, beatable Goal2 opponent. The
 The browser proof is tracked in #2 and the first playable browser milestone in #7. The side-specific watched match contract has its schema, phase matrix and redacted conformance receipts in the Lab #3 evidence. [Side-specific match contract](evidence/issue-3/README.md) The local debug runner supports two-sided setup, live management, replay and paired experiments on the verified Python routes. [Commands and manifests](headless/README.md) · [Headless debug tracker](https://github.com/diegoami/Goal2-lab/issues/13)
 
 Keep original Goal2 files, private saves and raw private traces out of Git and its releases. Publish redistributable fixtures or verified fixture references, safe receipts, commands and reproducible summaries.
+
+The Lab #4 receipt records the owner and original substitution profiles, the browser recovery sequence, and the extra-time edit gap. [Bench profiles and recovery](evidence/issue-4/README.md)

@@ -1,0 +1,117 @@
+{
+  "engine": "rust",
+  "chromium": "156.0.8078.79",
+  "input": "cca663c108db7d25be0264763986b7ad226eb08e1cec3f4725cab79cec11e14d",
+  "fixture": [
+    9,
+    1,
+    8,
+    20
+  ],
+  "registered": 22,
+  "filled": [
+    2618,
+    2629
+  ],
+  "statuses": [
+    "pending",
+    "cancelled",
+    "expired",
+    "offered",
+    "timeout",
+    "accepted",
+    "applied",
+    "duplicate",
+    "refused"
+  ],
+  "offerDecisions": [
+    6,
+    7
+  ],
+  "exchange": {
+    "outgoing": 387,
+    "incoming": 2618,
+    "prior": 255,
+    "remaining": 254,
+    "before": [
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391
+    ],
+    "after": [
+      381,
+      382,
+      2618,
+      384,
+      383,
+      385,
+      386,
+      388,
+      389,
+      390,
+      391
+    ],
+    "formation": [
+      "3-6-1",
+      "4-5-1"
+    ],
+    "outgoingWasCaptain": true,
+    "eligibleBench": [
+      11,
+      10
+    ],
+    "outgoingEnergyBar": [
+      14,
+      13
+    ]
+  },
+  "competitive": {
+    "fixture": [
+      202,
+      2,
+      20,
+      4
+    ],
+    "exchanges": [
+      {
+        "outgoing": 382,
+        "incoming": 393,
+        "remaining": 4
+      },
+      {
+        "outgoing": 2618,
+        "incoming": 394,
+        "remaining": 3
+      },
+      {
+        "outgoing": 384,
+        "incoming": 395,
+        "remaining": 2
+      },
+      {
+        "outgoing": 383,
+        "incoming": 396,
+        "remaining": 1
+      },
+      {
+        "outgoing": 385,
+        "incoming": 397,
+        "remaining": 0
+      }
+    ],
+    "firstExcess": "action_unavailable"
+  },
+  "publication": {
+    "reloaded": true,
+    "staleWorker": "expired",
+    "liveRoundRolledBack": true
+  }
+}

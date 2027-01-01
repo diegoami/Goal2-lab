@@ -1,0 +1,149 @@
+[
+  {
+    "bench": 9,
+    "capacity": 20,
+    "exchanges": [
+      {
+        "after": 254,
+        "before": 255,
+        "from_role": 1,
+        "off": 383,
+        "on": 393,
+        "outgoing_role": 2,
+        "to_role": 1
+      },
+      {
+        "after": 253,
+        "before": 254,
+        "from_role": 2,
+        "off": 382,
+        "on": 394,
+        "outgoing_role": 1,
+        "to_role": 2
+      },
+      {
+        "after": 252,
+        "before": 253,
+        "from_role": 6,
+        "off": 384,
+        "on": 395,
+        "outgoing_role": 2,
+        "to_role": 6
+      },
+      {
+        "after": 251,
+        "before": 252,
+        "from_role": 6,
+        "off": 385,
+        "on": 396,
+        "outgoing_role": 5,
+        "to_role": 6
+      },
+      {
+        "after": 250,
+        "before": 251,
+        "from_role": 8,
+        "off": 386,
+        "on": 397,
+        "outgoing_role": 7,
+        "to_role": 8
+      },
+      {
+        "after": 249,
+        "before": 250,
+        "from_role": 11,
+        "off": 387,
+        "on": 398,
+        "outgoing_role": 8,
+        "to_role": 11
+      }
+    ],
+    "extras": [],
+    "fixture": [
+      9,
+      1,
+      8,
+      20
+    ]
+  },
+  {
+    "bench": 9,
+    "capacity": 22,
+    "exchanges": [
+      {
+        "after": 254,
+        "before": 255,
+        "from_role": 1,
+        "off": 383,
+        "on": 393,
+        "outgoing_role": 2,
+        "to_role": 1
+      }
+    ],
+    "extras": [],
+    "fixture": [
+      9,
+      1,
+      8,
+      20
+    ]
+  },
+  {
+    "bench": 10,
+    "capacity": 22,
+    "exchanges": [
+      {
+        "after": 254,
+        "before": 255,
+        "from_role": 1,
+        "off": 383,
+        "on": 2618,
+        "outgoing_role": 2,
+        "to_role": 1
+      }
+    ],
+    "extras": [
+      2618
+    ],
+    "fixture": [
+      9,
+      1,
+      8,
+      20
+    ]
+  },
+  {
+    "bench": 11,
+    "capacity": 22,
+    "exchanges": [
+      {
+        "after": 254,
+        "before": 255,
+        "from_role": 1,
+        "off": 383,
+        "on": 2618,
+        "outgoing_role": 2,
+        "to_role": 1
+      },
+      {
+        "after": 253,
+        "before": 254,
+        "from_role": 1,
+        "off": 384,
+        "on": 2629,
+        "outgoing_role": 2,
+        "to_role": 1
+      }
+    ],
+    "extras": [
+      2618,
+      2629
+    ],
+    "fixture": [
+      9,
+      1,
+      8,
+      20
+    ]
+  }
+]
