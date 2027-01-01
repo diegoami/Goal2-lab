@@ -4,6 +4,7 @@ on:
     paths:
       - "headless/**"
       - "evidence/issue-15/verify_live.py"
+      - "evidence/issue-16/**"
       - ".github/workflows/headless.yml"
   workflow_dispatch:
 permissions:

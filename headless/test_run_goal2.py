@@ -1,5 +1,7 @@
 """Small regressions for the paired comparison and policy boundary."""
 
+import json
+from pathlib import Path
 import unittest
 
 from run_goal2 import first_draw_difference, setup_policy, team_projection, uncertainty
@@ -29,6 +31,24 @@ class TestManifestPolicies(unittest.TestCase):
         self.assertEqual(effects["effects_by_start"], {"one": 2, "two": 1})
         self.assertEqual((effects["pairs"], effects["independent_starts"], effects["mean"],
                           effects["two_sided_sign_flip_p"]), (4, 2, 1.5, 0.5))
+
+
+    def test_published_pilot_pairs_and_stock_hold(self):
+        evidence = Path(__file__).resolve().parents[1] / "evidence/issue-16"
+        batch = json.loads((evidence / "paired.json").read_bytes())
+        self.assertEqual(batch["totals"], dict(attempted=16, completed=16, refused=0, timed_out=0,
+                                                unsupported=0, incomplete=0, offer_expiries=0))
+        for arm, pairs in batch["pairs"].items():
+            self.assertEqual(len(pairs), 4)
+            self.assertEqual(uncertainty(pairs), batch["uncertainty"][arm])
+            self.assertTrue(all(pair["first_random_divergence"]["draw"] for pair in pairs))
+        for trial in batch["runs"].values():
+            self.assertTrue(trial["source_files_unchanged"])
+            self.assertFalse(trial["career_published"])
+        stock = json.loads((evidence / "stock-parity.json").read_bytes())
+        hold = batch["runs"]["holland-0-hold"]
+        self.assertEqual([stock[k] for k in ("event_sha256", "draws_sha256", "result")],
+                         [hold[k] for k in ("event_sha256", "draws_sha256", "result")])
 
 
 if __name__ == "__main__":
