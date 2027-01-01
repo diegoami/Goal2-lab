@@ -20,6 +20,6 @@ Planning and evaluation for a competent, enjoyable, beatable Goal2 opponent. The
 | 10 | [#11 Verify the browser release and publish its evidence](https://github.com/diegoami/Goal2-lab/issues/11) | [#10](https://github.com/diegoami/Goal2-lab/issues/10) |
 | Later | [#12 Scope optional national-team campaign research after the demo](https://github.com/diegoami/Goal2-lab/issues/12) | After [#11](https://github.com/diegoami/Goal2-lab/issues/11), outside the demo release gates |
 
-The browser proof is tracked in #2 and the first playable browser milestone in #7. The local debug runner supports two-sided setup, live management, replay and paired experiments on the verified Python routes. [Commands and manifests](headless/README.md) · [Headless debug tracker](https://github.com/diegoami/Goal2-lab/issues/13)
+The browser proof is tracked in #2 and the first playable browser milestone in #7. The side-specific watched match contract has its schema, phase matrix and redacted conformance receipts in the Lab #3 evidence. [Side-specific match contract](evidence/issue-3/README.md) The local debug runner supports two-sided setup, live management, replay and paired experiments on the verified Python routes. [Commands and manifests](headless/README.md) · [Headless debug tracker](https://github.com/diegoami/Goal2-lab/issues/13)
 
 Keep original Goal2 files, private saves and raw private traces out of Git and its releases. Publish redistributable fixtures or verified fixture references, safe receipts, commands and reproducible summaries.

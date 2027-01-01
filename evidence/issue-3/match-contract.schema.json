@@ -1,0 +1,586 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Goal2 side-specific match contract v1",
+  "oneOf": [{"$ref": "#/$defs/view"}, {"$ref": "#/$defs/command"}, {"$ref": "#/$defs/receipt"}],
+  "$defs": {
+    "identity": {
+      "type": "object",
+      "properties": {
+        "session": {"type": "string", "minLength": 1},
+        "fixture": {"type": "array", "items": {"type": "integer", "minimum": 0}, "minItems": 4, "maxItems": 4},
+        "slot": {"enum": [0, 1]},
+        "team": {"type": "integer", "minimum": 0},
+        "phase": {
+          "enum": [
+            "pre_match",
+            "pause",
+            "half_time",
+            "extra_time",
+            "substitution",
+            "substitution_opportunity",
+            "set_piece",
+            "shootout_order",
+            "post_match",
+            "opponent_captain",
+            "opponent_set_piece",
+            "opponent_shootout_order",
+            "opponent_substitution"
+          ]
+        },
+        "decision": {"anyOf": [{"type": "integer", "minimum": 0}, {"type": "null"}]},
+        "revision": {"type": "integer", "minimum": 1}
+      },
+      "required": ["session", "fixture", "slot", "team", "phase", "decision", "revision"],
+      "additionalProperties": false
+    },
+    "personalTactics": {
+      "type": "object",
+      "properties": {
+        "defaults": {"type": "array", "items": {"type": "boolean"}, "minItems": 4, "maxItems": 4},
+        "overrides": {
+          "type": "array",
+          "items": {"anyOf": [{"type": "boolean"}, {"type": "null"}]},
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "effective": {"type": "array", "items": {"type": "boolean"}, "minItems": 4, "maxItems": 4}
+      },
+      "required": ["defaults", "overrides", "effective"],
+      "additionalProperties": false
+    },
+    "player": {
+      "type": "object",
+      "properties": {
+        "player": {"type": "integer", "minimum": 0},
+        "position": {"type": "integer", "minimum": 0},
+        "available": {"type": "boolean"},
+        "energy_bar": {"anyOf": [{"type": "integer", "minimum": 0, "maximum": 14}, {"type": "null"}]},
+        "tactics": {"$ref": "#/$defs/personalTactics"},
+        "marking": {"anyOf": [{"type": "integer", "minimum": 0}, {"type": "null"}]},
+        "marking_current": {"anyOf": [{"type": "boolean"}, {"type": "null"}]}
+      },
+      "required": ["player", "position", "available", "energy_bar", "tactics", "marking", "marking_current"],
+      "additionalProperties": false
+    },
+    "view": {
+      "type": "object",
+      "properties": {
+        "schema": {"const": "goal2/match-view/1"},
+        "identity": {"$ref": "#/$defs/identity"},
+        "observation": {
+          "type": "object",
+          "properties": {
+            "minute": {"type": "integer", "minimum": 0},
+            "score": {
+              "type": "array",
+              "items": {"type": "integer", "minimum": 0},
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "shootout_score": {
+              "type": "array",
+              "items": {"type": "integer", "minimum": 0},
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "own": {
+              "type": "object",
+              "properties": {
+                "team": {"type": "integer", "minimum": 0},
+                "eleven": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+                "bench": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+                "tactics": {"type": "array", "items": {"type": "boolean"}, "minItems": 8, "maxItems": 8},
+                "players": {"type": "array", "items": {"$ref": "#/$defs/player"}}
+              },
+              "required": ["team"],
+              "additionalProperties": false
+            },
+            "opponent": {
+              "type": "object",
+              "properties": {
+                "team": {"type": "integer", "minimum": 0},
+                "eleven": {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "player": {"type": "integer", "minimum": 0},
+                          "position": {"anyOf": [{"type": "integer", "minimum": 0}, {"type": "null"}]}
+                        },
+                        "required": ["player"],
+                        "additionalProperties": false
+                      },
+                      {"type": "null"}
+                    ]
+                  }
+                }
+              },
+              "required": ["team"],
+              "additionalProperties": false
+            },
+            "events": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "goal",
+                      "goal_disallowed",
+                      "injury",
+                      "sending_off",
+                      "substitution",
+                      "half_time",
+                      "extra_time",
+                      "shootout_kick",
+                      "full_time"
+                    ]
+                  },
+                  "minute": {"type": "integer", "minimum": 0},
+                  "score": {
+                    "type": "array",
+                    "items": {"type": "integer", "minimum": 0},
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                },
+                "required": ["kind", "minute", "score"],
+                "additionalProperties": false
+              }
+            },
+            "prompt": {
+              "type": "object",
+              "properties": {
+                "keeper_unavailable": {"type": "boolean"},
+                "role": {"type": "integer", "minimum": 0},
+                "current": {"anyOf": [{"type": "integer", "minimum": 0}, {"type": "null"}]},
+                "half": {"enum": [1, 2]}
+              },
+              "required": [],
+              "additionalProperties": false
+            }
+          },
+          "required": ["minute", "score", "own", "opponent", "events"],
+          "additionalProperties": false
+        },
+        "rules": {
+          "type": "object",
+          "properties": {
+            "mode": {"const": "watched_management"},
+            "profile": {"enum": ["browser_owner", "browser_proof", "original", "owner"]},
+            "fixture_kind": {"type": "integer", "minimum": 0},
+            "direct_player_input": {"const": false},
+            "substitutions_left": {"anyOf": [{"type": "integer", "minimum": 0}, {"type": "null"}]},
+            "substitutions_now": {"anyOf": [{"type": "boolean"}, {"type": "null"}]}
+          },
+          "required": [
+            "mode",
+            "profile",
+            "fixture_kind",
+            "direct_player_input",
+            "substitutions_left",
+            "substitutions_now"
+          ],
+          "additionalProperties": false
+        },
+        "actions": {
+          "type": "object",
+          "properties": {
+            "hold": {
+              "type": "object",
+              "properties": {"default": {"type": "string"}},
+              "required": ["default"],
+              "additionalProperties": false
+            },
+            "resume": {"type": "object", "properties": {}, "required": [], "additionalProperties": false},
+            "finish": {"type": "object", "properties": {}, "required": [], "additionalProperties": false},
+            "kickoff": {
+              "type": "object",
+              "properties": {
+                "available": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+                "maximum": {"type": "integer", "minimum": 0}
+              },
+              "required": ["available"],
+              "additionalProperties": false
+            },
+            "taker": {
+              "type": "object",
+              "properties": {
+                "available": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+                "maximum": {"type": "integer", "minimum": 0}
+              },
+              "required": ["available"],
+              "additionalProperties": false
+            },
+            "shootout_order": {
+              "type": "object",
+              "properties": {
+                "available": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+                "maximum": {"type": "integer", "minimum": 0}
+              },
+              "required": ["available"],
+              "additionalProperties": false
+            },
+            "offer": {
+              "type": "object",
+              "properties": {
+                "values": {"type": "array", "items": {"enum": ["accept", "timeout"]}},
+                "keeper_unavailable": {"type": "boolean"}
+              },
+              "required": ["values"],
+              "additionalProperties": false
+            },
+            "set_team_tactic": {
+              "type": "object",
+              "properties": {
+                "elements": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+                "values": {"type": "array", "items": {"type": "boolean"}}
+              },
+              "required": ["elements"],
+              "additionalProperties": false
+            },
+            "set_player_tactic": {
+              "type": "object",
+              "properties": {
+                "players": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+                "elements": {"type": "array", "items": {"type": "integer", "minimum": 0}}
+              },
+              "required": ["players", "elements"],
+              "additionalProperties": false
+            },
+            "set_marking": {
+              "type": "object",
+              "properties": {
+                "targets": {
+                  "type": "object",
+                  "patternProperties": {
+                    "^[1-9][0-9]*$": {
+                      "type": "array",
+                      "items": {"anyOf": [{"type": "integer", "minimum": 0}, {"type": "null"}]}
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "required": ["targets"],
+              "additionalProperties": false
+            },
+            "set_position": {
+              "type": "object",
+              "properties": {
+                "players": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+                "positions": {"type": "array", "items": {"type": "integer", "minimum": 0}}
+              },
+              "required": ["players", "positions"],
+              "additionalProperties": false
+            },
+            "exchange": {
+              "type": "object",
+              "properties": {
+                "outgoing": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+                "incoming": {"type": "array", "items": {"type": "integer", "minimum": 0}}
+              },
+              "required": ["outgoing", "incoming"],
+              "additionalProperties": false
+            },
+            "request_substitution": {
+              "type": "object",
+              "properties": {
+                "pending": {"type": "boolean"},
+                "values": {"type": "array", "items": {"type": "boolean"}}
+              },
+              "required": ["pending", "values"],
+              "additionalProperties": false
+            },
+            "configure_team": {
+              "type": "object",
+              "properties": {
+                "fields": {
+                  "type": "array",
+                  "items": {
+                    "enum": ["eleven", "positions", "defence_system", "own_tactics", "marking", "captain"]
+                  }
+                }
+              },
+              "required": ["fields"],
+              "additionalProperties": false
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": ["schema", "identity", "observation", "rules", "actions"],
+      "additionalProperties": false
+    },
+    "command": {
+      "type": "object",
+      "properties": {
+        "schema": {"const": "goal2/match-command/1"},
+        "identity": {"$ref": "#/$defs/identity"},
+        "action_id": {"type": "string", "minLength": 1, "maxLength": 96},
+        "action": {
+          "enum": [
+            "hold",
+            "resume",
+            "finish",
+            "kickoff",
+            "taker",
+            "shootout_order",
+            "offer",
+            "set_team_tactic",
+            "set_player_tactic",
+            "set_marking",
+            "set_position",
+            "exchange",
+            "request_substitution",
+            "configure_team"
+          ]
+        },
+        "value": {}
+      },
+      "required": ["schema", "identity", "action_id", "action", "value"],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {"properties": {"action": {"const": "hold"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/hold"}}}
+        },
+        {
+          "if": {"properties": {"action": {"const": "resume"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/resume"}}}
+        },
+        {
+          "if": {"properties": {"action": {"const": "finish"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/finish"}}}
+        },
+        {
+          "if": {"properties": {"action": {"const": "kickoff"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/kickoff"}}}
+        },
+        {
+          "if": {"properties": {"action": {"const": "taker"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/taker"}}}
+        },
+        {
+          "if": {"properties": {"action": {"const": "shootout_order"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/shootout_order"}}}
+        },
+        {
+          "if": {"properties": {"action": {"const": "offer"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/offer"}}}
+        },
+        {
+          "if": {"properties": {"action": {"const": "set_team_tactic"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/set_team_tactic"}}}
+        },
+        {
+          "if": {"properties": {"action": {"const": "set_player_tactic"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/set_player_tactic"}}}
+        },
+        {
+          "if": {"properties": {"action": {"const": "set_marking"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/set_marking"}}}
+        },
+        {
+          "if": {"properties": {"action": {"const": "set_position"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/set_position"}}}
+        },
+        {
+          "if": {"properties": {"action": {"const": "exchange"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/exchange"}}}
+        },
+        {
+          "if": {"properties": {"action": {"const": "request_substitution"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/request_substitution"}}}
+        },
+        {
+          "if": {"properties": {"action": {"const": "configure_team"}}},
+          "then": {"properties": {"value": {"$ref": "#/$defs/desiredValue/configure_team"}}}
+        }
+      ]
+    },
+    "receipt": {
+      "type": "object",
+      "properties": {
+        "schema": {"const": "goal2/match-receipt/1"},
+        "action_id": {"anyOf": [{"type": "string"}, {"type": "null"}]},
+        "status": {"enum": ["pending", "refused", "applied", "expired"]},
+        "reason": {"anyOf": [{"type": "string"}, {"type": "null"}]},
+        "effective": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "own": {
+                  "type": "object",
+                  "properties": {
+                    "team": {"type": "integer", "minimum": 0},
+                    "eleven": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+                    "bench": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+                    "tactics": {"type": "array", "items": {"type": "boolean"}, "minItems": 8, "maxItems": 8},
+                    "players": {"type": "array", "items": {"$ref": "#/$defs/player"}}
+                  },
+                  "required": ["team"],
+                  "additionalProperties": false
+                },
+                "value": {
+                  "anyOf": [
+                    {"type": "boolean"},
+                    {"type": "integer", "minimum": 0},
+                    {"type": "null"},
+                    {"type": "array", "items": {"type": "integer", "minimum": 0}}
+                  ]
+                },
+                "eleven": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+                "player": {"anyOf": [{"type": "integer", "minimum": 0}, {"type": "null"}]},
+                "position": {"type": "integer", "minimum": 0},
+                "tactics": {"$ref": "#/$defs/personalTactics"},
+                "default": {"type": "string"},
+                "default_used": {"type": "boolean"},
+                "requested": {"type": "boolean"},
+                "offered": {"type": "boolean"},
+                "first": {"anyOf": [{"type": "integer", "minimum": 0}, {"type": "null"}]},
+                "phase": {
+                  "enum": [
+                    "pre_match",
+                    "pause",
+                    "half_time",
+                    "extra_time",
+                    "substitution",
+                    "substitution_opportunity",
+                    "set_piece",
+                    "shootout_order",
+                    "post_match",
+                    "opponent_captain",
+                    "opponent_set_piece",
+                    "opponent_shootout_order",
+                    "opponent_substitution",
+                    "play"
+                  ]
+                },
+                "screen": {"type": "string"},
+                "review_acknowledged": {"type": "boolean"},
+                "defence_system": {"enum": ["half_pitch", "full_pitch"]}
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            {"type": "null"}
+          ]
+        }
+      },
+      "required": ["schema", "action_id", "status", "reason", "effective"],
+      "additionalProperties": false
+    },
+    "desiredValue": {
+      "hold": {"type": "null"},
+      "resume": {"type": "null"},
+      "finish": {"type": "null"},
+      "kickoff": {"type": "integer", "minimum": 1},
+      "taker": {"type": "integer", "minimum": 1},
+      "shootout_order": {
+        "type": "array",
+        "items": {"type": "integer", "minimum": 1},
+        "minItems": 1,
+        "maxItems": 11,
+        "uniqueItems": true
+      },
+      "offer": {"enum": ["accept", "timeout"]},
+      "set_team_tactic": {
+        "type": "array",
+        "prefixItems": [{"type": "integer", "minimum": 1, "maximum": 8}, {"type": "boolean"}],
+        "minItems": 2,
+        "items": false
+      },
+      "set_player_tactic": {
+        "type": "array",
+        "prefixItems": [
+          {"type": "integer", "minimum": 1},
+          {"type": "integer", "minimum": 1, "maximum": 4},
+          {"anyOf": [{"type": "boolean"}, {"type": "null"}]}
+        ],
+        "minItems": 3,
+        "items": false
+      },
+      "set_marking": {
+        "type": "array",
+        "prefixItems": [
+          {"type": "integer", "minimum": 1},
+          {"anyOf": [{"type": "integer", "minimum": 0}, {"type": "null"}]}
+        ],
+        "minItems": 2,
+        "items": false
+      },
+      "set_position": {
+        "type": "array",
+        "prefixItems": [{"type": "integer", "minimum": 1}, {"type": "integer", "minimum": 0, "maximum": 13}],
+        "minItems": 2,
+        "items": false
+      },
+      "exchange": {
+        "type": "array",
+        "prefixItems": [{"type": "integer", "minimum": 1}, {"type": "integer", "minimum": 1}],
+        "minItems": 2,
+        "items": false
+      },
+      "request_substitution": {"type": "boolean"},
+      "configure_team": {
+        "type": "object",
+        "properties": {
+          "eleven": {
+            "type": "array",
+            "items": {"type": "integer", "minimum": 1},
+            "minItems": 11,
+            "maxItems": 11,
+            "uniqueItems": true
+          },
+          "positions": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "prefixItems": [{"type": "integer", "minimum": 1}, {"type": "integer", "minimum": 0, "maximum": 13}],
+              "minItems": 2,
+              "items": false
+            }
+          },
+          "defence_system": {"enum": ["half_pitch", "full_pitch"]},
+          "own_tactics": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "prefixItems": [
+                {"type": "integer", "minimum": 1},
+                {
+                  "type": "array",
+                  "items": {"anyOf": [{"type": "boolean"}, {"type": "null"}]},
+                  "minItems": 4,
+                  "maxItems": 4
+                }
+              ],
+              "minItems": 2,
+              "items": false
+            }
+          },
+          "marking": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "prefixItems": [
+                {"type": "integer", "minimum": 1},
+                {"anyOf": [{"type": "integer", "minimum": 0}, {"type": "null"}]}
+              ],
+              "minItems": 2,
+              "items": false
+            }
+          },
+          "captain": {"type": "integer", "minimum": 1}
+        },
+        "additionalProperties": false,
+        "minProperties": 1
+      }
+    }
+  }
+}

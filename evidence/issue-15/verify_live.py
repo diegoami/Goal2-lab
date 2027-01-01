@@ -32,9 +32,9 @@ def stable(value):
 
 
 @contextmanager
-def worker(goal2, archaeology, run_id, owners, rules, case_image=None):
+def worker(goal2, archaeology, run_id, owners, rules, case_image=None, *, extra_options=()):
     command = [sys.executable, "-m", "tools.headless_debug_worker", "--archaeology", str(archaeology),
-               "--run-id", run_id, "--controllers", *owners, "--live", "--rules", rules]
+               "--run-id", run_id, "--controllers", *owners, "--live", "--rules", rules, *extra_options]
     if case_image:
         command.extend(("--case-image", str(case_image)))
     with subprocess.Popen(command, cwd=goal2, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
