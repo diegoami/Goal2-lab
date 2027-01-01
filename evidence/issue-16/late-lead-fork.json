@@ -1,0 +1,1460 @@
+{
+  "mode": "debug",
+  "pair": {
+    "checkpoint": {
+      "decision": 3,
+      "minute": 75,
+      "native_decision": 3,
+      "phase": "pause",
+      "prefix_sha256": "2b28bbbc633ddc995e5e369e26e9442c94198643300ddea5bdf5fd8bfa1b65f2",
+      "score": [
+        0,
+        2
+      ],
+      "ticks": 3425
+    },
+    "controllers": [
+      "script",
+      "script"
+    ],
+    "first_random_divergence": {
+      "draw": 155848,
+      "hold": [
+        76,
+        32,
+        15466,
+        14673
+      ],
+      "shared": 155847,
+      "treatment": [
+        76,
+        33,
+        15466,
+        14673
+      ]
+    },
+    "goal_difference_effect": 0,
+    "scripted_slot": 1,
+    "start": "holland"
+  },
+  "runs": [
+    {
+      "backend": "python-port",
+      "career_published": false,
+      "checkpoint": {
+        "decision": 3,
+        "minute": 75,
+        "native_decision": 3,
+        "phase": "pause",
+        "prefix_sha256": "2b28bbbc633ddc995e5e369e26e9442c94198643300ddea5bdf5fd8bfa1b65f2",
+        "score": [
+          0,
+          2
+        ],
+        "ticks": 3425
+      },
+      "controllers": [
+        "script",
+        "script"
+      ],
+      "counters": {
+        "incomplete": 0,
+        "offer_expiries": 0,
+        "refused": 0,
+        "timed_out": 0
+      },
+      "draw_count": 193775,
+      "draws_sha256": "9108a8633704db3c3f7d18ad2de0b31d1eb3dc91674189548f3b703205ef347a",
+      "event_sha256": "97d0463179d3a1e51104f87d0c92c18f51801b04102d9cf8fff4a8e3514cfcce",
+      "first_live": [
+        {
+          "defence_system": "full_pitch",
+          "eleven": [
+            152,
+            143,
+            142,
+            144,
+            145,
+            155,
+            147,
+            148,
+            156,
+            158,
+            159
+          ],
+          "pitch": [
+            152,
+            143,
+            142,
+            144,
+            145,
+            155,
+            147,
+            148,
+            156,
+            158,
+            159
+          ],
+          "substitutions_left": 5,
+          "tactics": 87,
+          "team": 8
+        },
+        {
+          "defence_system": "full_pitch",
+          "eleven": [
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391
+          ],
+          "pitch": [
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391
+          ],
+          "substitutions_left": 5,
+          "tactics": 241,
+          "team": 20
+        }
+      ],
+      "fixture": [
+        8,
+        20,
+        9,
+        1
+      ],
+      "journal": [
+        {
+          "checkpoint": {
+            "minute": 0,
+            "native_decision": 1,
+            "phase": "pre_match",
+            "prefix_sha256": "3fc70b745962196f99f74c5bc2f1743e532a32c5e978e74ce51d576f8206b5d8",
+            "score": [
+              0,
+              0
+            ],
+            "ticks": 0
+          }
+        },
+        {
+          "after": {
+            "defence_system": "full_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "pitch": [],
+            "substitutions_left": 5,
+            "tactics": 87,
+            "team": 8
+          },
+          "before": {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "pitch": [],
+            "substitutions_left": 5,
+            "tactics": 71,
+            "team": 8
+          },
+          "command": {
+            "action": "configure_team",
+            "action_id": "setup-0",
+            "decision": 1,
+            "fixture": [
+              9,
+              1,
+              8,
+              20
+            ],
+            "phase": "pre_match",
+            "revision": 1,
+            "run_id": "late-lead",
+            "setup": {
+              "defence_system": "full_pitch"
+            },
+            "slot": 0,
+            "team": 8
+          },
+          "prefix_sha256": "3fc70b745962196f99f74c5bc2f1743e532a32c5e978e74ce51d576f8206b5d8",
+          "status": "applied"
+        },
+        {
+          "after": {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "pitch": [],
+            "substitutions_left": 5,
+            "tactics": 241,
+            "team": 20
+          },
+          "before": {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "pitch": [],
+            "substitutions_left": 5,
+            "tactics": 241,
+            "team": 20
+          },
+          "command": {
+            "action": "configure_team",
+            "action_id": "setup-1",
+            "decision": 1,
+            "fixture": [
+              9,
+              1,
+              8,
+              20
+            ],
+            "phase": "pre_match",
+            "revision": 1,
+            "run_id": "late-lead",
+            "setup": {
+              "captain": 381
+            },
+            "slot": 1,
+            "team": 20
+          },
+          "prefix_sha256": "3fc70b745962196f99f74c5bc2f1743e532a32c5e978e74ce51d576f8206b5d8",
+          "status": "applied"
+        },
+        {
+          "after": {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "pitch": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "substitutions_left": 5,
+            "tactics": 111,
+            "team": 8
+          },
+          "before": {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "pitch": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "substitutions_left": 5,
+            "tactics": 111,
+            "team": 8
+          },
+          "command": {
+            "action": "hold",
+            "action_id": "live-2-0",
+            "decision": 2,
+            "fixture": [
+              9,
+              1,
+              8,
+              20
+            ],
+            "phase": "half_time",
+            "revision": 1,
+            "run_id": "late-lead",
+            "slot": 0,
+            "team": 8
+          },
+          "prefix_sha256": "9ea2556d45773a237d5311218076426c5af73ed372e9ae242d2cb1d23a5b8bb8",
+          "status": "held"
+        },
+        {
+          "after": {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "pitch": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "substitutions_left": 5,
+            "tactics": 241,
+            "team": 20
+          },
+          "before": {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "pitch": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "substitutions_left": 5,
+            "tactics": 241,
+            "team": 20
+          },
+          "command": {
+            "action": "hold",
+            "action_id": "live-2-1",
+            "decision": 2,
+            "fixture": [
+              9,
+              1,
+              8,
+              20
+            ],
+            "phase": "half_time",
+            "revision": 1,
+            "run_id": "late-lead",
+            "slot": 1,
+            "team": 20
+          },
+          "prefix_sha256": "9ea2556d45773a237d5311218076426c5af73ed372e9ae242d2cb1d23a5b8bb8",
+          "status": "held"
+        },
+        {
+          "checkpoint": {
+            "decision": 3,
+            "minute": 75,
+            "native_decision": 3,
+            "phase": "pause",
+            "prefix_sha256": "2b28bbbc633ddc995e5e369e26e9442c94198643300ddea5bdf5fd8bfa1b65f2",
+            "score": [
+              0,
+              2
+            ],
+            "ticks": 3425
+          }
+        },
+        {
+          "after": {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "pitch": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "substitutions_left": 5,
+            "tactics": 111,
+            "team": 8
+          },
+          "before": {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "pitch": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "substitutions_left": 5,
+            "tactics": 111,
+            "team": 8
+          },
+          "command": {
+            "action": "hold",
+            "action_id": "live-3-0",
+            "decision": 3,
+            "fixture": [
+              9,
+              1,
+              8,
+              20
+            ],
+            "phase": "pause",
+            "revision": 1,
+            "run_id": "late-lead",
+            "slot": 0,
+            "team": 8
+          },
+          "prefix_sha256": "2b28bbbc633ddc995e5e369e26e9442c94198643300ddea5bdf5fd8bfa1b65f2",
+          "status": "held"
+        },
+        {
+          "after": {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "pitch": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "substitutions_left": 5,
+            "tactics": 241,
+            "team": 20
+          },
+          "before": {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "pitch": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "substitutions_left": 5,
+            "tactics": 241,
+            "team": 20
+          },
+          "command": {
+            "action": "hold",
+            "action_id": "live-3-1",
+            "decision": 3,
+            "fixture": [
+              9,
+              1,
+              8,
+              20
+            ],
+            "phase": "pause",
+            "revision": 1,
+            "run_id": "late-lead",
+            "slot": 1,
+            "team": 20
+          },
+          "prefix_sha256": "2b28bbbc633ddc995e5e369e26e9442c94198643300ddea5bdf5fd8bfa1b65f2",
+          "status": "held"
+        }
+      ],
+      "mode": "debug",
+      "name": "late-lead",
+      "native_changes": [
+        {
+          "after": 71,
+          "before": 87,
+          "country": 8,
+          "minute": 39,
+          "phase": "play",
+          "subtick": 36,
+          "writer": 79151
+        },
+        {
+          "after": 103,
+          "before": 71,
+          "country": 8,
+          "minute": 43,
+          "phase": "play",
+          "subtick": 4,
+          "writer": 139592
+        },
+        {
+          "after": 111,
+          "before": 103,
+          "country": 8,
+          "minute": 43,
+          "phase": "play",
+          "subtick": 4,
+          "writer": 139592
+        },
+        {
+          "after": 127,
+          "before": 111,
+          "country": 8,
+          "minute": 84,
+          "phase": "play",
+          "subtick": 4,
+          "writer": 139592
+        },
+        {
+          "after": 71,
+          "before": 127,
+          "country": 8,
+          "minute": 92,
+          "phase": "post_match",
+          "subtick": 36,
+          "writer": 79151
+        }
+      ],
+      "personnel": {},
+      "pins": {
+        "dat": "bc5e5c04434d31f350eb7803afc3810333393e049d50dde559797a5b068c60ca",
+        "engine": "e54b7d85fd6890f035b4d82c1ee7513e2072d5d8",
+        "goal2": "18b606fd87ddef48c843dbb143f678e687538e6d",
+        "image": "e0afff6751747233f6ab8b9ba73dab0790b7509f15257ed7ae24f528b935657d"
+      },
+      "reason": null,
+      "result": {
+        "extra_time": false,
+        "score": [
+          0,
+          3
+        ],
+        "shootout_score": null,
+        "substitution_budget": [
+          5,
+          5
+        ],
+        "winner": 1
+      },
+      "rules": "original",
+      "runtime": "PyPy 3.11.11",
+      "source_files_unchanged": true,
+      "source_sha256": "bc5e5c04434d31f350eb7803afc3810333393e049d50dde559797a5b068c60ca",
+      "start": "holland",
+      "start_sha256": "229769ca8f6d3507da7d08fc5ff4bd5ac7194f3607a56faa1172beb026c028c4",
+      "status": "official_result",
+      "trace": [
+        {
+          "country": 20,
+          "kind": "goal",
+          "minute": 39,
+          "player": 391,
+          "score": [
+            0,
+            1
+          ],
+          "team": 1
+        },
+        {
+          "country": 20,
+          "kind": "goal",
+          "minute": 43,
+          "player": 391,
+          "score": [
+            0,
+            2
+          ],
+          "team": 1
+        },
+        {
+          "country": 20,
+          "kind": "goal",
+          "minute": 84,
+          "player": 391,
+          "score": [
+            0,
+            3
+          ],
+          "team": 1
+        },
+        {
+          "kind": "full_time",
+          "minute": 92,
+          "score": [
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "backend": "python-port",
+      "career_published": false,
+      "checkpoint": {
+        "decision": 3,
+        "minute": 75,
+        "native_decision": 3,
+        "phase": "pause",
+        "prefix_sha256": "2b28bbbc633ddc995e5e369e26e9442c94198643300ddea5bdf5fd8bfa1b65f2",
+        "score": [
+          0,
+          2
+        ],
+        "ticks": 3425
+      },
+      "controllers": [
+        "script",
+        "script"
+      ],
+      "counters": {
+        "incomplete": 0,
+        "offer_expiries": 0,
+        "refused": 0,
+        "timed_out": 0
+      },
+      "draw_count": 189381,
+      "draws_sha256": "33507f5297b767c2d1682f93baf5572d9e9396b31d72eec5777df13df164d36e",
+      "event_sha256": "a7132397aeebe4c7dda9e617af0c4ca676a810d922a363135c7124ebc0343dd2",
+      "first_live": [
+        {
+          "defence_system": "full_pitch",
+          "eleven": [
+            152,
+            143,
+            142,
+            144,
+            145,
+            155,
+            147,
+            148,
+            156,
+            158,
+            159
+          ],
+          "pitch": [
+            152,
+            143,
+            142,
+            144,
+            145,
+            155,
+            147,
+            148,
+            156,
+            158,
+            159
+          ],
+          "substitutions_left": 5,
+          "tactics": 87,
+          "team": 8
+        },
+        {
+          "defence_system": "full_pitch",
+          "eleven": [
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391
+          ],
+          "pitch": [
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391
+          ],
+          "substitutions_left": 5,
+          "tactics": 241,
+          "team": 20
+        }
+      ],
+      "fixture": [
+        8,
+        20,
+        9,
+        1
+      ],
+      "journal": [
+        {
+          "checkpoint": {
+            "minute": 0,
+            "native_decision": 1,
+            "phase": "pre_match",
+            "prefix_sha256": "3fc70b745962196f99f74c5bc2f1743e532a32c5e978e74ce51d576f8206b5d8",
+            "score": [
+              0,
+              0
+            ],
+            "ticks": 0
+          }
+        },
+        {
+          "after": {
+            "defence_system": "full_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "pitch": [],
+            "substitutions_left": 5,
+            "tactics": 87,
+            "team": 8
+          },
+          "before": {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "pitch": [],
+            "substitutions_left": 5,
+            "tactics": 71,
+            "team": 8
+          },
+          "command": {
+            "action": "configure_team",
+            "action_id": "setup-0",
+            "decision": 1,
+            "fixture": [
+              9,
+              1,
+              8,
+              20
+            ],
+            "phase": "pre_match",
+            "revision": 1,
+            "run_id": "late-lead-change",
+            "setup": {
+              "defence_system": "full_pitch"
+            },
+            "slot": 0,
+            "team": 8
+          },
+          "prefix_sha256": "3fc70b745962196f99f74c5bc2f1743e532a32c5e978e74ce51d576f8206b5d8",
+          "status": "applied"
+        },
+        {
+          "after": {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "pitch": [],
+            "substitutions_left": 5,
+            "tactics": 241,
+            "team": 20
+          },
+          "before": {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "pitch": [],
+            "substitutions_left": 5,
+            "tactics": 241,
+            "team": 20
+          },
+          "command": {
+            "action": "configure_team",
+            "action_id": "setup-1",
+            "decision": 1,
+            "fixture": [
+              9,
+              1,
+              8,
+              20
+            ],
+            "phase": "pre_match",
+            "revision": 1,
+            "run_id": "late-lead-change",
+            "setup": {
+              "captain": 381
+            },
+            "slot": 1,
+            "team": 20
+          },
+          "prefix_sha256": "3fc70b745962196f99f74c5bc2f1743e532a32c5e978e74ce51d576f8206b5d8",
+          "status": "applied"
+        },
+        {
+          "after": {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "pitch": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "substitutions_left": 5,
+            "tactics": 111,
+            "team": 8
+          },
+          "before": {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "pitch": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "substitutions_left": 5,
+            "tactics": 111,
+            "team": 8
+          },
+          "command": {
+            "action": "hold",
+            "action_id": "live-2-0",
+            "decision": 2,
+            "fixture": [
+              9,
+              1,
+              8,
+              20
+            ],
+            "phase": "half_time",
+            "revision": 1,
+            "run_id": "late-lead-change",
+            "slot": 0,
+            "team": 8
+          },
+          "prefix_sha256": "9ea2556d45773a237d5311218076426c5af73ed372e9ae242d2cb1d23a5b8bb8",
+          "status": "held"
+        },
+        {
+          "after": {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "pitch": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "substitutions_left": 5,
+            "tactics": 241,
+            "team": 20
+          },
+          "before": {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "pitch": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "substitutions_left": 5,
+            "tactics": 241,
+            "team": 20
+          },
+          "command": {
+            "action": "hold",
+            "action_id": "live-2-1",
+            "decision": 2,
+            "fixture": [
+              9,
+              1,
+              8,
+              20
+            ],
+            "phase": "half_time",
+            "revision": 1,
+            "run_id": "late-lead-change",
+            "slot": 1,
+            "team": 20
+          },
+          "prefix_sha256": "9ea2556d45773a237d5311218076426c5af73ed372e9ae242d2cb1d23a5b8bb8",
+          "status": "held"
+        },
+        {
+          "checkpoint": {
+            "decision": 3,
+            "minute": 75,
+            "native_decision": 3,
+            "phase": "pause",
+            "prefix_sha256": "2b28bbbc633ddc995e5e369e26e9442c94198643300ddea5bdf5fd8bfa1b65f2",
+            "score": [
+              0,
+              2
+            ],
+            "ticks": 3425
+          }
+        },
+        {
+          "after": {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "pitch": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "substitutions_left": 5,
+            "tactics": 111,
+            "team": 8
+          },
+          "before": {
+            "defence_system": "half_pitch",
+            "eleven": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "pitch": [
+              152,
+              143,
+              142,
+              144,
+              145,
+              155,
+              147,
+              148,
+              156,
+              158,
+              159
+            ],
+            "substitutions_left": 5,
+            "tactics": 111,
+            "team": 8
+          },
+          "command": {
+            "action": "hold",
+            "action_id": "live-3-0",
+            "decision": 3,
+            "fixture": [
+              9,
+              1,
+              8,
+              20
+            ],
+            "phase": "pause",
+            "revision": 1,
+            "run_id": "late-lead-change",
+            "slot": 0,
+            "team": 8
+          },
+          "prefix_sha256": "2b28bbbc633ddc995e5e369e26e9442c94198643300ddea5bdf5fd8bfa1b65f2",
+          "status": "held"
+        },
+        {
+          "after": {
+            "defence_system": "half_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "pitch": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "substitutions_left": 5,
+            "tactics": 225,
+            "team": 20
+          },
+          "before": {
+            "defence_system": "full_pitch",
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "pitch": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              390,
+              391
+            ],
+            "substitutions_left": 5,
+            "tactics": 241,
+            "team": 20
+          },
+          "command": {
+            "action": "edit",
+            "action_id": "live-3-1",
+            "decision": 3,
+            "fixture": [
+              9,
+              1,
+              8,
+              20
+            ],
+            "phase": "pause",
+            "revision": 1,
+            "run_id": "late-lead-change",
+            "slot": 1,
+            "team": 20,
+            "value": {
+              "defence_system": "half_pitch"
+            }
+          },
+          "prefix_sha256": "2b28bbbc633ddc995e5e369e26e9442c94198643300ddea5bdf5fd8bfa1b65f2",
+          "status": "applied"
+        }
+      ],
+      "mode": "debug",
+      "name": "late-lead-change",
+      "native_changes": [
+        {
+          "after": 71,
+          "before": 87,
+          "country": 8,
+          "minute": 39,
+          "phase": "play",
+          "subtick": 36,
+          "writer": 79151
+        },
+        {
+          "after": 103,
+          "before": 71,
+          "country": 8,
+          "minute": 43,
+          "phase": "play",
+          "subtick": 4,
+          "writer": 139592
+        },
+        {
+          "after": 111,
+          "before": 103,
+          "country": 8,
+          "minute": 43,
+          "phase": "play",
+          "subtick": 4,
+          "writer": 139592
+        },
+        {
+          "after": 71,
+          "before": 111,
+          "country": 8,
+          "minute": 91,
+          "phase": "post_match",
+          "subtick": 36,
+          "writer": 79151
+        }
+      ],
+      "personnel": {},
+      "pins": {
+        "dat": "bc5e5c04434d31f350eb7803afc3810333393e049d50dde559797a5b068c60ca",
+        "engine": "e54b7d85fd6890f035b4d82c1ee7513e2072d5d8",
+        "goal2": "18b606fd87ddef48c843dbb143f678e687538e6d",
+        "image": "e0afff6751747233f6ab8b9ba73dab0790b7509f15257ed7ae24f528b935657d"
+      },
+      "reason": null,
+      "result": {
+        "extra_time": false,
+        "score": [
+          0,
+          3
+        ],
+        "shootout_score": null,
+        "substitution_budget": [
+          5,
+          5
+        ],
+        "winner": 1
+      },
+      "rules": "original",
+      "runtime": "PyPy 3.11.11",
+      "source_files_unchanged": true,
+      "source_sha256": "bc5e5c04434d31f350eb7803afc3810333393e049d50dde559797a5b068c60ca",
+      "start": "holland",
+      "start_sha256": "229769ca8f6d3507da7d08fc5ff4bd5ac7194f3607a56faa1172beb026c028c4",
+      "status": "official_result",
+      "trace": [
+        {
+          "country": 20,
+          "kind": "goal",
+          "minute": 39,
+          "player": 391,
+          "score": [
+            0,
+            1
+          ],
+          "team": 1
+        },
+        {
+          "country": 20,
+          "kind": "goal",
+          "minute": 43,
+          "player": 391,
+          "score": [
+            0,
+            2
+          ],
+          "team": 1
+        },
+        {
+          "country": 20,
+          "kind": "goal",
+          "minute": 84,
+          "player": 382,
+          "score": [
+            0,
+            3
+          ],
+          "team": 1
+        },
+        {
+          "kind": "full_time",
+          "minute": 91,
+          "score": [
+            0,
+            3
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+name: Headless manifests
+on:
+  pull_request:
+    paths:
+      - "headless/**"
+      - "evidence/issue-15/verify_live.py"
+      - "evidence/issue-16/**"
+      - ".github/workflows/headless.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  policy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B -m unittest discover -s headless -v
+      - run: python3 -m json.tool headless/goal2-debug.json > /dev/null

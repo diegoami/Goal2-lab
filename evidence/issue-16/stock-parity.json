@@ -1,0 +1,19 @@
+{
+  "comparison": "stock with explicit debug hold",
+  "draws_sha256": "a3d28733ac276e896289d55b6bd7aaeb808cec2b0f706325c92a96faf135ac42",
+  "event_sha256": "c4458573b0276419dcfe2acd4cf03b7b0d8e66866c21d36a9aa9ea6723e67682",
+  "mode": "debug",
+  "result": {
+    "extra_time": false,
+    "score": [
+      2,
+      1
+    ],
+    "shootout_score": null,
+    "substitution_budget": [
+      5,
+      5
+    ],
+    "winner": 0
+  }
+}
