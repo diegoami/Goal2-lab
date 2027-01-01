@@ -1,0 +1,1357 @@
+[
+  {
+    "case": "keeper",
+    "draws_sha256": "cb0de6d4f7906825a03c9fc179eed12f07b6cc4958bf6a2149514aa337afefad",
+    "engine": "e54b7d85fd6890f035b4d82c1ee7513e2072d5d8",
+    "event_sha256": "21a65be2e0ad6e1bb2a1e1e23ef6a42cb5d8c6883dd0dfa8e3e6a45dc06ac972",
+    "fixed": [],
+    "fixture": [
+      7,
+      19,
+      21,
+      1
+    ],
+    "interventions": [
+      {
+        "effective": "half_pitch",
+        "input": {
+          "action": "offer",
+          "value": "accept"
+        },
+        "minute": 81,
+        "phase": "substitution_opportunity",
+        "prefix_sha256": "326d62630734c1b1521976da39d7734ebc9a58de6235ec7dbd32f53a5f1930c0",
+        "remaining": 5,
+        "slot": 0,
+        "status": "queued"
+      },
+      {
+        "effective": "half_pitch",
+        "input": {
+          "action": "exchange",
+          "value": [
+            121,
+            132
+          ]
+        },
+        "minute": 81,
+        "phase": "substitution",
+        "prefix_sha256": "e80e7f734be7d51e4c7031dc3e9b257c4720e7c8323db67735d31465c1f5914b",
+        "remaining": 4,
+        "slot": 0,
+        "status": "applied"
+      },
+      {
+        "effective": "half_pitch",
+        "input": {
+          "action": "offer",
+          "value": "timeout"
+        },
+        "minute": 83,
+        "phase": "substitution_opportunity",
+        "prefix_sha256": "f58bc8c5268d3bcdb31d004119f1599d8f53dc1e0b6fad85748e3c8f891870b8",
+        "remaining": 4,
+        "slot": 0,
+        "status": "queued"
+      },
+      {
+        "effective": "half_pitch",
+        "input": {
+          "action": "offer",
+          "value": "timeout"
+        },
+        "minute": 85,
+        "phase": "substitution_opportunity",
+        "prefix_sha256": "a0ec80065f7d39efbbca46ee5e56503d8692984fed2d4de1ff21278adbaafaf0",
+        "remaining": 4,
+        "slot": 0,
+        "status": "queued"
+      },
+      {
+        "effective": "half_pitch",
+        "input": {
+          "action": "offer",
+          "value": "timeout"
+        },
+        "minute": 87,
+        "phase": "substitution_opportunity",
+        "prefix_sha256": "b7f4d7b9f0b6f633f6fbbf00006be552ec5568e357c5ef700d4750d42a0a5b0f",
+        "remaining": 4,
+        "slot": 0,
+        "status": "queued"
+      },
+      {
+        "effective": "half_pitch",
+        "input": {
+          "action": "offer",
+          "value": "timeout"
+        },
+        "minute": 88,
+        "phase": "substitution_opportunity",
+        "prefix_sha256": "a059adb7ba10d1a5b3b7bbd08e145464a9c984816c4ebeabc6ce75eda018c886",
+        "remaining": 4,
+        "slot": 0,
+        "status": "queued"
+      },
+      {
+        "effective": "half_pitch",
+        "input": {
+          "action": "offer",
+          "value": "timeout"
+        },
+        "minute": 92,
+        "phase": "substitution_opportunity",
+        "prefix_sha256": "a089536a342d7a76f61b137e2ebe3b3c35956a22eb132ef3e858cdc8ed15e8f1",
+        "remaining": 4,
+        "slot": 0,
+        "status": "queued"
+      },
+      {
+        "effective": "half_pitch",
+        "input": {
+          "action": "offer",
+          "value": "timeout"
+        },
+        "minute": 93,
+        "phase": "substitution_opportunity",
+        "prefix_sha256": "ba068fc90fbe03ab6ba71be808c9d3dff610833763306c51eb5763cbeadf12a7",
+        "remaining": 4,
+        "slot": 0,
+        "status": "queued"
+      }
+    ],
+    "native_changes": [
+      {
+        "after": 197,
+        "before": 199,
+        "country": 19,
+        "minute": 86,
+        "phase": "play",
+        "subtick": 24,
+        "writer": 139634
+      },
+      {
+        "after": 193,
+        "before": 197,
+        "country": 19,
+        "minute": 86,
+        "phase": "play",
+        "subtick": 24,
+        "writer": 139634
+      },
+      {
+        "after": 192,
+        "before": 193,
+        "country": 19,
+        "minute": 86,
+        "phase": "play",
+        "subtick": 24,
+        "writer": 139634
+      },
+      {
+        "after": 199,
+        "before": 192,
+        "country": 19,
+        "minute": 95,
+        "phase": "post_match",
+        "subtick": 36,
+        "writer": 79151
+      }
+    ],
+    "refusals": [],
+    "result": {
+      "extra_time": false,
+      "score": [
+        1,
+        3
+      ],
+      "substitution_budget": [
+        5,
+        5
+      ],
+      "winner": 1
+    },
+    "rules": "original",
+    "seed": 45009,
+    "shootout_score": null,
+    "source_sha256": "e0afff6751747233f6ab8b9ba73dab0790b7509f15257ed7ae24f528b935657d",
+    "status": "official_result",
+    "stops": [
+      {
+        "before": "half_pitch",
+        "half": null,
+        "minute": 46,
+        "phase": "half_time",
+        "remaining": 5,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "half_pitch",
+        "half": null,
+        "minute": 46,
+        "phase": "half_time",
+        "remaining": 5,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 1
+      }
+    ],
+    "trace": [
+      {
+        "kind": "substitution",
+        "minute": 57,
+        "off": 365,
+        "on": 375,
+        "team": 1
+      },
+      {
+        "kind": "substitution",
+        "minute": 57,
+        "off": 379,
+        "on": 368,
+        "team": 1
+      },
+      {
+        "kind": "substitution",
+        "minute": 57,
+        "off": 370,
+        "on": 371,
+        "team": 1
+      },
+      {
+        "kind": "substitution",
+        "minute": 78,
+        "off": 380,
+        "on": 369,
+        "team": 1
+      },
+      {
+        "kind": "injury",
+        "minute": 81,
+        "player": 121,
+        "team": 0
+      },
+      {
+        "kind": "substitution",
+        "minute": 81,
+        "off": 121,
+        "on": 132,
+        "team": 0
+      },
+      {
+        "kind": "substitution",
+        "minute": 81,
+        "off": 363,
+        "on": 374,
+        "team": 1
+      }
+    ]
+  },
+  {
+    "case": "dismissal",
+    "draws_sha256": "0551ed298ac4b644e4b921ee99132d24b5baf1da677c148dd95f02802ca7d864",
+    "engine": "e54b7d85fd6890f035b4d82c1ee7513e2072d5d8",
+    "event_sha256": "45ac414dd85677e33aad6adac905c36d033b436c1701b5cf428df876f0225867",
+    "fixed": [],
+    "fixture": [
+      7,
+      19,
+      40,
+      200
+    ],
+    "interventions": [
+      {
+        "effective": "half_pitch",
+        "input": {
+          "action": "set_piece",
+          "value": 121
+        },
+        "minute": 60,
+        "phase": "set_piece",
+        "prefix_sha256": "23544f107c5e648a47cd691490992a76c9a68e4fb5148b55b2ea75b63bb0ccb5",
+        "remaining": 2,
+        "slot": 0,
+        "status": "queued"
+      },
+      {
+        "effective": "half_pitch",
+        "input": {
+          "action": "shootout_order",
+          "value": [
+            121,
+            122
+          ]
+        },
+        "minute": 120,
+        "phase": "shootout_order",
+        "prefix_sha256": "e1029849ea0fff791d4adc0799dabdc7d124546abb0f3ecdf000505a3fee42bf",
+        "remaining": 2,
+        "slot": 0,
+        "status": "queued"
+      }
+    ],
+    "native_changes": [],
+    "refusals": [
+      {
+        "kind": "dismissed",
+        "reason": "exchange requires an occupied slot and an eligible player with suitable keeper status",
+        "slot": 0
+      }
+    ],
+    "result": {
+      "extra_time": true,
+      "score": [
+        1,
+        1
+      ],
+      "substitution_budget": [
+        2,
+        2
+      ],
+      "winner": 0
+    },
+    "rules": "original",
+    "seed": 1,
+    "shootout_score": [
+      4,
+      1
+    ],
+    "source_sha256": "e0afff6751747233f6ab8b9ba73dab0790b7509f15257ed7ae24f528b935657d",
+    "status": "official_result",
+    "stops": [
+      {
+        "before": "half_pitch",
+        "half": null,
+        "minute": 46,
+        "phase": "half_time",
+        "remaining": 2,
+        "score": [
+          1,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "half_pitch",
+        "half": null,
+        "minute": 46,
+        "phase": "half_time",
+        "remaining": 2,
+        "score": [
+          1,
+          0
+        ],
+        "slot": 1
+      },
+      {
+        "before": "half_pitch",
+        "half": 1,
+        "minute": 89,
+        "phase": "extra_time",
+        "remaining": 2,
+        "score": [
+          1,
+          1
+        ],
+        "slot": 0
+      },
+      {
+        "before": "half_pitch",
+        "half": 1,
+        "minute": 89,
+        "phase": "extra_time",
+        "remaining": 0,
+        "score": [
+          1,
+          1
+        ],
+        "slot": 1
+      },
+      {
+        "before": "half_pitch",
+        "half": 2,
+        "minute": 105,
+        "phase": "extra_time",
+        "remaining": 2,
+        "score": [
+          1,
+          1
+        ],
+        "slot": 0
+      },
+      {
+        "before": "half_pitch",
+        "half": 2,
+        "minute": 105,
+        "phase": "extra_time",
+        "remaining": 0,
+        "score": [
+          1,
+          1
+        ],
+        "slot": 1
+      }
+    ],
+    "trace": [
+      {
+        "kind": "sending_off",
+        "minute": 15,
+        "player": 131,
+        "team": 0
+      },
+      {
+        "kind": "substitution",
+        "minute": 57,
+        "off": 367,
+        "on": 377,
+        "team": 1
+      },
+      {
+        "kind": "substitution",
+        "minute": 57,
+        "off": 370,
+        "on": 371,
+        "team": 1
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 120,
+        "player": 121,
+        "scored": true,
+        "shootout_score": [
+          1,
+          0
+        ],
+        "team": 0
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 120,
+        "player": 379,
+        "scored": false,
+        "shootout_score": [
+          1,
+          0
+        ],
+        "team": 1
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 120,
+        "player": 122,
+        "scored": true,
+        "shootout_score": [
+          2,
+          0
+        ],
+        "team": 0
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 120,
+        "player": 380,
+        "scored": true,
+        "shootout_score": [
+          2,
+          1
+        ],
+        "team": 1
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 120,
+        "player": 123,
+        "scored": true,
+        "shootout_score": [
+          3,
+          1
+        ],
+        "team": 0
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 120,
+        "player": 363,
+        "scored": false,
+        "shootout_score": [
+          3,
+          1
+        ],
+        "team": 1
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 120,
+        "player": 124,
+        "scored": true,
+        "shootout_score": [
+          4,
+          1
+        ],
+        "team": 0
+      }
+    ]
+  },
+  {
+    "case": "extra-time",
+    "draws_sha256": "0a8bc62ca331a8eb47c9b6a562edbad3e95d0526d65eadb2e33e96d3aec712f1",
+    "engine": "e54b7d85fd6890f035b4d82c1ee7513e2072d5d8",
+    "event_sha256": "adcb6c8903c75cb7eaa7ba716eea47d7ad9ebde99afbf835a08926026c9db1a0",
+    "fixed": [],
+    "fixture": [
+      7,
+      19,
+      39,
+      200
+    ],
+    "interventions": [
+      {
+        "effective": "half_pitch",
+        "input": {
+          "action": "exchange",
+          "value": [
+            122,
+            133
+          ]
+        },
+        "minute": 89,
+        "phase": "extra_time",
+        "prefix_sha256": "ceb5c2ceb1e418e9b26aa77876912ad45355962c74fef008c83cd0f80eb508fe",
+        "remaining": 4,
+        "slot": 0,
+        "status": "applied"
+      },
+      {
+        "effective": "half_pitch",
+        "input": {
+          "action": "exchange",
+          "value": [
+            364,
+            374
+          ]
+        },
+        "minute": 89,
+        "phase": "extra_time",
+        "prefix_sha256": "ceb5c2ceb1e418e9b26aa77876912ad45355962c74fef008c83cd0f80eb508fe",
+        "remaining": 0,
+        "slot": 1,
+        "status": "applied"
+      }
+    ],
+    "native_changes": [],
+    "refusals": [
+      {
+        "kind": "re-entry",
+        "reason": "exchange requires an occupied slot and an eligible player with suitable keeper status",
+        "slot": 0
+      }
+    ],
+    "result": {
+      "extra_time": true,
+      "score": [
+        0,
+        1
+      ],
+      "substitution_budget": [
+        5,
+        5
+      ],
+      "winner": 1
+    },
+    "rules": "owner",
+    "seed": null,
+    "shootout_score": null,
+    "source_sha256": "e0afff6751747233f6ab8b9ba73dab0790b7509f15257ed7ae24f528b935657d",
+    "status": "official_result",
+    "stops": [
+      {
+        "before": "half_pitch",
+        "half": null,
+        "minute": 46,
+        "phase": "half_time",
+        "remaining": 5,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "half_pitch",
+        "half": null,
+        "minute": 46,
+        "phase": "half_time",
+        "remaining": 5,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 1
+      },
+      {
+        "before": "half_pitch",
+        "half": 1,
+        "minute": 89,
+        "phase": "extra_time",
+        "remaining": 5,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "half_pitch",
+        "half": 1,
+        "minute": 89,
+        "phase": "extra_time",
+        "remaining": 1,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 1
+      },
+      {
+        "before": "half_pitch",
+        "half": 2,
+        "minute": 105,
+        "phase": "extra_time",
+        "remaining": 4,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "half_pitch",
+        "half": 2,
+        "minute": 105,
+        "phase": "extra_time",
+        "remaining": 0,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 1
+      }
+    ],
+    "trace": [
+      {
+        "kind": "substitution",
+        "minute": 57,
+        "off": 362,
+        "on": 373,
+        "team": 1
+      },
+      {
+        "kind": "substitution",
+        "minute": 57,
+        "off": 379,
+        "on": 368,
+        "team": 1
+      },
+      {
+        "kind": "substitution",
+        "minute": 57,
+        "off": 370,
+        "on": 371,
+        "team": 1
+      },
+      {
+        "kind": "substitution",
+        "minute": 81,
+        "off": 376,
+        "on": 366,
+        "team": 1
+      },
+      {
+        "kind": "substitution",
+        "minute": 89,
+        "off": 122,
+        "on": 133,
+        "team": 0
+      },
+      {
+        "kind": "substitution",
+        "minute": 89,
+        "off": 364,
+        "on": 374,
+        "team": 1
+      }
+    ]
+  },
+  {
+    "case": "shootout",
+    "draws_sha256": "db6eb6090f9ba5695117b9d19f2f33950d4421d1cc24b7b4bb3514f62659d6eb",
+    "engine": "e54b7d85fd6890f035b4d82c1ee7513e2072d5d8",
+    "event_sha256": "80143c7f75fecbc0c895a79e9952b8a78126d546e5bd3cc5abe1fc90e10ef705",
+    "fixed": [],
+    "fixture": [
+      7,
+      19,
+      42,
+      200
+    ],
+    "interventions": [
+      {
+        "effective": "half_pitch",
+        "input": {
+          "action": "shootout_order",
+          "value": [
+            121,
+            123
+          ]
+        },
+        "minute": 121,
+        "phase": "shootout_order",
+        "prefix_sha256": "e05b38b2f1a6a93317d6fdbc3254b9990c88887140d06bdb2317becaaa3c273a",
+        "remaining": 5,
+        "slot": 0,
+        "status": "queued"
+      }
+    ],
+    "native_changes": [],
+    "refusals": [],
+    "result": {
+      "extra_time": true,
+      "score": [
+        0,
+        0
+      ],
+      "substitution_budget": [
+        5,
+        5
+      ],
+      "winner": 0
+    },
+    "rules": "owner",
+    "seed": null,
+    "shootout_score": [
+      4,
+      3
+    ],
+    "source_sha256": "e0afff6751747233f6ab8b9ba73dab0790b7509f15257ed7ae24f528b935657d",
+    "status": "official_result",
+    "stops": [
+      {
+        "before": "half_pitch",
+        "half": null,
+        "minute": 46,
+        "phase": "half_time",
+        "remaining": 5,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "half_pitch",
+        "half": null,
+        "minute": 46,
+        "phase": "half_time",
+        "remaining": 5,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 1
+      },
+      {
+        "before": "half_pitch",
+        "half": 1,
+        "minute": 89,
+        "phase": "extra_time",
+        "remaining": 5,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "half_pitch",
+        "half": 1,
+        "minute": 89,
+        "phase": "extra_time",
+        "remaining": 2,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 1
+      },
+      {
+        "before": "half_pitch",
+        "half": 2,
+        "minute": 105,
+        "phase": "extra_time",
+        "remaining": 5,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "half_pitch",
+        "half": 2,
+        "minute": 105,
+        "phase": "extra_time",
+        "remaining": 1,
+        "score": [
+          0,
+          0
+        ],
+        "slot": 1
+      }
+    ],
+    "trace": [
+      {
+        "kind": "substitution",
+        "minute": 58,
+        "off": 379,
+        "on": 368,
+        "team": 1
+      },
+      {
+        "kind": "substitution",
+        "minute": 58,
+        "off": 370,
+        "on": 371,
+        "team": 1
+      },
+      {
+        "kind": "substitution",
+        "minute": 84,
+        "off": 367,
+        "on": 377,
+        "team": 1
+      },
+      {
+        "kind": "sending_off",
+        "minute": 97,
+        "player": 122,
+        "team": 0
+      },
+      {
+        "kind": "substitution",
+        "minute": 99,
+        "off": 380,
+        "on": 369,
+        "team": 1
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 121,
+        "player": 369,
+        "scored": false,
+        "shootout_score": [
+          0,
+          0
+        ],
+        "team": 1
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 121,
+        "player": 121,
+        "scored": true,
+        "shootout_score": [
+          1,
+          0
+        ],
+        "team": 0
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 121,
+        "player": 363,
+        "scored": true,
+        "shootout_score": [
+          1,
+          1
+        ],
+        "team": 1
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 121,
+        "player": 123,
+        "scored": true,
+        "shootout_score": [
+          2,
+          1
+        ],
+        "team": 0
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 121,
+        "player": 364,
+        "scored": true,
+        "shootout_score": [
+          2,
+          2
+        ],
+        "team": 1
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 121,
+        "player": 124,
+        "scored": true,
+        "shootout_score": [
+          3,
+          2
+        ],
+        "team": 0
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 121,
+        "player": 371,
+        "scored": true,
+        "shootout_score": [
+          3,
+          3
+        ],
+        "team": 1
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 121,
+        "player": 125,
+        "scored": true,
+        "shootout_score": [
+          4,
+          3
+        ],
+        "team": 0
+      },
+      {
+        "kind": "shootout_kick",
+        "minute": 121,
+        "player": 378,
+        "scored": false,
+        "shootout_score": [
+          4,
+          3
+        ],
+        "team": 1
+      }
+    ]
+  },
+  {
+    "case": "once",
+    "draws_sha256": "241a567e6ebe297da4fb63f5ad3ce6bef41741d7415075f9f9cde87806a46455",
+    "engine": "e54b7d85fd6890f035b4d82c1ee7513e2072d5d8",
+    "event_sha256": "7fbf76837731e48aee778b4aba0931b23e3938873bb46fca148d8696750e6f62",
+    "fixed": [],
+    "fixture": [
+      8,
+      20,
+      9,
+      1
+    ],
+    "interventions": [
+      {
+        "effective": "full_pitch",
+        "input": {
+          "action": "edit",
+          "value": {
+            "defence_system": "full_pitch"
+          }
+        },
+        "minute": 46,
+        "phase": "half_time",
+        "prefix_sha256": "3782189929c225e7e0b56853890b6de5666e2493019f312fa01fc9c1d91eb568",
+        "remaining": 5,
+        "slot": 0,
+        "status": "applied"
+      }
+    ],
+    "native_changes": [
+      {
+        "after": 71,
+        "before": 87,
+        "country": 8,
+        "minute": 67,
+        "phase": "play",
+        "subtick": 33,
+        "writer": 79151
+      },
+      {
+        "after": 79,
+        "before": 71,
+        "country": 8,
+        "minute": 67,
+        "phase": "play",
+        "subtick": 33,
+        "writer": 139592
+      },
+      {
+        "after": 77,
+        "before": 79,
+        "country": 8,
+        "minute": 67,
+        "phase": "play",
+        "subtick": 33,
+        "writer": 139634
+      },
+      {
+        "after": 69,
+        "before": 77,
+        "country": 8,
+        "minute": 67,
+        "phase": "play",
+        "subtick": 33,
+        "writer": 139634
+      },
+      {
+        "after": 71,
+        "before": 69,
+        "country": 8,
+        "minute": 91,
+        "phase": "post_match",
+        "subtick": 36,
+        "writer": 79151
+      }
+    ],
+    "refusals": [],
+    "result": {
+      "extra_time": false,
+      "score": [
+        2,
+        0
+      ],
+      "substitution_budget": [
+        5,
+        5
+      ],
+      "winner": 0
+    },
+    "rules": "original",
+    "seed": null,
+    "shootout_score": null,
+    "source_sha256": "bc5e5c04434d31f350eb7803afc3810333393e049d50dde559797a5b068c60ca",
+    "status": "official_result",
+    "stops": [
+      {
+        "before": "half_pitch",
+        "half": null,
+        "minute": 46,
+        "phase": "half_time",
+        "remaining": 5,
+        "score": [
+          1,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "full_pitch",
+        "half": null,
+        "minute": 46,
+        "phase": "half_time",
+        "remaining": 5,
+        "score": [
+          1,
+          0
+        ],
+        "slot": 1
+      },
+      {
+        "before": "full_pitch",
+        "half": null,
+        "minute": 65,
+        "phase": "pause",
+        "remaining": 4,
+        "score": [
+          1,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "full_pitch",
+        "half": null,
+        "minute": 65,
+        "phase": "pause",
+        "remaining": 5,
+        "score": [
+          1,
+          0
+        ],
+        "slot": 1
+      },
+      {
+        "before": "half_pitch",
+        "half": null,
+        "minute": 80,
+        "phase": "pause",
+        "remaining": 4,
+        "score": [
+          2,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "full_pitch",
+        "half": null,
+        "minute": 80,
+        "phase": "pause",
+        "remaining": 5,
+        "score": [
+          2,
+          0
+        ],
+        "slot": 1
+      }
+    ],
+    "trace": [
+      {
+        "kind": "substitution",
+        "minute": 57,
+        "off": 147,
+        "on": 146,
+        "team": 0
+      }
+    ]
+  },
+  {
+    "case": "fixed",
+    "draws_sha256": "58b0b37480582f21553e8a6899f1b49be475a93d08a301b709ff0e8d5b640be9",
+    "engine": "e54b7d85fd6890f035b4d82c1ee7513e2072d5d8",
+    "event_sha256": "86d5ec350924500e565d46d929d43e1accd082ab9b6726ec6cc976747e1833c6",
+    "fixed": [
+      {
+        "before": "half_pitch",
+        "effective": "full_pitch",
+        "minute": 46,
+        "phase": "half_time",
+        "slot": 0,
+        "team": 8,
+        "ticks": 2155,
+        "window": [
+          45,
+          93
+        ]
+      },
+      {
+        "before": "full_pitch",
+        "effective": "full_pitch",
+        "minute": 65,
+        "phase": "pause",
+        "slot": 0,
+        "team": 8,
+        "ticks": 3126,
+        "window": [
+          45,
+          93
+        ]
+      },
+      {
+        "before": "half_pitch",
+        "effective": "full_pitch",
+        "minute": 80,
+        "phase": "pause",
+        "slot": 0,
+        "team": 8,
+        "ticks": 3859,
+        "window": [
+          45,
+          93
+        ]
+      }
+    ],
+    "fixture": [
+      8,
+      20,
+      9,
+      1
+    ],
+    "interventions": [
+      {
+        "effective": "full_pitch",
+        "input": {
+          "action": "fixed_defence_system",
+          "value": {
+            "minutes": [
+              45,
+              93
+            ],
+            "stops": [
+              "half_time",
+              "pause"
+            ],
+            "value": "full_pitch"
+          }
+        },
+        "minute": 46,
+        "phase": "half_time",
+        "prefix_sha256": "3782189929c225e7e0b56853890b6de5666e2493019f312fa01fc9c1d91eb568",
+        "remaining": 5,
+        "slot": 0,
+        "status": "applied"
+      }
+    ],
+    "native_changes": [
+      {
+        "after": 71,
+        "before": 87,
+        "country": 8,
+        "minute": 67,
+        "phase": "play",
+        "subtick": 33,
+        "writer": 79151
+      },
+      {
+        "after": 79,
+        "before": 71,
+        "country": 8,
+        "minute": 67,
+        "phase": "play",
+        "subtick": 33,
+        "writer": 139592
+      },
+      {
+        "after": 77,
+        "before": 79,
+        "country": 8,
+        "minute": 67,
+        "phase": "play",
+        "subtick": 33,
+        "writer": 139634
+      },
+      {
+        "after": 69,
+        "before": 77,
+        "country": 8,
+        "minute": 67,
+        "phase": "play",
+        "subtick": 33,
+        "writer": 139634
+      },
+      {
+        "after": 71,
+        "before": 85,
+        "country": 8,
+        "minute": 91,
+        "phase": "post_match",
+        "subtick": 36,
+        "writer": 79151
+      }
+    ],
+    "refusals": [],
+    "result": {
+      "extra_time": false,
+      "score": [
+        2,
+        0
+      ],
+      "substitution_budget": [
+        5,
+        5
+      ],
+      "winner": 0
+    },
+    "rules": "original",
+    "seed": null,
+    "shootout_score": null,
+    "source_sha256": "bc5e5c04434d31f350eb7803afc3810333393e049d50dde559797a5b068c60ca",
+    "status": "official_result",
+    "stops": [
+      {
+        "before": "half_pitch",
+        "half": null,
+        "minute": 46,
+        "phase": "half_time",
+        "remaining": 5,
+        "score": [
+          1,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "full_pitch",
+        "half": null,
+        "minute": 46,
+        "phase": "half_time",
+        "remaining": 5,
+        "score": [
+          1,
+          0
+        ],
+        "slot": 1
+      },
+      {
+        "before": "full_pitch",
+        "half": null,
+        "minute": 65,
+        "phase": "pause",
+        "remaining": 4,
+        "score": [
+          1,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "full_pitch",
+        "half": null,
+        "minute": 65,
+        "phase": "pause",
+        "remaining": 5,
+        "score": [
+          1,
+          0
+        ],
+        "slot": 1
+      },
+      {
+        "before": "full_pitch",
+        "half": null,
+        "minute": 80,
+        "phase": "pause",
+        "remaining": 4,
+        "score": [
+          2,
+          0
+        ],
+        "slot": 0
+      },
+      {
+        "before": "full_pitch",
+        "half": null,
+        "minute": 80,
+        "phase": "pause",
+        "remaining": 5,
+        "score": [
+          2,
+          0
+        ],
+        "slot": 1
+      }
+    ],
+    "trace": [
+      {
+        "kind": "substitution",
+        "minute": 57,
+        "off": 147,
+        "on": 146,
+        "team": 0
+      }
+    ]
+  }
+]
