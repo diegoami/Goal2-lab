@@ -1,6 +1,10 @@
 # Goal2 Lab #2 · Live opponent decision
 
-**Blocked.** The current browser and desktop paths have a live writable decision for the human's country. Neither exposes a legal action for the opponent at that decision. The positive control changed the human tactic, confirmed it through the worker, and preserved the human's captain and play controls. [Goal2 Lab #2](https://github.com/diegoami/Goal2-lab/issues/2) · [Engine dependency](https://github.com/diegoami/goal2-archaeology/issues/765)
+The paired browser proof passed in the loopback-only Python build. [Verified browser result and reproduction](PROOF.md)
+
+## Historical stock baseline
+
+The stock browser and desktop paths in the baseline build had a live writable decision for the human's country. Neither exposes a legal action for the opponent at that decision. The positive control changed the human tactic, confirmed it through the worker, and preserved the human's captain and play controls. [Goal2 Lab #2](https://github.com/diegoami/Goal2-lab/issues/2) · [Engine dependency](https://github.com/diegoami/goal2-archaeology/issues/765)
 
 ## Build and fixture
 
@@ -63,4 +67,4 @@ node evidence/issue-2/browser.cjs http://127.0.0.1:3032/ "$save" "$GOAL2_RECEIPT
 QT_QPA_PLATFORM=offscreen PYTHONPATH="$GOAL2_SRC" "$GOAL2_PYTHON" evidence/issue-2/desktop.py "$GOAL2_DATA" "$save" "$GOAL2_RECEIPT" > "$GOAL2_RECEIPT/desktop.json"
 ```
 
-Issue #2 stays open until one legal opponent-owned change is read back in the live engine and browser with human control intact. The implementation sequence stops at #2. [Goal2 Lab #2](https://github.com/diegoami/Goal2-lab/issues/2)
+The later proof verified the opponent-owned change and human control. [Verified browser result](PROOF.md) · [Goal2 Lab #2](https://github.com/diegoami/Goal2-lab/issues/2)

@@ -1,0 +1,247 @@
+{
+  "result": "passed",
+  "chromium": "156.0.8078.79",
+  "backend": "python-in-pyodide",
+  "saveSha256": "1bafc2e0f493c8d445125b981aeeb49ce70c841df160872f35518cae141b9331",
+  "sourceSaveUnchanged": true,
+  "hold": {
+    "preActionHash": "5968daa2366823fa843b133e6e1f3625e589f641afe3a91db7a36109b78accd5",
+    "fixture": [
+      9,
+      1,
+      8,
+      20
+    ],
+    "engineAcknowledgement": {
+      "status": "held",
+      "applications": 0,
+      "slot": 0,
+      "team": 8,
+      "before": 71,
+      "after": 71
+    },
+    "opponentReadback": {
+      "held": {
+        "slot": 0,
+        "team": 8,
+        "tactics": 71,
+        "defence_system": "half_pitch",
+        "controller": "cpu",
+        "eleven": [
+          152,
+          143,
+          142,
+          144,
+          145,
+          155,
+          147,
+          148,
+          156,
+          158,
+          159
+        ]
+      },
+      "kickoff": {
+        "slot": 0,
+        "team": 8,
+        "tactics": 71,
+        "defence_system": "half_pitch",
+        "controller": "cpu",
+        "eleven": [
+          152,
+          143,
+          142,
+          144,
+          145,
+          155,
+          147,
+          148,
+          156,
+          158,
+          159
+        ]
+      },
+      "later": {
+        "slot": 0,
+        "team": 8,
+        "tactics": 71,
+        "defence_system": "half_pitch",
+        "controller": "cpu",
+        "eleven": [
+          152,
+          143,
+          142,
+          144,
+          145,
+          155,
+          147,
+          148,
+          156,
+          158,
+          159
+        ]
+      }
+    },
+    "human": {
+      "unaffectedByEdit": true,
+      "screenAndCaptainUnchangedByBot": true,
+      "ownDefenceEdited": true,
+      "captainSelected": true,
+      "laterDefence": "half_pitch",
+      "ownershipPreserved": true
+    },
+    "rejected": [
+      {
+        "label": "wrong side",
+        "error": "headless debug command must target the opponent slot and country",
+        "refusal": true
+      },
+      {
+        "label": "stale revision",
+        "error": "stale or consumed headless debug revision",
+        "refusal": true
+      },
+      {
+        "label": "duplicate",
+        "error": "The opposing trial decision is unavailable or already consumed.",
+        "refusal": true
+      },
+      {
+        "label": "wrong side at pause",
+        "error": "Invalid match answer fields.",
+        "refusal": true
+      },
+      {
+        "label": "stale pause",
+        "error": "The match has gone on since.",
+        "refusal": true
+      }
+    ],
+    "openingFrameHash": "2f4d2b338f391dd870910e5eb2a072c401e19d64d9e9f997778d19e7bc1ea219",
+    "openingFrameCount": 16,
+    "resumedAfterRefusals": true,
+    "browserReadback": "Opponent trial · Eire defence: half pitch"
+  },
+  "treatment": {
+    "preActionHash": "5968daa2366823fa843b133e6e1f3625e589f641afe3a91db7a36109b78accd5",
+    "fixture": [
+      9,
+      1,
+      8,
+      20
+    ],
+    "engineAcknowledgement": {
+      "status": "applied",
+      "applications": 1,
+      "slot": 0,
+      "team": 8,
+      "before": 71,
+      "after": 87
+    },
+    "opponentReadback": {
+      "held": {
+        "slot": 0,
+        "team": 8,
+        "tactics": 87,
+        "defence_system": "full_pitch",
+        "controller": "cpu",
+        "eleven": [
+          152,
+          143,
+          142,
+          144,
+          145,
+          155,
+          147,
+          148,
+          156,
+          158,
+          159
+        ]
+      },
+      "kickoff": {
+        "slot": 0,
+        "team": 8,
+        "tactics": 87,
+        "defence_system": "full_pitch",
+        "controller": "cpu",
+        "eleven": [
+          152,
+          143,
+          142,
+          144,
+          145,
+          155,
+          147,
+          148,
+          156,
+          158,
+          159
+        ]
+      },
+      "later": {
+        "slot": 0,
+        "team": 8,
+        "tactics": 87,
+        "defence_system": "full_pitch",
+        "controller": "cpu",
+        "eleven": [
+          152,
+          143,
+          142,
+          144,
+          145,
+          155,
+          147,
+          148,
+          156,
+          158,
+          159
+        ]
+      }
+    },
+    "human": {
+      "unaffectedByEdit": true,
+      "screenAndCaptainUnchangedByBot": true,
+      "ownDefenceEdited": true,
+      "captainSelected": true,
+      "laterDefence": "half_pitch",
+      "ownershipPreserved": true
+    },
+    "rejected": [
+      {
+        "label": "wrong side",
+        "error": "headless debug command must target the opponent slot and country",
+        "refusal": true
+      },
+      {
+        "label": "stale revision",
+        "error": "stale or consumed headless debug revision",
+        "refusal": true
+      },
+      {
+        "label": "duplicate",
+        "error": "The opposing trial decision is unavailable or already consumed.",
+        "refusal": true
+      },
+      {
+        "label": "wrong side at pause",
+        "error": "Invalid match answer fields.",
+        "refusal": true
+      },
+      {
+        "label": "stale pause",
+        "error": "The match has gone on since.",
+        "refusal": true
+      }
+    ],
+    "openingFrameHash": "2f4d2b338f391dd870910e5eb2a072c401e19d64d9e9f997778d19e7bc1ea219",
+    "openingFrameCount": 16,
+    "resumedAfterRefusals": true,
+    "browserReadback": "Opponent trial · Eire defence: full pitch"
+  },
+  "stock": {
+    "backend": "rust",
+    "opponentRequestRefused": true
+  }
+}
