@@ -1,0 +1,362 @@
+{
+  "schema": "goal2/watched-parity/1",
+  "goal2": "004f1bd32e4ecc8886cccbc0158f383c1ef8a973",
+  "trials": [
+    {
+      "assignment": "A",
+      "arm": "hold",
+      "backend": "pypy",
+      "repeat": 1,
+      "pace": "quick",
+      "input": "6b24a9198cb57d650c746b9103d1c587f55d95a67b51a58dd0e4d2357d7ea14f",
+      "status": "completed",
+      "result": {
+        "fixture": [
+          9,
+          1,
+          8,
+          20
+        ],
+        "managedSlot": 1,
+        "trace": [
+          {
+            "label": "setup",
+            "phase": "pre_match",
+            "decision": 1,
+            "revision": 1,
+            "minute": 0,
+            "score": [
+              0,
+              0
+            ],
+            "view": "d028236fc86673ff45bb39acefbfc8ffae9d392174ed1d0ddb891f5b0c4b9a37"
+          },
+          {
+            "label": "kickoff",
+            "phase": "pre_match",
+            "decision": 1,
+            "revision": 1,
+            "minute": 0,
+            "score": [
+              0,
+              0
+            ],
+            "view": "d028236fc86673ff45bb39acefbfc8ffae9d392174ed1d0ddb891f5b0c4b9a37",
+            "status": "applied",
+            "reason": null,
+            "effective": "40dc989f30d7dab495636ddcea451d6cbc83cbe4af0555490c80687893d2ac1b"
+          },
+          {
+            "label": "cross-side",
+            "phase": "pause",
+            "decision": 2,
+            "revision": 2,
+            "minute": 0,
+            "score": [
+              0,
+              0
+            ],
+            "view": "9b20185916dca445da20165f8d75881545c405fcc7f74cabc3a05b486a4c4f7e",
+            "status": "refused",
+            "reason": "wrong_side",
+            "effective": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+          },
+          {
+            "label": "resume",
+            "phase": "pause",
+            "decision": 2,
+            "revision": 2,
+            "minute": 0,
+            "score": [
+              0,
+              0
+            ],
+            "view": "9b20185916dca445da20165f8d75881545c405fcc7f74cabc3a05b486a4c4f7e",
+            "status": "applied",
+            "reason": null,
+            "effective": "023b970ec5efdd2fc2805f05a695321fb58c0e7d46a1776a4cea732ffc9b3182"
+          },
+          {
+            "label": "default",
+            "phase": "half_time",
+            "decision": 3,
+            "revision": 3,
+            "minute": 46,
+            "score": [
+              0,
+              1
+            ],
+            "view": "0ba7ed262a4943487dd6fa4cd1fc8df470ad6b959a48d2f49709efe7785cd1b2",
+            "status": "applied",
+            "reason": null,
+            "effective": "023b970ec5efdd2fc2805f05a695321fb58c0e7d46a1776a4cea732ffc9b3182"
+          },
+          {
+            "label": "default",
+            "phase": "post_match",
+            "decision": 4,
+            "revision": 4,
+            "minute": 91,
+            "score": [
+              0,
+              2
+            ],
+            "view": "842a077a70e9a8db3bf5a989e4cd8de89fe4d64240bd147f1e212b30fd0d74b3",
+            "status": "applied",
+            "reason": null,
+            "effective": "0952bf3fd48714ad31f306cb1c53cc0802530775fedc414e79da2ee6ccf5357e"
+          }
+        ],
+        "samples": 16,
+        "keyFrames": "94699db4c373879ce16d09a3bb351e5118e97f1599c4b217426a0615b9761dcc",
+        "eventCount": 119,
+        "events": "ab846c3991f94ee9c9cdf77312869f3ee2c2712678a9247e3a4c39a46e6ccf3d",
+        "playedScore": [
+          0,
+          2
+        ],
+        "result": "83a5bca0a489a9ccd7ebd54e62c9cde81f1e3d0204780e553d2308f058e7f5bb",
+        "publication": "deaa3aa1d20903f172dd8700a449d81ee482175ce141d648b025abeb936cff3f",
+        "reload": "verified"
+      }
+    },
+    {
+      "assignment": "A",
+      "arm": "hold",
+      "backend": "rust",
+      "repeat": 1,
+      "pace": "quick",
+      "input": "6b24a9198cb57d650c746b9103d1c587f55d95a67b51a58dd0e4d2357d7ea14f",
+      "chromium": "156.0.8078.79",
+      "status": "completed",
+      "result": {
+        "fixture": [
+          9,
+          1,
+          8,
+          20
+        ],
+        "managedSlot": 1,
+        "trace": [
+          {
+            "label": "setup",
+            "phase": "pre_match",
+            "decision": 1,
+            "revision": 1,
+            "minute": 0,
+            "score": [
+              0,
+              0
+            ],
+            "view": "d028236fc86673ff45bb39acefbfc8ffae9d392174ed1d0ddb891f5b0c4b9a37"
+          },
+          {
+            "label": "kickoff",
+            "phase": "pre_match",
+            "decision": 1,
+            "revision": 1,
+            "minute": 0,
+            "score": [
+              0,
+              0
+            ],
+            "view": "d028236fc86673ff45bb39acefbfc8ffae9d392174ed1d0ddb891f5b0c4b9a37",
+            "status": "applied",
+            "reason": null,
+            "effective": "40dc989f30d7dab495636ddcea451d6cbc83cbe4af0555490c80687893d2ac1b"
+          },
+          {
+            "label": "cross-side",
+            "phase": "pause",
+            "decision": 2,
+            "revision": 2,
+            "minute": 0,
+            "score": [
+              0,
+              0
+            ],
+            "view": "9b20185916dca445da20165f8d75881545c405fcc7f74cabc3a05b486a4c4f7e",
+            "status": "refused",
+            "reason": "wrong_side",
+            "effective": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+          },
+          {
+            "label": "resume",
+            "phase": "pause",
+            "decision": 2,
+            "revision": 2,
+            "minute": 0,
+            "score": [
+              0,
+              0
+            ],
+            "view": "9b20185916dca445da20165f8d75881545c405fcc7f74cabc3a05b486a4c4f7e",
+            "status": "applied",
+            "reason": null,
+            "effective": "023b970ec5efdd2fc2805f05a695321fb58c0e7d46a1776a4cea732ffc9b3182"
+          },
+          {
+            "label": "default",
+            "phase": "half_time",
+            "decision": 3,
+            "revision": 3,
+            "minute": 46,
+            "score": [
+              0,
+              1
+            ],
+            "view": "0ba7ed262a4943487dd6fa4cd1fc8df470ad6b959a48d2f49709efe7785cd1b2",
+            "status": "applied",
+            "reason": null,
+            "effective": "023b970ec5efdd2fc2805f05a695321fb58c0e7d46a1776a4cea732ffc9b3182"
+          },
+          {
+            "label": "default",
+            "phase": "post_match",
+            "decision": 4,
+            "revision": 4,
+            "minute": 91,
+            "score": [
+              0,
+              2
+            ],
+            "view": "842a077a70e9a8db3bf5a989e4cd8de89fe4d64240bd147f1e212b30fd0d74b3",
+            "status": "applied",
+            "reason": null,
+            "effective": "0952bf3fd48714ad31f306cb1c53cc0802530775fedc414e79da2ee6ccf5357e"
+          }
+        ],
+        "samples": 16,
+        "keyFrames": "94699db4c373879ce16d09a3bb351e5118e97f1599c4b217426a0615b9761dcc",
+        "eventCount": 119,
+        "events": "ab846c3991f94ee9c9cdf77312869f3ee2c2712678a9247e3a4c39a46e6ccf3d",
+        "playedScore": [
+          0,
+          2
+        ],
+        "result": "83a5bca0a489a9ccd7ebd54e62c9cde81f1e3d0204780e553d2308f058e7f5bb",
+        "publication": "deaa3aa1d20903f172dd8700a449d81ee482175ce141d648b025abeb936cff3f",
+        "reload": "verified"
+      }
+    },
+    {
+      "assignment": "A",
+      "arm": "hold",
+      "backend": "python",
+      "repeat": 1,
+      "pace": "quick",
+      "input": "6b24a9198cb57d650c746b9103d1c587f55d95a67b51a58dd0e4d2357d7ea14f",
+      "chromium": "156.0.8078.79",
+      "status": "completed",
+      "result": {
+        "fixture": [
+          9,
+          1,
+          8,
+          20
+        ],
+        "managedSlot": 1,
+        "trace": [
+          {
+            "label": "setup",
+            "phase": "pre_match",
+            "decision": 1,
+            "revision": 1,
+            "minute": 0,
+            "score": [
+              0,
+              0
+            ],
+            "view": "d028236fc86673ff45bb39acefbfc8ffae9d392174ed1d0ddb891f5b0c4b9a37"
+          },
+          {
+            "label": "kickoff",
+            "phase": "pre_match",
+            "decision": 1,
+            "revision": 1,
+            "minute": 0,
+            "score": [
+              0,
+              0
+            ],
+            "view": "d028236fc86673ff45bb39acefbfc8ffae9d392174ed1d0ddb891f5b0c4b9a37",
+            "status": "applied",
+            "reason": null,
+            "effective": "40dc989f30d7dab495636ddcea451d6cbc83cbe4af0555490c80687893d2ac1b"
+          },
+          {
+            "label": "cross-side",
+            "phase": "pause",
+            "decision": 2,
+            "revision": 2,
+            "minute": 0,
+            "score": [
+              0,
+              0
+            ],
+            "view": "9b20185916dca445da20165f8d75881545c405fcc7f74cabc3a05b486a4c4f7e",
+            "status": "refused",
+            "reason": "wrong_side",
+            "effective": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+          },
+          {
+            "label": "resume",
+            "phase": "pause",
+            "decision": 2,
+            "revision": 2,
+            "minute": 0,
+            "score": [
+              0,
+              0
+            ],
+            "view": "9b20185916dca445da20165f8d75881545c405fcc7f74cabc3a05b486a4c4f7e",
+            "status": "applied",
+            "reason": null,
+            "effective": "023b970ec5efdd2fc2805f05a695321fb58c0e7d46a1776a4cea732ffc9b3182"
+          },
+          {
+            "label": "default",
+            "phase": "half_time",
+            "decision": 3,
+            "revision": 3,
+            "minute": 46,
+            "score": [
+              0,
+              1
+            ],
+            "view": "0ba7ed262a4943487dd6fa4cd1fc8df470ad6b959a48d2f49709efe7785cd1b2",
+            "status": "applied",
+            "reason": null,
+            "effective": "023b970ec5efdd2fc2805f05a695321fb58c0e7d46a1776a4cea732ffc9b3182"
+          },
+          {
+            "label": "default",
+            "phase": "post_match",
+            "decision": 4,
+            "revision": 4,
+            "minute": 91,
+            "score": [
+              0,
+              2
+            ],
+            "view": "842a077a70e9a8db3bf5a989e4cd8de89fe4d64240bd147f1e212b30fd0d74b3",
+            "status": "applied",
+            "reason": null,
+            "effective": "0952bf3fd48714ad31f306cb1c53cc0802530775fedc414e79da2ee6ccf5357e"
+          }
+        ],
+        "samples": 16,
+        "keyFrames": "94699db4c373879ce16d09a3bb351e5118e97f1599c4b217426a0615b9761dcc",
+        "eventCount": 119,
+        "events": "ab846c3991f94ee9c9cdf77312869f3ee2c2712678a9247e3a4c39a46e6ccf3d",
+        "playedScore": [
+          0,
+          2
+        ],
+        "result": "83a5bca0a489a9ccd7ebd54e62c9cde81f1e3d0204780e553d2308f058e7f5bb",
+        "publication": "deaa3aa1d20903f172dd8700a449d81ee482175ce141d648b025abeb936cff3f",
+        "reload": "verified"
+      }
+    }
+  ]
+}

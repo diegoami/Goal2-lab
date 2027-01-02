@@ -1,0 +1,13 @@
+{
+  "goal2": "004f1bd32e4ecc8886cccbc0158f383c1ef8a973",
+  "rust": "91ae3bffa567cb903c1ce6a48d6adc53bafbbf6a",
+  "dat": "bc5e5c04434d31f350eb7803afc3810333393e049d50dde559797a5b068c60ca",
+  "saves": {
+    "A": "6b24a9198cb57d650c746b9103d1c587f55d95a67b51a58dd0e4d2357d7ea14f",
+    "B": "670dcdd7c016cf6cbce1b67076e66540fc3593f3df9978631a540adaa6eac0f0"
+  },
+  "browser": {
+    "goal2.zip": "b1336bd7a5ab2309658a23d2cc782d9f76728868bd2a5fba2bee1b4a1ce835b6",
+    "goal2_kit.wasm": "bc21521e6e653fa9b5547bc227ed34a05183615f422342502d15eb8eb214e3d3"
+  }
+}

@@ -7,6 +7,7 @@ on:
       - "evidence/issue-16/**"
       - "evidence/issue-3/**"
       - "evidence/issue-4/**"
+      - "evidence/issue-5/**"
       - ".github/workflows/headless.yml"
   workflow_dispatch:
 permissions:
@@ -21,3 +22,5 @@ jobs:
       - run: python3 -m pip install jsonschema==4.26.0
       - run: python3 -B evidence/issue-3/check_schema.py
       - run: python3 -B evidence/issue-4/check_receipts.py
+      - run: node --check headless/watched.cjs
+      - run: python3 -B headless/check_watched.py evidence/issue-5/watched.json evidence/issue-5/quick.json
