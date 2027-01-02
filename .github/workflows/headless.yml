@@ -9,6 +9,7 @@ on:
       - "evidence/issue-4/**"
       - "evidence/issue-5/**"
       - "evidence/issue-6/**"
+      - "evidence/issue-7/**"
       - ".github/workflows/headless.yml"
   workflow_dispatch:
 permissions:
@@ -26,3 +27,4 @@ jobs:
       - run: node --check headless/watched.cjs
       - run: python3 -B headless/check_watched.py evidence/issue-5/watched.json evidence/issue-5/quick.json
       - run: python3 -B headless/check_references.py evidence/issue-6/pilot.json
+      - run: node --check evidence/issue-7/browser.cjs && node evidence/issue-7/check.cjs
