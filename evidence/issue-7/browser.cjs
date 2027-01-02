@@ -18,7 +18,11 @@ async function run(browser) {
   await context.addInitScript(() => {
     localStorage.setItem('goal2', JSON.stringify({ replay: false, muted: true }));
     const OriginalWorker = window.Worker;
-    window.receipt = { stops: [], calls: [], frames: 0, substitutions: [] };
+    window.receipt = { stops: [], calls: [], frames: 0, substitutions: [], fullBoard: false };
+    new MutationObserver(() => {
+      const shown = document.querySelector('#page[data-screen=board]');
+      if (shown?.textContent.includes('FULL TIME')) window.receipt.fullBoard = true;
+    }).observe(document, { subtree: true, childList: true });
     window.Worker = class extends OriginalWorker {
       constructor(...args) {
         super(...args);
@@ -88,14 +92,38 @@ async function run(browser) {
     await key('Enter');
     await ready('desk');
   };
-  const begin = async () => {
+  const begin = async ({ recovery = false } = {}) => {
+    if (recovery) {
+      const { rows } = await ask('fixtures');
+      for (const row of rows.filter(row => row.watch && !row.own)) {
+        await ask('watch', { fixture: row.number });
+      }
+    }
     await button('play next game').click();
-    await ready('round');
-    await key('Enter');
-    await ready('menu');
-    const menu = await page.evaluate(() => window.receipt.menu);
-    if (menu.asks_watch) await key('y');
-    return menu;
+    const until = Date.now() + 180000;
+    while (Date.now() < until) {
+      const current = await page.evaluate(() => {
+        const node = document.querySelector('#page');
+        return { screen: node.dataset.screen, inert: node.inert,
+          keys: document.querySelector('#keys')?.innerText ?? '' };
+      });
+      if (!current.inert) {
+        if (current.screen === 'menu') {
+          const menu = await page.evaluate(() => window.receipt.menu);
+          if (menu.asks_watch) await key('y');
+          return menu;
+        }
+        if (current.screen === 'round' || current.screen === 'bulletin') await key('Enter');
+        else if (recovery && current.screen === 'pitch') {
+          // A later round can place a computer fixture before the owned match.
+          if (current.keys.includes('Continue round')) await key('Enter');
+          else if (current.keys.includes('R result')) await key('r');
+        }
+        if (current.screen === 'broken') throw new Error(await page.locator('#page').innerText());
+      }
+      await page.waitForTimeout(100);
+    }
+    throw new Error('The round did not reach the human match menu.');
   };
   const resumeCareer = async () => {
     await page.reload();
@@ -229,9 +257,22 @@ async function run(browser) {
       prompt.push({ context: held.context, decision: held.decision, blockedOpponent: true });
     }
     const deadline = Date.now() + 420000;
+    let lastProgress = Date.now();
     while (Date.now() < deadline) {
-      const now = await page.locator('#page').getAttribute('data-screen');
-      const held = await page.evaluate(() => window.receipt.stops.at(-1));
+      const { now, held, keys, inert } = await page.evaluate(() => {
+        const node = document.querySelector('#page');
+        return { now: node.dataset.screen, inert: node.inert, held: window.receipt.stops.at(-1),
+          keys: document.querySelector('#keys')?.innerText ?? '' };
+      });
+      if (inert) {
+        await page.waitForTimeout(80);
+        continue;
+      }
+      if (Date.now() - lastProgress > 60000) {
+        const sample = await page.locator('#page').getAttribute('data-sample');
+        console.error(`Country ${country} on ${now}, last stop ${held?.context} ${held?.minute}, sample ${sample}`);
+        lastProgress = Date.now();
+      }
       if (now === 'board' && held?.context === 'post_match') {
         full = held;
         await key('Enter');
@@ -244,15 +285,22 @@ async function run(browser) {
       } else if (now === 'bench') {
         await key('Space');
       } else if (now === 'pitch') {
-        const line = await page.locator('#page').innerText();
-        if (line.includes('SUBSTITUTION OPPORTUNITY')) {
+        if (keys.includes('Open the bench')) {
           if (!prompt.some(row => row.context === 'substitution_opportunity')) await verifyPrompt(held);
           await key('Enter');
-        } else if (/SUBSTITUTION .* on for /.test(line)) {
+        } else if (keys.includes('Continue')) {
           await key('Enter');
         }
-      } else if (now === 'desk' && full) {
-        break;
+      } else if (now === 'desk') {
+        const completed = await page.evaluate(() => {
+          const { finish, fullBoard, stops } = window.receipt;
+          return { published: Boolean(finish), fullBoard, stopped: stops.findLast(row => row.context === 'post_match') };
+        });
+        if ((full || completed.fullBoard) && completed.published) {
+          full ??= completed.stopped;
+          break;
+        }
+        throw new Error(`The match came back to the desk without publication: ${await page.locator('#page').innerText()}`);
       } else if (now === 'broken') {
         throw new Error(await page.locator('#page').innerText());
       }
@@ -291,13 +339,15 @@ async function run(browser) {
     await other.locator('#page[data-screen=desk]').waitFor({ timeout: 90000 });
     assert.deepEqual(deskState(await ask('desk', {}, other)), published);
 
-    await begin();
+    console.error(`Country ${country} reopened the published round in both tabs`);
+    await begin({ recovery: true });
     const interrupted = await view();
     await assert.rejects(ask('play', { count: null }));
     assert.equal(await view(), null);
     assert.deepEqual(deskState(await ask('desk')), published);
+    console.error(`Country ${country} recovered from a failed host request`);
     await resumeCareer();
-    await begin();
+    await begin({ recovery: true });
     const restarted = await view();
     assert.notEqual(restarted.identity.session, interrupted.identity.session);
     await page.evaluate(() => {
