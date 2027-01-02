@@ -1,0 +1,245 @@
+{
+  "cases": [
+    {
+      "arm": "hold",
+      "assignment": "A",
+      "completed": 3,
+      "enrolled": 3,
+      "pace": "quick",
+      "pairs": [
+        {
+          "backend": "python",
+          "different": []
+        },
+        {
+          "backend": "rust",
+          "different": []
+        }
+      ],
+      "repeats": []
+    },
+    {
+      "arm": "edit",
+      "assignment": "A",
+      "completed": 6,
+      "enrolled": 6,
+      "pace": "watched",
+      "pairs": [
+        {
+          "backend": "python",
+          "different": []
+        },
+        {
+          "backend": "rust",
+          "different": []
+        }
+      ],
+      "repeats": [
+        {
+          "backend": "pypy",
+          "different": [],
+          "repeat": 2
+        },
+        {
+          "backend": "python",
+          "different": [],
+          "repeat": 2
+        },
+        {
+          "backend": "rust",
+          "different": [],
+          "repeat": 2
+        }
+      ]
+    },
+    {
+      "arm": "hold",
+      "assignment": "A",
+      "completed": 6,
+      "enrolled": 6,
+      "pace": "watched",
+      "pairs": [
+        {
+          "backend": "python",
+          "different": []
+        },
+        {
+          "backend": "rust",
+          "different": []
+        }
+      ],
+      "repeats": [
+        {
+          "backend": "pypy",
+          "different": [],
+          "repeat": 2
+        },
+        {
+          "backend": "python",
+          "different": [],
+          "repeat": 2
+        },
+        {
+          "backend": "rust",
+          "different": [],
+          "repeat": 2
+        }
+      ]
+    },
+    {
+      "arm": "edit",
+      "assignment": "B",
+      "completed": 6,
+      "enrolled": 6,
+      "pace": "watched",
+      "pairs": [
+        {
+          "backend": "python",
+          "different": []
+        },
+        {
+          "backend": "rust",
+          "different": []
+        }
+      ],
+      "repeats": [
+        {
+          "backend": "pypy",
+          "different": [],
+          "repeat": 2
+        },
+        {
+          "backend": "python",
+          "different": [],
+          "repeat": 2
+        },
+        {
+          "backend": "rust",
+          "different": [],
+          "repeat": 2
+        }
+      ]
+    },
+    {
+      "arm": "hold",
+      "assignment": "B",
+      "completed": 6,
+      "enrolled": 6,
+      "pace": "watched",
+      "pairs": [
+        {
+          "backend": "python",
+          "different": []
+        },
+        {
+          "backend": "rust",
+          "different": []
+        }
+      ],
+      "repeats": [
+        {
+          "backend": "pypy",
+          "different": [],
+          "repeat": 2
+        },
+        {
+          "backend": "python",
+          "different": [],
+          "repeat": 2
+        },
+        {
+          "backend": "rust",
+          "different": [],
+          "repeat": 2
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "hold_edit": [
+    {
+      "assignment": "A",
+      "backend": "pypy",
+      "matched_prefix": true,
+      "pace": "watched",
+      "repeat": 1
+    },
+    {
+      "assignment": "A",
+      "backend": "pypy",
+      "matched_prefix": true,
+      "pace": "watched",
+      "repeat": 2
+    },
+    {
+      "assignment": "A",
+      "backend": "python",
+      "matched_prefix": true,
+      "pace": "watched",
+      "repeat": 1
+    },
+    {
+      "assignment": "A",
+      "backend": "python",
+      "matched_prefix": true,
+      "pace": "watched",
+      "repeat": 2
+    },
+    {
+      "assignment": "A",
+      "backend": "rust",
+      "matched_prefix": true,
+      "pace": "watched",
+      "repeat": 1
+    },
+    {
+      "assignment": "A",
+      "backend": "rust",
+      "matched_prefix": true,
+      "pace": "watched",
+      "repeat": 2
+    },
+    {
+      "assignment": "B",
+      "backend": "pypy",
+      "matched_prefix": true,
+      "pace": "watched",
+      "repeat": 1
+    },
+    {
+      "assignment": "B",
+      "backend": "pypy",
+      "matched_prefix": true,
+      "pace": "watched",
+      "repeat": 2
+    },
+    {
+      "assignment": "B",
+      "backend": "python",
+      "matched_prefix": true,
+      "pace": "watched",
+      "repeat": 1
+    },
+    {
+      "assignment": "B",
+      "backend": "python",
+      "matched_prefix": true,
+      "pace": "watched",
+      "repeat": 2
+    },
+    {
+      "assignment": "B",
+      "backend": "rust",
+      "matched_prefix": true,
+      "pace": "watched",
+      "repeat": 1
+    },
+    {
+      "assignment": "B",
+      "backend": "rust",
+      "matched_prefix": true,
+      "pace": "watched",
+      "repeat": 2
+    }
+  ]
+}

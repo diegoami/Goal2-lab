@@ -25,3 +25,5 @@ The browser proof is tracked in #2 and the first playable browser milestone in #
 Keep original Goal2 files, private saves and raw private traces out of Git and its releases. Publish redistributable fixtures or verified fixture references, safe receipts, commands and reproducible summaries.
 
 The Lab #4 receipt records the owner and original substitution profiles, the browser recovery sequence, and the extra-time edit gap. [Bench profiles and recovery](evidence/issue-4/README.md)
+
+Lab #5 publishes the reproducible watched-policy runner and its PyPy, Chromium Rust/Wasm, and Chromium Python comparison. [Watched parity and reproduction](evidence/issue-5/README.md)

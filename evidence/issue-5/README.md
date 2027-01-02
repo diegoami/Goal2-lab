@@ -49,6 +49,25 @@ comparisons are required within a mode. The watched and quick results can
 differ from each other. Failed and timed-out trials remain in the enrolled
 counts and make the runner exit with a failure status.
 
+## Verified results
+
+All 24 watched trials completed. Both repetitions on each backend matched,
+and the three backends agreed on every compared field in each watched arm.
+All twelve hold/edit comparisons had identical observations through the
+held pre-intervention pause. The separately run quick cohort had three
+completed comparisons, one per backend, and its repeat produced a
+byte-identical receipt. There were zero failures or timeouts in either cohort.
+
+| Mode | Assignment | Arm | Played score in fixture order | Sample count |
+| --- | --- | --- | --- | --- |
+| Watched | A | Hold | 2–1 | 4,374 |
+| Watched | A | Edit | 0–1 | 4,182 |
+| Watched | B | Hold | 1–0 | 4,457 |
+| Watched | B | Edit | 1–2 | 4,447 |
+| Quick | A | Hold | 0–2 | 16 before the move to quick result |
+
+[Watched trace](watched.json) · [Quick trace](quick.json) · [Comparison](comparison.json)
+
 ## Reproduction
 
 Use the Goal2 source and the pinned Rust kit from the manifest, PyPy 3.11,
