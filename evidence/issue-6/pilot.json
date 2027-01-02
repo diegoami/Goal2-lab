@@ -1,0 +1,1841 @@
+{
+  "assistant": {
+    "capacity": 22,
+    "changed_slots": 13,
+    "goal2": "004f1bd32e4ecc8886cccbc0158f383c1ef8a973",
+    "input": "6b24a9198cb57d650c746b9103d1c587f55d95a67b51a58dd0e4d2357d7ea14f",
+    "message": "Recruited 5 players.\nFilled 2 of 2 extra places.\nReview your twenty before playing.",
+    "occupied_after": 22,
+    "occupied_before": 20,
+    "pre_match": true,
+    "published": true,
+    "revision_delta": 1,
+    "route": "national_squad_assistant",
+    "source_unchanged": true
+  },
+  "initial_run_fingerprints": {
+    "A/hold/default-xi@1": "a225a1fa484a80c7d5aeb071838712a31d81618f1282e72c34ce6d538a387288",
+    "A/role-fit@1": "13d8d194a33caa8304e1afcdebcf110baad3dd7b5e0f54f21e0d92d5c8885d5b",
+    "B/hold/default-xi@1": "bd1026e24c0d82c36dc50a083723281ac7d9b573725131b75cb710c1331aea60",
+    "B/role-fit@1": "62793a5b11eea718d51f59bab0491aad26bb1c100224cfd78f3e9c148da018b6"
+  },
+  "keeper": [
+    {
+      "choices": [
+        {
+          "action": "hold",
+          "minute": 0,
+          "phase": "pre_match",
+          "rule": "native_setup",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 25,
+          "phase": "set_piece",
+          "rule": "current_taker",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 46,
+          "phase": "half_time",
+          "rule": "resume",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "offer",
+          "minute": 81,
+          "phase": "substitution_opportunity",
+          "rule": "keeper_emergency",
+          "slot": 0,
+          "status": "applied",
+          "value": "accept"
+        },
+        {
+          "action": "exchange",
+          "budget_after": 4,
+          "budget_before": 5,
+          "minute": 81,
+          "phase": "substitution",
+          "rule": "keeper_cover",
+          "slot": 0,
+          "status": "applied",
+          "value": [
+            121,
+            132
+          ]
+        },
+        {
+          "action": "hold",
+          "minute": 83,
+          "phase": "substitution_opportunity",
+          "rule": "timeout",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 85,
+          "phase": "substitution_opportunity",
+          "rule": "timeout",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 87,
+          "phase": "substitution_opportunity",
+          "rule": "timeout",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 88,
+          "phase": "substitution_opportunity",
+          "rule": "timeout",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 92,
+          "phase": "substitution_opportunity",
+          "rule": "timeout",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 93,
+          "phase": "substitution_opportunity",
+          "rule": "timeout",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        }
+      ],
+      "input": "e0afff6751747233f6ab8b9ba73dab0790b7509f15257ed7ae24f528b935657d",
+      "official": {
+        "bookings": [
+          3,
+          0
+        ],
+        "half_time": [
+          0,
+          0
+        ],
+        "injuries": [
+          1,
+          0
+        ],
+        "kickoff_budget": [
+          5,
+          5
+        ],
+        "on_target": [
+          2,
+          4
+        ],
+        "score": [
+          1,
+          3
+        ],
+        "sendings_off": [
+          0,
+          0
+        ],
+        "shots": [
+          3,
+          4
+        ],
+        "substitutions": [
+          1,
+          5
+        ]
+      },
+      "policy": "hold/default-xi@1",
+      "prefix_policy": "hold/default-xi@1",
+      "route": "headless_debug_keeper",
+      "source_unchanged": true,
+      "status": "completed"
+    },
+    {
+      "choices": [
+        {
+          "action": "hold",
+          "minute": 0,
+          "phase": "pre_match",
+          "rule": "native_setup",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 25,
+          "phase": "set_piece",
+          "rule": "current_taker",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 46,
+          "phase": "half_time",
+          "rule": "resume",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "offer",
+          "minute": 81,
+          "phase": "substitution_opportunity",
+          "rule": "keeper_emergency",
+          "slot": 0,
+          "status": "applied",
+          "value": "accept"
+        },
+        {
+          "action": "exchange",
+          "budget_after": 4,
+          "budget_before": 5,
+          "minute": 81,
+          "phase": "substitution",
+          "rule": "keeper_cover",
+          "slot": 0,
+          "status": "applied",
+          "value": [
+            121,
+            132
+          ]
+        },
+        {
+          "action": "hold",
+          "minute": 83,
+          "phase": "substitution_opportunity",
+          "rule": "timeout",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 85,
+          "phase": "substitution_opportunity",
+          "rule": "timeout",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 87,
+          "phase": "substitution_opportunity",
+          "rule": "timeout",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 88,
+          "phase": "substitution_opportunity",
+          "rule": "timeout",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 92,
+          "phase": "substitution_opportunity",
+          "rule": "timeout",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "minute": 93,
+          "phase": "substitution_opportunity",
+          "rule": "timeout",
+          "slot": 0,
+          "status": "applied",
+          "value": null
+        }
+      ],
+      "input": "e0afff6751747233f6ab8b9ba73dab0790b7509f15257ed7ae24f528b935657d",
+      "official": {
+        "bookings": [
+          3,
+          0
+        ],
+        "half_time": [
+          0,
+          0
+        ],
+        "injuries": [
+          1,
+          0
+        ],
+        "kickoff_budget": [
+          5,
+          5
+        ],
+        "on_target": [
+          2,
+          4
+        ],
+        "score": [
+          1,
+          3
+        ],
+        "sendings_off": [
+          0,
+          0
+        ],
+        "shots": [
+          3,
+          4
+        ],
+        "substitutions": [
+          1,
+          5
+        ]
+      },
+      "policy": "role-fit@1",
+      "prefix_policy": "hold/default-xi@1",
+      "route": "headless_debug_keeper",
+      "source_unchanged": true,
+      "status": "completed"
+    }
+  ],
+  "watched": [
+    {
+      "action_statuses": {
+        "applied": 7
+      },
+      "assignment": "A",
+      "cpu_changes": [],
+      "cpu_tactic_transitions": [
+        {
+          "after": 87,
+          "before": 71,
+          "context": "play"
+        },
+        {
+          "after": 83,
+          "before": 87,
+          "context": "play"
+        },
+        {
+          "after": 71,
+          "before": 83,
+          "context": "play"
+        },
+        {
+          "after": 79,
+          "before": 71,
+          "context": "play"
+        },
+        {
+          "after": 71,
+          "before": 79,
+          "context": "play"
+        }
+      ],
+      "cpu_tactics_final": 71,
+      "cpu_tactics_initial": 71,
+      "decisions": [
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 1,
+          "effective": {
+            "screen": "pitch"
+          },
+          "minute": 0,
+          "phase": "pre_match",
+          "reason": null,
+          "revision": 1,
+          "rule": "captain_default",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 2,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 25,
+          "phase": "set_piece",
+          "reason": null,
+          "revision": 2,
+          "rule": "current_taker",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": 255,
+          "decision": 3,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 46,
+          "phase": "half_time",
+          "reason": null,
+          "revision": 3,
+          "rule": "resume",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 4,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 62,
+          "phase": "set_piece",
+          "reason": null,
+          "revision": 4,
+          "rule": "current_taker",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": 255,
+          "decision": 5,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 70,
+          "phase": "pause",
+          "reason": null,
+          "revision": 5,
+          "rule": "resume",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 6,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 77,
+          "phase": "set_piece",
+          "reason": null,
+          "revision": 6,
+          "rule": "current_taker",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 7,
+          "effective": {
+            "review_acknowledged": true
+          },
+          "minute": 91,
+          "phase": "post_match",
+          "reason": null,
+          "revision": 7,
+          "rule": "finish",
+          "status": "applied",
+          "value": null
+        }
+      ],
+      "exposed_actions": {
+        "half_time": [
+          "exchange",
+          "hold",
+          "resume",
+          "set_marking",
+          "set_player_tactic",
+          "set_position",
+          "set_team_tactic"
+        ],
+        "pause": [
+          "hold",
+          "request_substitution",
+          "resume",
+          "set_marking",
+          "set_player_tactic",
+          "set_position",
+          "set_team_tactic"
+        ],
+        "post_match": [
+          "finish",
+          "hold"
+        ],
+        "pre_match": [
+          "exchange",
+          "hold",
+          "kickoff",
+          "set_marking",
+          "set_player_tactic",
+          "set_position",
+          "set_team_tactic"
+        ],
+        "set_piece": [
+          "hold",
+          "taker"
+        ]
+      },
+      "fixture": [
+        9,
+        1,
+        8,
+        20
+      ],
+      "goal2": "004f1bd32e4ecc8886cccbc0158f383c1ef8a973",
+      "initial_eleven": [
+        381,
+        382,
+        383,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391
+      ],
+      "input": "6b24a9198cb57d650c746b9103d1c587f55d95a67b51a58dd0e4d2357d7ea14f",
+      "late_review": true,
+      "managed_slot": 1,
+      "official": {
+        "bookings": [
+          0,
+          0
+        ],
+        "half_time": [
+          1,
+          0
+        ],
+        "injuries": [
+          0,
+          0
+        ],
+        "kickoff_budget": [
+          255,
+          255
+        ],
+        "on_target": [
+          3,
+          4
+        ],
+        "score": [
+          2,
+          1
+        ],
+        "sendings_off": [
+          0,
+          0
+        ],
+        "shots": [
+          4,
+          4
+        ],
+        "substitutions": [
+          0,
+          0
+        ]
+      },
+      "policy": "hold/default-xi@1",
+      "published_score": [
+        2,
+        1
+      ],
+      "requests": [],
+      "route": "stock_watched",
+      "silent_calendar": [
+        {
+          "fixture": [
+            1,
+            1,
+            6,
+            10
+          ],
+          "score": [
+            1,
+            0
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            2,
+            1,
+            21,
+            19
+          ],
+          "score": [
+            4,
+            0
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            3,
+            1,
+            2,
+            11
+          ],
+          "score": [
+            1,
+            3
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            4,
+            1,
+            12,
+            23
+          ],
+          "score": [
+            1,
+            0
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            5,
+            2,
+            10,
+            23
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            6,
+            1,
+            29,
+            28
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            7,
+            1,
+            13,
+            4
+          ],
+          "score": [
+            0,
+            1
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            8,
+            1,
+            27,
+            18
+          ],
+          "score": [
+            0,
+            0
+          ],
+          "timing": "before"
+        }
+      ],
+      "source_unchanged": true,
+      "status": "completed",
+      "strength_bands": [
+        "top_8",
+        "rank_9_to_24"
+      ],
+      "world_ranks": [
+        7,
+        14
+      ]
+    },
+    {
+      "action_statuses": {
+        "applied": 7
+      },
+      "assignment": "A",
+      "cpu_changes": [
+        {
+          "minute": 57,
+          "off": 147,
+          "on": 146
+        },
+        {
+          "minute": 59,
+          "off": 148,
+          "on": 157
+        },
+        {
+          "minute": 83,
+          "off": 155,
+          "on": 154
+        },
+        {
+          "minute": 83,
+          "off": 156,
+          "on": 149
+        }
+      ],
+      "cpu_tactic_transitions": [],
+      "cpu_tactics_final": 71,
+      "cpu_tactics_initial": 71,
+      "decisions": [
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 1,
+          "effective": {
+            "screen": "pitch"
+          },
+          "minute": 0,
+          "phase": "pre_match",
+          "reason": null,
+          "revision": 1,
+          "rule": "captain_default",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 2,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 25,
+          "phase": "set_piece",
+          "reason": null,
+          "revision": 2,
+          "rule": "current_taker",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "exchange",
+          "budget": 255,
+          "decision": 3,
+          "effective": {
+            "eleven": [
+              381,
+              382,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              398,
+              391
+            ]
+          },
+          "minute": 46,
+          "phase": "half_time",
+          "reason": null,
+          "revision": 3,
+          "rule": "role_fit",
+          "status": "applied",
+          "value": [
+            390,
+            398
+          ]
+        },
+        {
+          "action": "exchange",
+          "budget": 254,
+          "decision": 4,
+          "effective": {
+            "eleven": [
+              381,
+              393,
+              383,
+              384,
+              385,
+              386,
+              387,
+              388,
+              389,
+              398,
+              391
+            ]
+          },
+          "minute": 46,
+          "phase": "half_time",
+          "reason": null,
+          "revision": 5,
+          "rule": "role_fit",
+          "status": "applied",
+          "value": [
+            382,
+            393
+          ]
+        },
+        {
+          "action": "hold",
+          "budget": 253,
+          "decision": 5,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 46,
+          "phase": "half_time",
+          "reason": null,
+          "revision": 7,
+          "rule": "resume",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": 253,
+          "decision": 6,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 70,
+          "phase": "pause",
+          "reason": null,
+          "revision": 8,
+          "rule": "resume",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 7,
+          "effective": {
+            "review_acknowledged": true
+          },
+          "minute": 91,
+          "phase": "post_match",
+          "reason": null,
+          "revision": 9,
+          "rule": "finish",
+          "status": "applied",
+          "value": null
+        }
+      ],
+      "exposed_actions": {
+        "half_time": [
+          "exchange",
+          "hold",
+          "resume",
+          "set_marking",
+          "set_player_tactic",
+          "set_position",
+          "set_team_tactic"
+        ],
+        "pause": [
+          "hold",
+          "request_substitution",
+          "resume",
+          "set_marking",
+          "set_player_tactic",
+          "set_position",
+          "set_team_tactic"
+        ],
+        "post_match": [
+          "finish",
+          "hold"
+        ],
+        "pre_match": [
+          "exchange",
+          "hold",
+          "kickoff",
+          "set_marking",
+          "set_player_tactic",
+          "set_position",
+          "set_team_tactic"
+        ],
+        "set_piece": [
+          "hold",
+          "taker"
+        ]
+      },
+      "fixture": [
+        9,
+        1,
+        8,
+        20
+      ],
+      "goal2": "004f1bd32e4ecc8886cccbc0158f383c1ef8a973",
+      "initial_eleven": [
+        381,
+        382,
+        383,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391
+      ],
+      "input": "6b24a9198cb57d650c746b9103d1c587f55d95a67b51a58dd0e4d2357d7ea14f",
+      "late_review": true,
+      "managed_slot": 1,
+      "official": {
+        "bookings": [
+          0,
+          0
+        ],
+        "half_time": [
+          1,
+          0
+        ],
+        "injuries": [
+          0,
+          0
+        ],
+        "kickoff_budget": [
+          255,
+          255
+        ],
+        "on_target": [
+          3,
+          1
+        ],
+        "score": [
+          2,
+          1
+        ],
+        "sendings_off": [
+          0,
+          0
+        ],
+        "shots": [
+          7,
+          1
+        ],
+        "substitutions": [
+          4,
+          2
+        ]
+      },
+      "policy": "role-fit@1",
+      "published_score": [
+        2,
+        1
+      ],
+      "requests": [],
+      "route": "stock_watched",
+      "silent_calendar": [
+        {
+          "fixture": [
+            1,
+            1,
+            6,
+            10
+          ],
+          "score": [
+            1,
+            0
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            2,
+            1,
+            21,
+            19
+          ],
+          "score": [
+            4,
+            0
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            3,
+            1,
+            2,
+            11
+          ],
+          "score": [
+            1,
+            3
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            4,
+            1,
+            12,
+            23
+          ],
+          "score": [
+            1,
+            0
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            5,
+            2,
+            10,
+            23
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            6,
+            1,
+            29,
+            28
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            7,
+            1,
+            13,
+            4
+          ],
+          "score": [
+            0,
+            1
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            8,
+            1,
+            27,
+            18
+          ],
+          "score": [
+            0,
+            0
+          ],
+          "timing": "before"
+        }
+      ],
+      "source_unchanged": true,
+      "status": "completed",
+      "strength_bands": [
+        "top_8",
+        "rank_9_to_24"
+      ],
+      "world_ranks": [
+        7,
+        14
+      ]
+    },
+    {
+      "action_statuses": {
+        "applied": 6
+      },
+      "assignment": "B",
+      "cpu_changes": [],
+      "cpu_tactic_transitions": [],
+      "cpu_tactics_final": 241,
+      "cpu_tactics_initial": 241,
+      "decisions": [
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 1,
+          "effective": {
+            "screen": "pitch"
+          },
+          "minute": 0,
+          "phase": "pre_match",
+          "reason": null,
+          "revision": 1,
+          "rule": "captain_default",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 2,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 7,
+          "phase": "set_piece",
+          "reason": null,
+          "revision": 2,
+          "rule": "current_taker",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 3,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 15,
+          "phase": "set_piece",
+          "reason": null,
+          "revision": 3,
+          "rule": "current_taker",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": 255,
+          "decision": 4,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 46,
+          "phase": "half_time",
+          "reason": null,
+          "revision": 4,
+          "rule": "resume",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": 255,
+          "decision": 5,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 70,
+          "phase": "pause",
+          "reason": null,
+          "revision": 5,
+          "rule": "resume",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 6,
+          "effective": {
+            "review_acknowledged": true
+          },
+          "minute": 93,
+          "phase": "post_match",
+          "reason": null,
+          "revision": 6,
+          "rule": "finish",
+          "status": "applied",
+          "value": null
+        }
+      ],
+      "exposed_actions": {
+        "half_time": [
+          "exchange",
+          "hold",
+          "resume",
+          "set_marking",
+          "set_player_tactic",
+          "set_position",
+          "set_team_tactic"
+        ],
+        "pause": [
+          "hold",
+          "request_substitution",
+          "resume",
+          "set_marking",
+          "set_player_tactic",
+          "set_position",
+          "set_team_tactic"
+        ],
+        "post_match": [
+          "finish",
+          "hold"
+        ],
+        "pre_match": [
+          "exchange",
+          "hold",
+          "kickoff",
+          "set_marking",
+          "set_player_tactic",
+          "set_position",
+          "set_team_tactic"
+        ],
+        "set_piece": [
+          "hold",
+          "taker"
+        ]
+      },
+      "fixture": [
+        9,
+        1,
+        8,
+        20
+      ],
+      "goal2": "004f1bd32e4ecc8886cccbc0158f383c1ef8a973",
+      "initial_eleven": [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "input": "670dcdd7c016cf6cbce1b67076e66540fc3593f3df9978631a540adaa6eac0f0",
+      "late_review": true,
+      "managed_slot": 0,
+      "official": {
+        "bookings": [
+          1,
+          1
+        ],
+        "half_time": [
+          0,
+          0
+        ],
+        "injuries": [
+          0,
+          0
+        ],
+        "kickoff_budget": [
+          255,
+          255
+        ],
+        "on_target": [
+          2,
+          4
+        ],
+        "score": [
+          1,
+          0
+        ],
+        "sendings_off": [
+          0,
+          0
+        ],
+        "shots": [
+          2,
+          8
+        ],
+        "substitutions": [
+          0,
+          0
+        ]
+      },
+      "policy": "hold/default-xi@1",
+      "published_score": [
+        1,
+        0
+      ],
+      "requests": [],
+      "route": "stock_watched",
+      "silent_calendar": [
+        {
+          "fixture": [
+            1,
+            1,
+            6,
+            10
+          ],
+          "score": [
+            1,
+            0
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            2,
+            1,
+            21,
+            19
+          ],
+          "score": [
+            4,
+            0
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            3,
+            1,
+            2,
+            11
+          ],
+          "score": [
+            1,
+            3
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            4,
+            1,
+            12,
+            23
+          ],
+          "score": [
+            1,
+            0
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            5,
+            2,
+            10,
+            23
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            6,
+            1,
+            29,
+            28
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            7,
+            1,
+            13,
+            4
+          ],
+          "score": [
+            0,
+            1
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            8,
+            1,
+            27,
+            18
+          ],
+          "score": [
+            0,
+            0
+          ],
+          "timing": "before"
+        }
+      ],
+      "source_unchanged": true,
+      "status": "completed",
+      "strength_bands": [
+        "top_8",
+        "rank_9_to_24"
+      ],
+      "world_ranks": [
+        7,
+        14
+      ]
+    },
+    {
+      "action_statuses": {
+        "applied": 10
+      },
+      "assignment": "B",
+      "cpu_changes": [
+        {
+          "minute": 61,
+          "off": 389,
+          "on": 391
+        },
+        {
+          "minute": 65,
+          "off": 398,
+          "on": 388
+        }
+      ],
+      "cpu_tactic_transitions": [
+        {
+          "after": 245,
+          "before": 241,
+          "context": "play"
+        },
+        {
+          "after": 241,
+          "before": 245,
+          "context": "play"
+        }
+      ],
+      "cpu_tactics_final": 241,
+      "cpu_tactics_initial": 241,
+      "decisions": [
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 1,
+          "effective": {
+            "screen": "pitch"
+          },
+          "minute": 0,
+          "phase": "pre_match",
+          "reason": null,
+          "revision": 1,
+          "rule": "captain_default",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 2,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 7,
+          "phase": "set_piece",
+          "reason": null,
+          "revision": 2,
+          "rule": "current_taker",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 3,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 15,
+          "phase": "set_piece",
+          "reason": null,
+          "revision": 3,
+          "rule": "current_taker",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "exchange",
+          "budget": 255,
+          "decision": 4,
+          "effective": {
+            "eleven": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              158,
+              151
+            ]
+          },
+          "minute": 46,
+          "phase": "half_time",
+          "reason": null,
+          "revision": 4,
+          "rule": "role_fit",
+          "status": "applied",
+          "value": [
+            150,
+            158
+          ]
+        },
+        {
+          "action": "exchange",
+          "budget": 254,
+          "decision": 5,
+          "effective": {
+            "eleven": [
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              158,
+              159
+            ]
+          },
+          "minute": 46,
+          "phase": "half_time",
+          "reason": null,
+          "revision": 6,
+          "rule": "role_fit",
+          "status": "applied",
+          "value": [
+            151,
+            159
+          ]
+        },
+        {
+          "action": "hold",
+          "budget": 253,
+          "decision": 6,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 46,
+          "phase": "half_time",
+          "reason": null,
+          "revision": 8,
+          "rule": "resume",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 7,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 71,
+          "phase": "set_piece",
+          "reason": null,
+          "revision": 9,
+          "rule": "current_taker",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": 253,
+          "decision": 8,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 71,
+          "phase": "pause",
+          "reason": null,
+          "revision": 10,
+          "rule": "resume",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 9,
+          "effective": {
+            "phase": "play"
+          },
+          "minute": 87,
+          "phase": "set_piece",
+          "reason": null,
+          "revision": 11,
+          "rule": "current_taker",
+          "status": "applied",
+          "value": null
+        },
+        {
+          "action": "hold",
+          "budget": null,
+          "decision": 10,
+          "effective": {
+            "review_acknowledged": true
+          },
+          "minute": 91,
+          "phase": "post_match",
+          "reason": null,
+          "revision": 12,
+          "rule": "finish",
+          "status": "applied",
+          "value": null
+        }
+      ],
+      "exposed_actions": {
+        "half_time": [
+          "exchange",
+          "hold",
+          "resume",
+          "set_marking",
+          "set_player_tactic",
+          "set_position",
+          "set_team_tactic"
+        ],
+        "pause": [
+          "hold",
+          "request_substitution",
+          "resume",
+          "set_marking",
+          "set_player_tactic",
+          "set_position",
+          "set_team_tactic"
+        ],
+        "post_match": [
+          "finish",
+          "hold"
+        ],
+        "pre_match": [
+          "exchange",
+          "hold",
+          "kickoff",
+          "set_marking",
+          "set_player_tactic",
+          "set_position",
+          "set_team_tactic"
+        ],
+        "set_piece": [
+          "hold",
+          "taker"
+        ]
+      },
+      "fixture": [
+        9,
+        1,
+        8,
+        20
+      ],
+      "goal2": "004f1bd32e4ecc8886cccbc0158f383c1ef8a973",
+      "initial_eleven": [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "input": "670dcdd7c016cf6cbce1b67076e66540fc3593f3df9978631a540adaa6eac0f0",
+      "late_review": true,
+      "managed_slot": 0,
+      "official": {
+        "bookings": [
+          0,
+          0
+        ],
+        "half_time": [
+          0,
+          0
+        ],
+        "injuries": [
+          0,
+          0
+        ],
+        "kickoff_budget": [
+          255,
+          255
+        ],
+        "on_target": [
+          2,
+          3
+        ],
+        "score": [
+          0,
+          1
+        ],
+        "sendings_off": [
+          0,
+          0
+        ],
+        "shots": [
+          3,
+          8
+        ],
+        "substitutions": [
+          2,
+          2
+        ]
+      },
+      "policy": "role-fit@1",
+      "published_score": [
+        0,
+        1
+      ],
+      "requests": [],
+      "route": "stock_watched",
+      "silent_calendar": [
+        {
+          "fixture": [
+            1,
+            1,
+            6,
+            10
+          ],
+          "score": [
+            1,
+            0
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            2,
+            1,
+            21,
+            19
+          ],
+          "score": [
+            4,
+            0
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            3,
+            1,
+            2,
+            11
+          ],
+          "score": [
+            1,
+            3
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            4,
+            1,
+            12,
+            23
+          ],
+          "score": [
+            1,
+            0
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            5,
+            2,
+            10,
+            23
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            6,
+            1,
+            29,
+            28
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            7,
+            1,
+            13,
+            4
+          ],
+          "score": [
+            0,
+            1
+          ],
+          "timing": "before"
+        },
+        {
+          "fixture": [
+            8,
+            1,
+            27,
+            18
+          ],
+          "score": [
+            0,
+            0
+          ],
+          "timing": "before"
+        }
+      ],
+      "source_unchanged": true,
+      "status": "completed",
+      "strength_bands": [
+        "top_8",
+        "rank_9_to_24"
+      ],
+      "world_ranks": [
+        7,
+        14
+      ]
+    }
+  ]
+}

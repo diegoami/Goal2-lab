@@ -1,0 +1,25 @@
+{
+  "schema": "goal2/reference-fixtures/1",
+  "goal2": "004f1bd32e4ecc8886cccbc0158f383c1ef8a973",
+  "dat": "bc5e5c04434d31f350eb7803afc3810333393e049d50dde559797a5b068c60ca",
+  "requested_year": 1990,
+  "clock": "2026-12-25T08:00:00",
+  "manager": "Evaluator",
+  "fixture": [9, 1, 8, 20],
+  "assignments": {
+    "A": {"slot": 1, "save": "6b24a9198cb57d650c746b9103d1c587f55d95a67b51a58dd0e4d2357d7ea14f"},
+    "B": {"slot": 0, "save": "670dcdd7c016cf6cbce1b67076e66540fc3593f3df9978631a540adaa6eac0f0"}
+  },
+  "profiles": ["hold/default-xi@1", "role-fit@1"],
+  "primary": "role-fit@1",
+  "secondary": "watched native CPU",
+  "band_max_world_rank": {"top_8": 8, "rank_9_to_24": 24, "rank_25_to_128": 128},
+  "keeper": {
+    "fixture": [7, 19, 21, 1],
+    "image": "e0afff6751747233f6ab8b9ba73dab0790b7509f15257ed7ae24f528b935657d",
+    "managed": 7,
+    "seed": 45009,
+    "delay": 0,
+    "rules": "original"
+  }
+}

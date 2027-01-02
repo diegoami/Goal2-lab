@@ -83,3 +83,10 @@ two-sided sign-flip calculation uses those independent start means.
 For the newer opt-in opposing captain, position, substitution, restart and
 shootout choices, use the local worker protocol and its dedicated proof.
 [Opposing-side choices](../evidence/issue-769/README.md)
+
+## Reference managers
+
+The frozen default-XI hold and role-fit managers use the side-scoped match
+view. The pinned pilot compares them against the stock watched native CPU
+in both owner assignments and exercises the registered keeper injury.
+[Policies, reproduction commands and evidence](../evidence/issue-6/README.md)
